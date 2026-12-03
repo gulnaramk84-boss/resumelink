@@ -1,0 +1,43 @@
+/* Sample profiles on the home page, and the four card colours */
+.rl-ex-filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 22px; }
+.rl-ex-filters button { font: 500 13px 'DM Sans', sans-serif; color: var(--text); background: var(--surface); border: 1px solid var(--border); border-radius: 999px; padding: 9px 16px; cursor: pointer; }
+.rl-ex-filters button[aria-pressed="true"] { background: var(--forest); border-color: var(--forest); color: var(--bg); }
+.rl-ex-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+.rl-ex { display: flex; flex-direction: column; align-items: flex-start; text-align: left; font-family: 'DM Sans', sans-serif; color: #17151F; border: 1px solid rgba(23,21,31,.08); border-radius: 22px; padding: 18px; cursor: pointer; background: var(--c-bg); animation: rlDrift 7s ease-in-out infinite; }
+.rl-ex[hidden] { display: none; }
+.rl-ex:nth-child(4n+2) { animation-delay: -1.8s; }
+.rl-ex:nth-child(4n+3) { animation-delay: -3.5s; }
+.rl-ex:nth-child(4n) { animation-delay: -5.2s; }
+.rl-ex-av { width: 46px; height: 46px; border-radius: 50%; background: var(--c-ink); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 500; }
+.rl-ex strong { font-size: 17px; font-weight: 500; letter-spacing: -.02em; margin-top: 14px; }
+.rl-ex .rl-ex-role { font-size: 12.5px; color: var(--c-ink); line-height: 1.45; margin-top: 2px; min-height: 36px; }
+.rl-ex-tags { display: flex; flex-wrap: wrap; gap: 5px; margin: 12px 0 14px; flex: 1; align-content: flex-start; }
+.rl-ex-tags span { background: rgba(255,255,255,.68); border-radius: 999px; padding: 4px 10px; font-size: 11px; }
+.rl-ex em { font-style: normal; font-size: 12px; font-weight: 500; color: var(--c-ink); }
+.rl-ex:focus-visible { outline: 3px solid var(--c-ink); outline-offset: 3px; }
+.rl-ex-note { font-size: 12px; color: var(--faint); margin-top: 18px; text-align: center; }
+.rl-t-green { --c-bg: linear-gradient(135deg,#C9F7E8,#D9D2FF 40%,#FFD6EC 72%,#FFE9C7); --c-ink: #4A3D6B; }
+.rl-t-navy { --c-bg: linear-gradient(135deg,#E8F0FF,#C7D8F8 45%,#DDEBFF 75%,#CDEAF6); --c-ink: #1E3A8A; }
+.rl-t-amber { --c-bg: linear-gradient(135deg,#FFF3D6,#FFD9A8 45%,#FFE6CF 75%,#FFF6E0); --c-ink: #78480A; }
+.rl-t-charcoal { --c-bg: linear-gradient(135deg,#F4F4F0,#D6D6CF 45%,#ECECE7 75%,#DEDED8); --c-ink: #2B2B28; }
+
+/* the same colours on an opened profile */
+body[data-rl-theme="navy"] .card-hero.rl-holo { background: linear-gradient(115deg,#E8F0FF,#C7D8F8 45%,#DDEBFF 75%,#CDEAF6) !important; }
+body[data-rl-theme="amber"] .card-hero.rl-holo { background: linear-gradient(115deg,#FFF3D6,#FFD9A8 45%,#FFE6CF 75%,#FFF6E0) !important; }
+body[data-rl-theme="charcoal"] .card-hero.rl-holo { background: linear-gradient(115deg,#F4F4F0,#D6D6CF 45%,#ECECE7 75%,#DEDED8) !important; }
+body[data-rl-theme="navy"] .card-hero.rl-holo .resume-title { color: #1E3A8A; }
+body[data-rl-theme="amber"] .card-hero.rl-holo .resume-title { color: #78480A; }
+body[data-rl-theme="charcoal"] .card-hero.rl-holo .resume-title { color: #2B2B28; }
+html:not([data-theme="dark"]) body[data-rl-theme="navy"] .result-wrap { --green: #2F5BD0; --green-dk: #1E3A8A; --mint: #EEF3FF; }
+html:not([data-theme="dark"]) body[data-rl-theme="amber"] .result-wrap { --green: #A86400; --green-dk: #78480A; --mint: #FFF6E3; }
+html:not([data-theme="dark"]) body[data-rl-theme="charcoal"] .result-wrap { --green: #4A4A45; --green-dk: #2B2B28; --mint: #F0F0EC; }
+
+/* colour choice under the share buttons (owner) */
+.rl-colors { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 0 0 14px; font-size: 12px; color: var(--muted); }
+.rl-colors button { width: 30px; height: 30px; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 0 0 1px var(--border); cursor: pointer; background: var(--c-bg); }
+.rl-colors button[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--forest); }
+
+@media (max-width: 900px) { .rl-ex-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .rl-ex-grid { grid-template-columns: 1fr; gap: 20px; } .rl-ex .rl-ex-role { min-height: 0; } }
+@media (prefers-reduced-motion: reduce) { .rl-ex { animation: none; } }
+@media print { #examples, .rl-colors { display: none !important; } }
