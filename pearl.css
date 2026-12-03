@@ -1,6 +1,6 @@
 /* "Pearl" style shared by all pages except the home page (index.html has its own copy). */
 :root { --rl-holo: linear-gradient(115deg,#C9F7E8,#D9D2FF,#FFD6EC,#FFE9C7,#C9F7E8); }
-@keyframes rlHolo { 0%,100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+@keyframes rlCard { 0%,100% { transform: translateY(3px); box-shadow: 0 14px 32px rgba(90,60,160,.16); } 50% { transform: translateY(-6px); box-shadow: 0 30px 54px rgba(90,60,160,.24); } }
 
 body > nav { border-bottom: 2px solid transparent !important; border-image: linear-gradient(90deg,#C9F7E8,#D9D2FF,#FFD6EC,#FFE9C7) 1; }
 [data-theme="dark"] body > nav { background: rgba(20,18,27,.92) !important; }
@@ -13,7 +13,7 @@ body h1 em { background: linear-gradient(100deg,#7A4FD0,#C2509A); -webkit-backgr
 [data-theme="dark"] body h1 em { background-image: linear-gradient(100deg,#B79CFF,#FF9FD0); }
 
 /* shimmering call-to-action cards */
-body .r-cta, body .post-cta, body .cta-bar, body .vs-cta, body .pearl-cta { background: var(--rl-holo) !important; background-size: 300% 300% !important; animation: rlHolo 8s ease-in-out infinite; box-shadow: 0 18px 44px rgba(90,60,160,.18); }
+body .r-cta, body .post-cta, body .cta-bar, body .vs-cta, body .pearl-cta { background: var(--rl-holo) !important; background-size: 100% 100% !important; animation: rlCard 7s ease-in-out infinite; box-shadow: 0 18px 44px rgba(90,60,160,.18); }
 body .r-cta::before, body .vs-cta::before { display: none; }
 body .r-cta :is(h2,h3,p,span,strong,b), body .post-cta :is(h2,h3,p,span,strong,b), body .cta-bar :is(h2,h3,p,span,strong,b), body .vs-cta :is(h2,h3,p,span,strong,b), body .pearl-cta :is(h2,h3,p) { color: #17151F !important; }
 body .r-cta a, body .post-cta a, body .cta-bar a, body .vs-cta a, body .pearl-cta a { background: #17151F !important; color: #fff !important; }

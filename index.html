@@ -547,6 +547,38 @@ body.rl-owner #share-button { animation: rlPulse 3s ease-in-out infinite; }
 body.rl-owner.rl-main-visible #share-button, body.rl-owner.rl-main-visible #download-button, body.rl-owner.rl-main-visible #theme-selector { visibility: hidden; opacity: 0; }
 @media print { .rl-sharebox, .rl-done { display: none; } }
 </style>
+<style>
+/* Pearl wow: the cards float as a whole, nothing moves inside them; ornament stays at the page edges */
+#root { overflow-x: clip; }
+#hero { position: relative; isolation: isolate; }
+#hero::before, #hero::after { content: ""; position: absolute; z-index: -1; pointer-events: none; background: url(/pearl-rosette.svg) center / contain no-repeat; animation: rlTurn 180s linear infinite; }
+#hero::before { width: 560px; height: 560px; left: calc(50% - 50vw - 330px); bottom: -250px; opacity: .36; }
+#hero::after { width: 460px; height: 460px; right: calc(50% - 50vw - 250px); top: -220px; opacity: .36; animation-direction: reverse; }
+#hero .hero-visual::before { content: ""; position: absolute; inset: -12% -8%; z-index: -1; pointer-events: none; background: radial-gradient(closest-side,rgba(217,210,255,.75),rgba(255,214,236,.35) 60%,transparent); animation: rlAura 9s ease-in-out infinite alternate; }
+#hero .hero-visual::after { content: ""; position: absolute; left: 18%; right: 18%; bottom: -52px; height: 24px; border-radius: 50%; background: rgba(80,55,150,.34); filter: blur(16px); pointer-events: none; animation: rlShade 6s ease-in-out infinite; }
+#hero .profile-preview { background: linear-gradient(115deg,#C9F7E8,#D9D2FF 38%,#FFD6EC 70%,#FFE9C7); animation: rlBreathe 6s ease-in-out infinite !important; }
+#hero .hero-visual { transform: perspective(1100px) rotateX(var(--rl-rx,0deg)) rotateY(var(--rl-ry,0deg)); transition: transform .25s ease-out; }
+#hero .chip-top { top: -34px; right: -6px; animation: rlBob 5s ease-in-out infinite; }
+#hero .chip-bot { bottom: -30px; left: -6px; animation: rlBob 5s ease-in-out -2.5s infinite; }
+#hero .rl-mini.rl-holo { background: linear-gradient(115deg,#C9F7E8,#D9D2FF 38%,#FFD6EC 70%,#FFE9C7) !important; animation: rlBreatheSmall 6s ease-in-out infinite !important; }
+#result-preview .rl-mock { border: 3px solid transparent; background: linear-gradient(var(--surface),var(--surface)) padding-box, linear-gradient(115deg,#C9F7E8,#D9D2FF 38%,#FFD6EC 70%,#FFE9C7) border-box; animation: rlHover 7s ease-in-out infinite; }
+@keyframes rlBreathe { 0%,100% { transform: translateY(6px) rotate(-1.8deg) scale(.99); box-shadow: 0 18px 40px rgba(90,60,160,.2); } 50% { transform: translateY(-14px) rotate(1.2deg) scale(1.015); box-shadow: 0 40px 70px rgba(90,60,160,.28); } }
+@keyframes rlBreatheSmall { 0%,100% { transform: translateY(3px) rotate(-.8deg); box-shadow: 0 10px 24px rgba(90,60,160,.18); } 50% { transform: translateY(-6px) rotate(.6deg); box-shadow: 0 22px 40px rgba(90,60,160,.26); } }
+@keyframes rlHover { 0%,100% { transform: translateY(5px); box-shadow: 0 14px 34px rgba(70,45,140,.14); } 50% { transform: translateY(-9px); box-shadow: 0 38px 66px rgba(70,45,140,.22); } }
+@keyframes rlShade { 0%,100% { transform: scale(1.05); opacity: .9; } 50% { transform: scale(.74); opacity: .45; } }
+@keyframes rlBob { 0%,100% { translate: 0 0; } 50% { translate: 0 -10px; } }
+@keyframes rlAura { to { transform: translate(4%,3%) scale(1.12); } }
+@keyframes rlTurn { to { rotate: 360deg; } }
+.card-hero.rl-holo { background-size: 100% 100% !important; animation: rlHover 7s ease-in-out infinite !important; }
+@media (max-width: 900px) { #hero::before { display: none; } #hero::after { width: 250px; height: 250px; right: calc(50% - 50vw - 140px); top: -115px; opacity: .28; } }
+@media (prefers-reduced-motion: reduce) { #hero::before, #hero::after, #hero .hero-visual::before, #hero .hero-visual::after, #hero .profile-preview, #hero .chip-top, #hero .chip-bot, #hero .rl-mini.rl-holo, #result-preview .rl-mock, .card-hero.rl-holo { animation: none !important; } }
+@media print { #hero::before, #hero::after { display: none; } }
+</style>
+<script>
+/* the floating card leans after the mouse */
+(function(){if(!matchMedia('(hover: hover) and (pointer: fine)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+document.addEventListener('pointermove',function(e){var v=document.querySelector('#hero .hero-visual');if(!v)return;var r=v.getBoundingClientRect(),x=(e.clientX-r.left-r.width/2)/innerWidth,y=(e.clientY-r.top-r.height/2)/innerHeight;v.style.setProperty('--rl-ry',(Math.max(-.6,Math.min(.6,x))*16).toFixed(2)+'deg');v.style.setProperty('--rl-rx',(Math.max(-.6,Math.min(.6,y))*-12).toFixed(2)+'deg')},{passive:true})})();
+</script>
 </head>
 <body>
 
