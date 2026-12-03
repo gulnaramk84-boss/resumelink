@@ -20,33 +20,33 @@
 
     <style>
         :root {
-            --green: #1DB368;
-            --green-dk: #0D8A4E;
-            --forest: #0D3D28;
-            --bg: #F2FAF6;
+            --green: #7A4FD0;
+            --green-dk: #5F38B5;
+            --forest: #17151F;
+            --bg: #FAF8F5;
             --surface: #FFFFFF;
-            --mint: #EAF7F0;
-            --border: #C5E8D5;
-            --text: #0D3D28;
-            --muted: #5A8A70;
+            --mint: #F3EFF9;
+            --border: #E7E2DA;
+            --text: #17151F;
+            --muted: #5F5A6B;
         }
         [data-theme="dark"] {
-            --green: #2EE383;
-            --green-dk: #1FC46D;
-            --forest: #E8F5F0;
-            --bg: #0D3D28;
-            --surface: #1A5F42;
-            --mint: #0F6B47;
-            --border: #2E8A5F;
-            --text: #E8F5F0;
-            --muted: #A8D5BA;
+            --green: #B79CFF;
+            --green-dk: #9F82F0;
+            --forest: #F4F1FB;
+            --bg: #14121B;
+            --surface: #1F1C29;
+            --mint: #2A2538;
+            --border: #3D364F;
+            --text: #F4F1FB;
+            --muted: #C3BCD6;
         }
 
         * { box-sizing: border-box; margin: 0; padding: 0; }
         html { scroll-behavior: smooth; }
         body { background: var(--bg); font-family: 'DM Sans', sans-serif; color: var(--text); min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px; }
 
-        .quiz-container { max-width: 600px; width: 100%; background: var(--surface); border-radius: 20px; padding: clamp(2rem, 5vw, 3rem); box-shadow: 0 4px 24px rgba(13,61,40,0.07); }
+        .quiz-container { max-width: 600px; width: 100%; background: var(--surface); border-radius: 20px; padding: clamp(2rem, 5vw, 3rem); box-shadow: 0 4px 24px rgba(23,21,31,0.07); }
 
         .quiz-header { text-align: center; margin-bottom: 2rem; }
         .quiz-header h1 { font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 300; color: var(--forest); margin-bottom: 0.5rem; }
@@ -76,6 +76,7 @@
         .theme-toggle { position: absolute; top: 20px; right: 20px; background: none; border: none; font-size: 24px; cursor: pointer; padding: 8px; }
     </style>
 <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b7234bbfaa66422890d68f503dd604e3"}'></script><!-- End Cloudflare Web Analytics -->
+<link rel="stylesheet" href="/pearl.css">
 </head>
 <body>
 

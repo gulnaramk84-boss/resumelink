@@ -23,16 +23,16 @@
 
     <style>
         :root {
-            --green:#1DB368; --green-dk:#0D8A4E; --forest:#0D3D28;
-            --bg:#F2FAF6; --surface:#FFFFFF; --mint:#EAF7F0;
-            --border:#C5E8D5; --text:#0D3D28; --muted:#5A8A70; --faint:#A8CDB9;
+            --green:#7A4FD0; --green-dk:#5F38B5; --forest:#17151F;
+            --bg:#FAF8F5; --surface:#FFFFFF; --mint:#F3EFF9;
+            --border:#E7E2DA; --text:#17151F; --muted:#5F5A6B; --faint:#77718A;
         }
         *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
         html{scroll-behavior:smooth}
         body{background:var(--bg);font-family:'DM Sans',sans-serif;color:var(--text);overflow-x:hidden}
 
         /* NAV */
-        nav{position:sticky;top:0;z-index:100;background:rgba(242,250,246,0.95);backdrop-filter:blur(12px);border-bottom:0.5px solid var(--border);padding:0 clamp(1.5rem,5vw,4rem);height:62px;display:flex;align-items:center;justify-content:space-between}
+        nav{position:sticky;top:0;z-index:100;background:rgba(250,248,245,0.95);backdrop-filter:blur(12px);border-bottom:0.5px solid var(--border);padding:0 clamp(1.5rem,5vw,4rem);height:62px;display:flex;align-items:center;justify-content:space-between}
         .nav-logo{font-size:20px;font-weight:500;color:var(--forest);letter-spacing:-0.03em;text-decoration:none}
         .nav-logo span{color:var(--green)}
         .nav-links{display:flex;align-items:center;gap:24px}
@@ -61,10 +61,10 @@
         .btn-ghost:hover{color:var(--forest)}
 
         /* HERO VISUAL - Interactive Demo */
-        .hero-visual{background:var(--surface);border:0.5px solid var(--border);border-radius:24px;padding:28px;box-shadow:0 8px 40px rgba(13,61,40,0.08)}
+        .hero-visual{background:var(--surface);border:0.5px solid var(--border);border-radius:24px;padding:28px;box-shadow:0 8px 40px rgba(23,21,31,0.08)}
         .demo-tabs{display:flex;gap:4px;background:var(--bg);border-radius:10px;padding:4px;margin-bottom:20px}
         .demo-tab{flex:1;padding:8px 12px;border-radius:7px;font-size:12px;font-weight:500;color:var(--muted);cursor:pointer;text-align:center;transition:all .2s;border:none;background:none;font-family:'DM Sans',sans-serif}
-        .demo-tab.active{background:var(--surface);color:var(--forest);box-shadow:0 1px 4px rgba(13,61,40,0.1)}
+        .demo-tab.active{background:var(--surface);color:var(--forest);box-shadow:0 1px 4px rgba(23,21,31,0.1)}
         .demo-content{display:none}
         .demo-content.active{display:block;animation:fadeIn .3s ease}
         @keyframes fadeIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
@@ -98,7 +98,7 @@
         .segments-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
         .segment-card{background:var(--surface);border:0.5px solid var(--border);border-radius:20px;padding:28px;cursor:pointer;transition:border-color .2s,transform .2s,box-shadow .2s;position:relative;overflow:hidden}
         .segment-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--green);transform:scaleX(0);transition:transform .3s;transform-origin:left}
-        .segment-card:hover{border-color:var(--green);transform:translateY(-3px);box-shadow:0 8px 30px rgba(29,179,104,0.12)}
+        .segment-card:hover{border-color:var(--green);transform:translateY(-3px);box-shadow:0 8px 30px rgba(122,79,208,0.12)}
         .segment-card:hover::before{transform:scaleX(1)}
         .segment-icon{width:44px;height:44px;background:var(--mint);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:20px;margin-bottom:16px}
         .segment-title{font-size:16px;font-weight:500;color:var(--forest);margin-bottom:8px}
@@ -109,14 +109,14 @@
         /* HOW IT WORKS */
         .how{background:var(--forest);padding:clamp(4rem,7vw,6rem) clamp(1.5rem,5vw,4rem)}
         .how-inner{max-width:1200px;margin:0 auto}
-        .how-inner .section-label{color:rgba(29,179,104,0.8)}
+        .how-inner .section-label{color:rgba(122,79,208,0.8)}
         .how-inner .section-title{color:#fff}
         .how-inner .section-sub{color:rgba(255,255,255,0.5)}
         .steps-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;position:relative}
         .steps-grid::before{content:'';position:absolute;top:28px;left:10%;right:10%;height:1px;background:rgba(255,255,255,0.1)}
         .step{background:rgba(255,255,255,0.05);border:0.5px solid rgba(255,255,255,0.1);border-radius:16px;padding:24px 20px;text-align:center;transition:background .2s,border-color .2s;position:relative;z-index:1}
-        .step:hover{background:rgba(255,255,255,0.08);border-color:rgba(29,179,104,0.3)}
-        .step-num{width:44px;height:44px;border-radius:50%;background:rgba(29,179,104,0.15);border:1px solid rgba(29,179,104,0.3);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:500;color:var(--green);margin:0 auto 16px}
+        .step:hover{background:rgba(255,255,255,0.08);border-color:rgba(122,79,208,0.3)}
+        .step-num{width:44px;height:44px;border-radius:50%;background:rgba(122,79,208,0.15);border:1px solid rgba(122,79,208,0.3);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:500;color:var(--green);margin:0 auto 16px}
         .step-title{font-size:14px;font-weight:500;color:#fff;margin-bottom:8px}
         .step-text{font-size:12px;color:rgba(255,255,255,0.5);line-height:1.6}
 
@@ -128,7 +128,7 @@
         .price-card.featured{background:var(--forest);border-color:var(--forest)}
         .price-badge{font-size:10px;font-weight:500;text-transform:uppercase;letter-spacing:.08em;padding:4px 10px;border-radius:20px;margin-bottom:14px;display:inline-block}
         .price-card:not(.featured) .price-badge{background:var(--mint);color:var(--green-dk)}
-        .price-card.featured .price-badge{background:rgba(29,179,104,0.2);color:var(--green)}
+        .price-card.featured .price-badge{background:rgba(122,79,208,0.2);color:var(--green)}
         .price-name{font-size:18px;font-weight:500;color:var(--forest);margin-bottom:4px}
         .price-card.featured .price-name{color:#fff}
         .price-amount{font-size:38px;font-weight:300;color:var(--forest);letter-spacing:-0.03em;line-height:1}
@@ -205,6 +205,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://resumelink.cc/og-image.png">
 <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b7234bbfaa66422890d68f503dd604e3"}'></script><!-- End Cloudflare Web Analytics -->
+<link rel="stylesheet" href="/pearl.css">
 </head>
 <body>
 
@@ -413,7 +414,7 @@
             <div style="display:flex;align-items:baseline;gap:8px;margin-bottom:4px">
                 <span class="price-amount">$75</span>
                 <span style="font-size:16px;color:rgba(255,255,255,0.3);text-decoration:line-through">$149</span>
-                <span style="font-size:11px;font-weight:500;background:rgba(29,179,104,0.2);color:var(--green);padding:2px 8px;border-radius:20px">-50%</span>
+                <span style="font-size:11px;font-weight:500;background:rgba(122,79,208,0.2);color:var(--green);padding:2px 8px;border-radius:20px">-50%</span>
             </div>
             <div class="price-per" style="margin-bottom:6px">/ month · Early Bird</div>
             <hr class="price-divider">
@@ -502,7 +503,7 @@ document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
 </script>
 
 <style>
-.email-toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--forest,#0D3D28);color:#fff;padding:13px 22px;border-radius:10px;font-size:13px;font-family:'DM Sans',sans-serif;font-weight:500;z-index:99999;box-shadow:0 8px 30px rgba(0,0,0,0.25);opacity:0;transition:opacity .25s,transform .25s;pointer-events:none}
+.email-toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--forest,#17151F);color:#fff;padding:13px 22px;border-radius:10px;font-size:13px;font-family:'DM Sans',sans-serif;font-weight:500;z-index:99999;box-shadow:0 8px 30px rgba(0,0,0,0.25);opacity:0;transition:opacity .25s,transform .25s;pointer-events:none}
 .email-toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 </style>
 <script>

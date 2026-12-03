@@ -20,22 +20,22 @@
 
     <style>
         :root {
-            --green:    #1DB368;
-            --green-dk: #0D8A4E;
-            --forest:   #0D3D28;
-            --bg:       #F2FAF6;
+            --green:    #7A4FD0;
+            --green-dk: #5F38B5;
+            --forest:   #17151F;
+            --bg:       #FAF8F5;
             --surface:  #FFFFFF;
-            --mint:     #EAF7F0;
-            --border:   #C5E8D5;
-            --text:     #0D3D28;
-            --muted:    #5A8A70;
-            --faint:    #A8CDB9;
+            --mint:     #F3EFF9;
+            --border:   #E7E2DA;
+            --text:     #17151F;
+            --muted:    #5F5A6B;
+            --faint:    #77718A;
         }
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
         body { background: var(--bg); font-family: 'DM Sans', sans-serif; color: var(--text); min-height: 100vh; overflow-x: hidden; }
 
         /* NAV */
-        nav { position: sticky; top: 0; z-index: 100; background: rgba(242,250,246,0.92); backdrop-filter: blur(12px); border-bottom: 0.5px solid var(--border); padding: 0 clamp(1.5rem,5vw,4rem); height: 62px; display: flex; align-items: center; justify-content: space-between; }
+        nav { position: sticky; top: 0; z-index: 100; background: rgba(250,248,245,0.92); backdrop-filter: blur(12px); border-bottom: 0.5px solid var(--border); padding: 0 clamp(1.5rem,5vw,4rem); height: 62px; display: flex; align-items: center; justify-content: space-between; }
         .nav-logo { font-size: 20px; font-weight: 500; color: var(--forest); letter-spacing: -0.03em; text-decoration: none; }
         .nav-logo span { color: var(--green); }
         .nav-links { display: flex; align-items: center; gap: 28px; }
@@ -103,6 +103,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://resumelink.cc/og-image.png">
 <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b7234bbfaa66422890d68f503dd604e3"}'></script><!-- End Cloudflare Web Analytics -->
+<link rel="stylesheet" href="/pearl.css">
 </head>
 <body>
 
@@ -185,7 +186,7 @@
 
 
 <style>
-.email-toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--forest,#0D3D28);color:#fff;padding:13px 22px;border-radius:10px;font-size:13px;font-family:'DM Sans',sans-serif;font-weight:500;z-index:99999;box-shadow:0 8px 30px rgba(0,0,0,0.25);opacity:0;transition:opacity .25s,transform .25s;pointer-events:none}
+.email-toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--forest,#17151F);color:#fff;padding:13px 22px;border-radius:10px;font-size:13px;font-family:'DM Sans',sans-serif;font-weight:500;z-index:99999;box-shadow:0 8px 30px rgba(0,0,0,0.25);opacity:0;transition:opacity .25s,transform .25s;pointer-events:none}
 .email-toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 </style>
 <script>
