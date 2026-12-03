@@ -584,6 +584,25 @@ body.rl-owner.rl-main-visible #share-button, body.rl-owner.rl-main-visible #down
 (function(){if(!matchMedia('(hover: hover) and (pointer: fine)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 document.addEventListener('pointermove',function(e){var v=document.querySelector('#hero .hero-visual');if(!v)return;var r=v.getBoundingClientRect(),x=(e.clientX-r.left-r.width/2)/innerWidth,y=(e.clientY-r.top-r.height/2)/innerHeight;v.style.setProperty('--rl-ry',(Math.max(-.6,Math.min(.6,x))*16).toFixed(2)+'deg');v.style.setProperty('--rl-rx',(Math.max(-.6,Math.min(.6,y))*-12).toFixed(2)+'deg')},{passive:true})})();
 </script>
+<style>
+/* Photo behind the dark sections (Unsplash License, unsplash.com/photos/ek92BkvL1-I) */
+#how, #final-cta.rl-final { position: relative; overflow: hidden; isolation: isolate; background: #14121B !important; }
+#how::before, #final-cta.rl-final::before { content: ""; position: absolute; inset: 0; z-index: -2; background: url(/bg-resume.jpg) center / cover no-repeat; filter: saturate(.7) brightness(1.08); animation: rlZoom 24s ease-in-out infinite alternate; }
+#how::after, #final-cta.rl-final::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg,rgba(20,18,27,.62),rgba(20,18,27,.46) 45%,rgba(20,18,27,.82)); }
+#final-cta.rl-final { padding-top: 96px; padding-bottom: 96px; }
+#final-cta.rl-final::before { background-position: center 30%; }
+#how .section-label { color: #C9BEFF; }
+#how .section-sub { color: #D8D3E8; }
+#how .step-card { background: rgba(20,18,27,.5); border: 1px solid rgba(255,255,255,.18); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+#how .step-desc { color: #D3CDE2; }
+#how .step-num { color: #C9BEFF; }
+@media (max-width: 760px) { #how .steps-grid { gap: 22px; } }
+#how .section-title, #final-cta.rl-final h2 { text-shadow: 0 2px 18px rgba(0,0,0,.45); }
+#final-cta.rl-final p { color: #E4E0F0; }
+@keyframes rlZoom { from { transform: scale(1.02); } to { transform: scale(1.14) translate(-1.5%,-1%); } }
+@media (prefers-reduced-motion: reduce) { #how::before, #final-cta.rl-final::before { animation: none !important; } }
+@media print { #how::before, #how::after, #final-cta.rl-final::before, #final-cta.rl-final::after { display: none; } }
+</style>
 </head>
 <body>
 
