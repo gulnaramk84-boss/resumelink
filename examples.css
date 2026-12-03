@@ -11,6 +11,8 @@
 .rl-ex-av { width: 46px; height: 46px; border-radius: 50%; background: var(--c-ink); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 500; }
 .rl-ex strong { font-size: 17px; font-weight: 500; letter-spacing: -.02em; margin-top: 14px; }
 .rl-ex .rl-ex-role { font-size: 12.5px; color: var(--c-ink); line-height: 1.45; margin-top: 2px; min-height: 36px; }
+.rl-ex-meta { font-size: 11px; color: #55516A; margin-top: 4px; }
+.rl-ex-line { font-size: 12px; line-height: 1.55; margin-top: 10px; }
 .rl-ex-tags { display: flex; flex-wrap: wrap; gap: 5px; margin: 12px 0 14px; flex: 1; align-content: flex-start; }
 .rl-ex-tags span { background: rgba(255,255,255,.68); border-radius: 999px; padding: 4px 10px; font-size: 11px; }
 .rl-ex em { font-style: normal; font-size: 12px; font-weight: 500; color: var(--c-ink); }
@@ -37,7 +39,26 @@ html:not([data-theme="dark"]) body[data-rl-theme="charcoal"] .result-wrap { --gr
 .rl-colors button { width: 30px; height: 30px; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 0 0 1px var(--border); cursor: pointer; background: var(--c-bg); }
 .rl-colors button[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--forest); }
 
+/* invitation under the samples and the users who agreed to be shown */
+.rl-real h3 { font-size: 20px; font-weight: 500; color: var(--forest); margin: 34px 0 16px; }
+.rl-ex-invite { display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap; margin-top: 22px; padding: 22px 24px; border-radius: 22px; background: var(--mint); border: 1px solid var(--border); text-align: left; }
+.rl-ex-invite p { flex: 1 1 280px; font-size: 14px; line-height: 1.65; color: var(--text); }
+.rl-ex-invite button, #rl-consent button { font: 500 14px 'DM Sans', sans-serif; background: var(--forest); color: var(--bg); border: 0; border-radius: 999px; padding: 13px 24px; cursor: pointer; }
+
+/* consent block under the owner's card */
+#rl-consent { grid-column: 1 / -1; width: 100%; background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 22px 24px; margin-bottom: 16px; text-align: left; }
+#rl-consent:empty { display: none; }
+#rl-consent h3 { font-size: 18px; font-weight: 500; color: var(--forest); margin-bottom: 8px; }
+#rl-consent p { font-size: 13.5px; line-height: 1.65; color: var(--muted); margin-bottom: 10px; }
+#rl-consent .rl-consent-warn { background: var(--mint); color: var(--text); border-radius: 12px; padding: 12px 14px; }
+#rl-consent .rl-consent-now { font-size: 12.5px; overflow-wrap: anywhere; }
+#rl-consent label { display: flex; gap: 10px; align-items: flex-start; font-size: 13.5px; line-height: 1.55; color: var(--text); margin: 4px 0 14px; cursor: pointer; }
+#rl-consent input { width: 18px; height: 18px; flex-shrink: 0; margin-top: 2px; accent-color: #7A4FD0; }
+#rl-consent button:disabled { opacity: .4; cursor: default; }
+#rl-consent .rl-consent-msg { margin: 10px 0 0; }
+#rl-consent .rl-consent-msg:empty { display: none; }
+
 @media (max-width: 900px) { .rl-ex-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .rl-ex-grid { grid-template-columns: 1fr; gap: 20px; } .rl-ex .rl-ex-role { min-height: 0; } }
 @media (prefers-reduced-motion: reduce) { .rl-ex { animation: none; } }
-@media print { #examples, .rl-colors { display: none !important; } }
+@media print { #examples, #rl-consent, .rl-colors { display: none !important; } }
