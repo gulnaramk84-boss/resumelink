@@ -83,7 +83,7 @@
     var key = new URLSearchParams(location.search).get('example');
     var p = PEOPLE.filter(function (x) { return x.mail === key; })[0];
     if (p) openExample(p, localStorage.getItem('rl_lang') === 'en' ? 'en' : 'ru', false);
-    else if (location.pathname === '/' && !location.search && window.__RL_GO_HOME__) {
+    else if (location.pathname === '/' && !new URLSearchParams(location.search).get('id') && window.__RL_GO_HOME__) {
       window.__RL_GO_HOME__();
       var y = backTo;
       setTimeout(function () { window.scrollTo({ top: y, behavior: 'instant' }); }, 250);
