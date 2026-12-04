@@ -17,13 +17,6 @@
 .rl-ex-tags span { background: rgba(255,255,255,.68); border-radius: 999px; padding: 4px 10px; font-size: 11px; }
 .rl-ex em { font-style: normal; font-size: 12px; font-weight: 500; color: var(--c-ink); }
 .rl-ex:focus-visible { outline: 3px solid var(--c-ink); outline-offset: 3px; }
-/* the founders' real profiles, side by side above the samples */
-.rl-founders { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 22px; }
-.rl-founder { padding: 24px 26px; }
-.rl-founder .rl-ex-role { font-size: 14px; min-height: 0; }
-.rl-founder .rl-ex-meta { text-transform: uppercase; letter-spacing: .08em; margin-top: 10px; }
-.rl-founder .rl-ex-line { font-size: 14px; }
-.rl-founder .rl-ex-tags { flex: 0 0 auto; }
 .contact-row a { color: inherit; }
 .rl-ex-note { font-size: 12px; color: var(--faint); margin-top: 18px; text-align: center; }
 .rl-t-green { --c-bg: linear-gradient(135deg,#C9F7E8,#D9D2FF 40%,#FFD6EC 72%,#FFE9C7); --c-ink: #4A3D6B; }
@@ -67,7 +60,6 @@ html:not([data-theme="dark"]) body[data-rl-theme="charcoal"] .result-wrap { --gr
 #rl-consent .rl-consent-msg:empty { display: none; }
 
 @media (max-width: 900px) { .rl-ex-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 700px) { .rl-founders { grid-template-columns: 1fr; } }
 @media (max-width: 560px) { .rl-ex-grid { grid-template-columns: 1fr; gap: 20px; } .rl-ex .rl-ex-role { min-height: 0; } }
 @media (prefers-reduced-motion: reduce) { .rl-ex { animation: none; } }
 @media print { #examples, #rl-consent, .rl-colors { display: none !important; } }
