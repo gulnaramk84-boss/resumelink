@@ -79,6 +79,8 @@
   var backTo = 0, lastUrl = location.pathname + location.search;
   function openExample(p, lang, push) {
     if (!window.__RL_OPEN_EXAMPLE__) return;
+    // counted when someone opens it, not when they come back to it with Forward
+    if (push !== false && window.rlTrack) window.rlTrack('example_open', { example: p.mail });
     if (push) { backTo = window.scrollY; history.pushState({ rlExample: true }, '', '/?example=' + p.mail); }
     window.__RL_OPEN_EXAMPLE__(FOUNDERS.indexOf(p) >= 0 ? founderProfile(p, lang) : profile(p, lang));
   }
@@ -109,7 +111,7 @@
   if (first) {
     var tries = 0, wait = setInterval(function () {
       var p = find(first);
-      if (p && window.__RL_OPEN_EXAMPLE__) { clearInterval(wait); openExample(p, localStorage.getItem('rl_lang') === 'en' ? 'en' : 'ru', false); }
+      if (p && window.__RL_OPEN_EXAMPLE__) { clearInterval(wait); if (window.rlTrack) window.rlTrack('example_open', { example: p.mail }); openExample(p, localStorage.getItem('rl_lang') === 'en' ? 'en' : 'ru', false); }
       else if (++tries > 100 || !p) clearInterval(wait);
     }, 100);
   }
