@@ -9,7 +9,7 @@ title: "Resume vs job description keyword check | ResumeLink"
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Сравнить резюме с вакансией / Resume vs job check | ResumeLink</title>
-<meta name="description" content="Paste your resume and a job description to see which words from the vacancy are missing. Free, runs in your browser, nothing is uploaded. Сравните резюме с вакансией бесплатно.">
+<meta name="description" content="Paste your resume and a job description to see which words from the vacancy are missing. Free, runs in your browser, nothing is uploaded. Сравни резюме с вакансией бесплатно.">
 <link rel="canonical" href="https://resumelink.cc/match-check.html">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -70,7 +70,7 @@ textarea{width:100%;min-height:220px;border:1px solid var(--border);border-radiu
 <script>
 (function () {
   var T = {
-    ru: { h1: 'Сравните резюме с вакансией', sub: 'Вставьте оба текста и посмотрите, каких слов из вакансии нет в резюме. Бесплатно. Тексты никуда не отправляются: всё считается в вашем браузере.', cv: 'Текст вашего резюме', job: 'Текст вакансии', go: 'Сравнить', warn: 'Вставьте оба текста: хотя бы по несколько предложений.', scoreNote: 'Доля важных слов вакансии, которые есть в резюме.', missing: 'Этих слов в резюме нет', found: 'Эти слова уже есть', honest: 'Это простое сравнение слов, а не оценка ИИ и не гарантия приглашения. Добавляйте только то, что вы действительно умеете.', build: 'Создать профиль из резюме →', guides: 'Гайды по профессиям →', none: 'Нет', other: 'EN' },
+    ru: { h1: 'Сравни резюме с вакансией', sub: 'Вставь оба текста и посмотри, каких слов из вакансии нет в резюме. Бесплатно. Тексты никуда не отправляются: всё считается в твоём браузере.', cv: 'Текст твоего резюме', job: 'Текст вакансии', go: 'Сравнить', warn: 'Вставь оба текста: хотя бы по несколько предложений.', scoreNote: 'Доля важных слов вакансии, которые есть в резюме.', missing: 'Этих слов в резюме нет', found: 'Эти слова уже есть', honest: 'Это простое сравнение слов, а не оценка ИИ и не гарантия приглашения. Добавляй только то, что действительно умеешь.', build: 'Создать профиль из резюме →', guides: 'Гайды по профессиям →', none: 'Нет', other: 'EN' },
     en: { h1: 'Compare your resume with a job', sub: 'Paste both texts and see which words from the vacancy are missing in your resume. Free. Nothing is uploaded: it all runs in your browser.', cv: 'Your resume text', job: 'Job description', go: 'Compare', warn: 'Paste both texts, at least a few sentences each.', scoreNote: 'Share of the vacancy’s key words that appear in your resume.', missing: 'Missing from your resume', found: 'Already there', honest: 'This is simple word matching, not an AI judgment and not a promise of an interview. Only add what you can really do.', build: 'Build a profile from your resume →', guides: 'Career guides →', none: 'None', other: 'RU' }
   };
   function getLang() { try { var s = localStorage.getItem('rl_lang'); if (s === 'en' || s === 'ru') return s; } catch (e) {} return (navigator.language || '').indexOf('ru') === 0 ? 'ru' : 'en'; }
