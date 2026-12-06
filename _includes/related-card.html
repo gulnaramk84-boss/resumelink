@@ -1,0 +1,5 @@
+<a href="{{ include.role.url }}" style="background: var(--surface); border: 0.5px solid var(--border); border-radius: 10px; padding: 14px; text-decoration: none; transition: all .2s; display: block;">
+  <div style="font-size: 12px; color: var(--green-dk); text-transform: uppercase; margin-bottom: 6px;">{{ include.role.category }}</div>
+  <div style="font-size: 13px; font-weight: 500; color: var(--forest); margin-bottom: 4px;">{{ include.role.title }}</div>
+  <div style="font-size: 11px; color: var(--muted); line-height: 1.5;">{{ include.role.summary_hack | truncatewords: 12 }}</div>
+</a>
