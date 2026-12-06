@@ -187,3 +187,9 @@ html body[data-rl-skin="scrapbook"] .card-hero.rl-holo .resume-title { color: #c
 html body[data-rl-skin="scrapbook"] .resume-name, html body[data-rl-skin="scrapbook"] .card-hero.rl-holo .resume-name, html body[data-rl-skin="scrapbook"] .card-hero.rl-holo strong { font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive; font-weight: 400; color: #3b2f26; }
 html body[data-rl-skin="scrapbook"] .card-contacts { background: #fdf0c8; }
 html body[data-rl-skin="scrapbook"] nav { background: rgba(239,230,210,.94); border-bottom-color: #cdbf9e; }
+
+/* floating style picker on sample profiles */
+.rl-skinbar { position: fixed; left: 50%; bottom: 14px; transform: translateX(-50%); z-index: 900; max-width: calc(100vw - 24px); margin: 0; padding: 8px 12px; background: var(--surface); border: 1px solid var(--border); border-radius: 18px; box-shadow: 0 8px 28px #0003; overflow-x: auto; flex-wrap: nowrap; justify-content: flex-start; }
+.rl-skinbar span, .rl-skinbar button { flex-shrink: 0; white-space: nowrap; }
+@media (max-width: 700px) { .rl-skinbar { bottom: 74px; } }
+@media print { .rl-skinbar { display: none !important; } }

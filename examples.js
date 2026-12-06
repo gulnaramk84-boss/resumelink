@@ -156,6 +156,26 @@
     if (skin && skin !== 'classic') document.body.setAttribute('data-rl-skin', skin); else document.body.removeAttribute('data-rl-skin');
     [].forEach.call(document.querySelectorAll('.rl-skins button'), function (b) { b.setAttribute('aria-pressed', b.dataset.s === (skin || 'classic')); });
   }
+  // on sample profiles visitors can try the page styles (nothing is saved)
+  var SKINS = [['classic', 'Classic', 'Классика'], ['bento', 'Bento', 'Bento'], ['mono', 'Mono', 'Mono'], ['tech', 'Tech', 'Tech'], ['y2k', 'Y2K', 'Y2K'], ['scrapbook', 'Scrapbook', 'Скрапбук'], ['punk', 'Punk', 'Панк'], ['kawaii', 'Kawaii', 'Кавай']];
+  function skinBar(show) {
+    var old = document.getElementById('rl-skinbar');
+    if (!show) { if (old) old.remove(); return; }
+    if (old) return;
+    var en = localStorage.getItem('rl_lang') === 'en', bar = el('div', 'rl-skins rl-skinbar');
+    bar.id = 'rl-skinbar';
+    bar.append(el('span', '', en ? 'Try a page style:' : 'Попробуй стиль страницы:'));
+    SKINS.forEach(function (s) {
+      var b = el('button', '', en ? s[1] : s[2]);
+      b.type = 'button'; b.dataset.s = s[0]; b.setAttribute('aria-pressed', s[0] === 'classic');
+      b.onclick = function () { window.rlPickSkin(s[0]); };
+      bar.appendChild(b);
+    });
+    document.body.appendChild(bar);
+  }
+  window.addEventListener('popstate', function () {
+    setTimeout(function () { if (!document.querySelector('.card-hero')) { skinBar(false); paintSkin('classic'); } }, 400);
+  });
   // called whenever a profile is shown
   window.rlOnData = function (data) {
     var own = window.__RL_IS_OWNER__;
@@ -165,6 +185,7 @@
     paint(theme);
     paintSkin(skin);
     setTimeout(function () { paintSkin(skin); }, 120);
+    skinBar(!!data._example && !own);
     setTimeout(function () { paint(theme); var box = document.getElementById('rl-consent'); if (box) consent(box); }, 120);
   };
   // called when the owner picks a colour: the choice travels with the profile, so visitors see it too
