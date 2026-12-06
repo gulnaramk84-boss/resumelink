@@ -85,6 +85,42 @@ You onboard, set goals, follow usage, solve blockers with other teams and prepar
 
 Customer goal, how it is measured, who is responsible on both sides, next three steps and known risks.
 
+<!-- deep-dive -->
+## A resume bullet, before and after
+
+- **Before:** "Managed customer accounts and helped them use our product."
+- **After:** "Managed [N] accounts worth [amount]; set up a health score from usage and support data, spotted [N] at-risk accounts early and kept [X]% of them through renewal."
+
+Customer success is judged by retention, adoption and growth. Link what you did to one of those.
+
+## Where AI genuinely helps, and where it does not
+
+- **Helps:** summarising long support threads, drafting follow-ups, finding patterns in feedback, flagging accounts whose usage is dropping.
+- **Does not replace:** understanding the customer's business, difficult conversations, negotiating renewals and building trust.
+- **Needs checks:** any summary or prediction. A model can misread tone or miss context, so review before acting.
+
+## A mini case study you can prepare
+
+Write one page about a real or realistic situation (with names removed):
+
+1. The customer's goal and what was going wrong.
+2. The signals you used: usage, support requests, survey comments.
+3. What you did and in what order.
+4. The outcome, and what you would do differently.
+
+It gives you an answer to the common question "tell me about a customer you saved".
+
+## Skills interviewers look for
+
+- Clear writing and calm communication.
+- Comfort with data: reading usage reports and asking basic questions about them.
+- Understanding of the product well enough to guide customers and give useful feedback to the product team.
+- Honest handling of customer data, including what you may and may not paste into an AI tool.
+
+## Careful with customer data
+
+Do not paste confidential customer information into a public AI tool. Learn your employer's policy and use approved tools. In an interview, mention that you would check this first.
+
 ## How to benchmark pay
 
 Compare current postings for similar titles in your market. For the United States, see the [Bureau of Labor Statistics Occupational Outlook Handbook](https://www.bls.gov/ooh/) for sales and customer service occupations.

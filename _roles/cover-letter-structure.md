@@ -44,3 +44,34 @@ Use a course project, internship, volunteering or family business work: what the
 - Sending one letter everywhere.
 - Claims with no example, such as "hard-working team player".
 - Leaving another company's name from an earlier application.
+
+<!-- deep-dive -->
+## A four-paragraph structure
+
+1. **Why this job and this company (two or three sentences).** Name the role and one specific thing about the employer that you actually find interesting: a product, a project, a stated value. Avoid empty praise.
+2. **Your strongest match.** Choose the one or two requirements in the posting where you are strongest and show them with a result: "You ask for experience reducing support backlog. In my last role I [action], and the backlog fell from [X] to [Y]."
+3. **A second, different strength.** A skill, a tool or a trait with a short example. Do not repeat the resume line by line.
+4. **Close.** Say you would welcome a conversation, mention your availability, and thank the reader.
+
+Keep it to about half a page to one page. If you cannot cut it down, you probably have more than one letter in it.
+
+## Example opening lines
+
+- Weak: "I am writing to apply for the position of Operations Coordinator."
+- Better: "Your post for an Operations Coordinator mentions untangling supplier delays. That is the work I did for two years at [company], where I [result]."
+
+## Match tone to the employer
+
+A startup may welcome a direct and personal voice. A bank, law firm or government office usually expects a more formal one. Read the careers page and the job post; reflect their language without copying it.
+
+## Check before sending
+
+- Spell the company name and the hiring manager's name correctly. If you do not know a name, "Dear Hiring Team" is fine.
+- Remove sentences that would fit any company.
+- Make sure each claim is backed by something in your resume.
+- Save as a PDF with a sensible name, such as "Name-Surname-Cover-Letter".
+- If the posting says no cover letter, do not send one. If it is optional, a short good one can still help.
+
+## When a letter is not needed
+
+Some portals only ask for a resume. In that case, put a one-line "why this role" at the top of your summary or in the message to the recruiter.

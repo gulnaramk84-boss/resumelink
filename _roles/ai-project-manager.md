@@ -86,6 +86,45 @@ You keep data, engineering, product, legal and business people moving together. 
 
 **Discover** (problem and data), **prove** (can quality be reached), **build**, **release** (with monitoring), **improve**. Put a decision gate between stages.
 
+<!-- deep-dive -->
+## A resume bullet, before and after
+
+- **Before:** "Managed AI projects and stakeholders."
+- **After:** "Delivered [N] AI pilots across [teams]; set a go/no-go checkpoint at week [X] based on test results, which led us to stop one project early and move its budget to a pilot that reached production."
+
+## Why AI projects need a different plan
+
+Traditional projects have defined steps. AI projects often hide uncertainty in the data and in model performance. Plan for it:
+
+1. **Start with a small proof of concept** with a clear question: can we reach quality X on this data?
+2. **Set a checkpoint** where the team decides to continue, change or stop, based on measured results.
+3. **Check data early.** Who owns it, is it clean, are you allowed to use it, and how will you keep it updated?
+4. **Plan for evaluation and monitoring,** not only for launch.
+5. **Include non-technical work:** training for users, a support plan, legal and privacy review.
+
+## A template you can show
+
+A one-page plan with these headings: goal, success measure, data sources and owners, risks, phases with go/no-go points, budget and people, communication plan. Share a version with names removed.
+
+## Common risks to name in interviews
+
+- Unclear success criteria, so the project never ends.
+- Data that turns out to be missing or restricted.
+- Stakeholders expecting a perfect system.
+- A pilot that works but nobody owns it afterwards.
+- Costs that grow with usage.
+
+## Skills to demonstrate
+
+- Clear, honest reporting. Say what the data shows, including bad news.
+- Comfort with technical terms, enough to ask good questions of the team.
+- Negotiating scope and time without promising certainty.
+- Tracking decisions, not only tasks.
+
+## Certifications and learning
+
+Project-management certificates can help, but they matter less than a real example. Add a short course on machine-learning basics so you can follow the team's conversations.
+
 ## How to benchmark pay
 
 Compare current postings for AI project, program or delivery manager roles in your market. For the United States, see the [Bureau of Labor Statistics Occupational Outlook Handbook](https://www.bls.gov/ooh/) for project management specialists.

@@ -35,6 +35,41 @@ Choose one situation each week to practise, then ask a colleague what you did we
 
 Long adjective lists with no example.
 
+<!-- deep-dive -->
+## Show soft skills, do not just list them
+
+Writing "excellent communicator" on a resume proves nothing. Recruiters look for evidence: what you did, with whom and what changed. Choose three or four soft skills that matter for the job and attach a short proof to each.
+
+## Examples by skill
+
+| Skill | Weak version | Stronger version |
+| --- | --- | --- |
+| Communication | Excellent communication skills | Wrote weekly updates for a client team of [N] people; cut follow-up questions [X]% |
+| Teamwork | Team player | Coordinated with design and engineering to ship [feature] two weeks before the deadline |
+| Problem solving | Strong problem solver | Traced a recurring [error] to a [cause] and fixed it, which stopped [N] complaints a month |
+| Adaptability | Flexible | Took over [new area] when a colleague left and learned [tool] within [period] |
+| Time management | Good at time management | Handled [N] projects in parallel by keeping a weekly priority list |
+| Leadership | Natural leader | Trained [N] new hires and gave feedback each week; two were promoted within [period] |
+| Conflict handling | Diplomatic | Mediated a disagreement between sales and support and agreed a shared process |
+
+Use only examples that are true. Replace the square brackets with your real figures, or describe the before and after in plain words.
+
+## How to find your own examples
+
+1. List five moments at work or in study where something went well, or went wrong and you fixed it.
+2. For each, write what the situation was, what you did and what happened.
+3. Mark which soft skill that story demonstrates.
+
+These stories also become your interview answers.
+
+## Which skills fit which roles
+
+Look at the job post for hints. Words such as "stakeholders", "cross-functional" or "client-facing" suggest communication and negotiation. "Fast-paced" or "ambiguous" hints at adaptability. "Mentoring" or "ownership" points to leadership. Use the same words if they are honest descriptions of you.
+
+## Where to place them
+
+Put the strongest evidence inside your experience bullets, not in a separate list. A short "Skills" line can still include two or three, but the bullets do the convincing.
+
 ## Useful resources
 
 - [O*NET](https://www.onetonline.org): skills by occupation

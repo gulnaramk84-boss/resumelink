@@ -85,6 +85,43 @@ A typical project: define the visual task with the people who will use it, colle
 
 They look for evidence of end-to-end thinking: a clear problem, a careful test set, honest error analysis and a working demo. Even a modest project with a thoughtful write-up beats a long list of courses.
 
+<!-- deep-dive -->
+## A resume bullet, before and after
+
+- **Before:** "Developed computer vision models."
+- **After:** "Trained an image classifier for [inspection task] on [N] labelled images; improved recall on defective items from [X]% to [Y]% by fixing label errors and adding examples of [hard case]; deployed it on [device] at [N] ms per image."
+
+Computer vision work is judged on metrics that match the real cost of mistakes. Missing a defect and flagging a good item are not equally bad.
+
+## A project you can complete in two to three weeks
+
+1. Choose a narrow task with a clear cost of error: detecting damaged packaging, counting items, reading meter values.
+2. Collect or find a dataset, and split it so that images from the same scene do not appear in both training and test sets.
+3. Start with a pretrained model and fine-tune it, not from scratch.
+4. Evaluate with a confusion matrix and look at the failure images by hand.
+5. Test under changed conditions: low light, blur, a different camera angle.
+6. Measure speed and memory on the hardware you intend to use.
+7. Write a short README listing the failure cases honestly.
+
+## Typical pitfalls
+
+- Data leakage between training and test images.
+- A dataset that does not look like real production images.
+- Reporting accuracy when the classes are imbalanced.
+- Ignoring privacy when images show people or places.
+- Forgetting to monitor performance after deployment as the camera or conditions change.
+
+## Questions interviewers may ask
+
+- How would you collect and label data for a new defect type?
+- What would you do if accuracy is high in testing and low in the factory?
+- How do you choose between a heavier and a lighter model?
+- How would you handle images of people responsibly?
+
+## Show your range
+
+If you can, show one example of deploying a model, not only training it: converting it, running it on a small device or a server, and measuring latency. Employers need people who can bring models into use.
+
 ## How to benchmark pay
 
 Pay varies widely by country, industry and seniority. Compare five current postings for titles like computer vision engineer, machine learning engineer or applied scientist in your market. For the United States, see the [Bureau of Labor Statistics Occupational Outlook Handbook](https://www.bls.gov/ooh/) for related computer and information research occupations.

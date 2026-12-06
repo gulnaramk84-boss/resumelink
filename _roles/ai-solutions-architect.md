@@ -86,6 +86,45 @@ You discover requirements, design, prototype, review risks and guide delivery.
 
 Context, options considered, choice, consequences and when to revisit.
 
+<!-- deep-dive -->
+## A resume bullet, before and after
+
+- **Before:** "Designed AI solutions for clients."
+- **After:** "Designed a document-processing solution for [client type] that combined OCR, a language model and a human review step; agreed the design with [N] stakeholders and reduced manual handling time by [X]% in a pilot."
+
+Architects are hired for judgement. Show the trade-off you made and how you checked it worked.
+
+## A decision record you can show
+
+A one-page architecture decision record is a strong portfolio item. Use this structure:
+
+1. **Context.** What the business needs and the constraints (budget, data sensitivity, existing systems).
+2. **Options.** Two or three real alternatives, such as a hosted model API, an open model on your own servers, or a simple rules-based tool.
+3. **Decision.** The option you chose and why.
+4. **Risks.** Privacy, accuracy, cost, vendor dependence.
+5. **How we will know.** Metrics and a review date.
+
+Remove client names and confidential details before sharing.
+
+## What the role covers day to day
+
+- Turning a vague business idea into a design that a team can build.
+- Choosing between building, buying and combining existing services.
+- Checking data access, security and compliance early.
+- Estimating cost and effort, and saying when the answer is "do not use AI for this".
+- Explaining the design to technical and non-technical people.
+
+## Skills interviewers look for
+
+- Cloud and integration basics, plus the ability to read code even if you write less of it.
+- Understanding of how language models fail: made-up answers, inconsistent output, cost growth.
+- Clear writing and diagrams.
+- Comfort asking uncomfortable questions about data and risk.
+
+## Typical interview exercise
+
+You may be asked to design a system for a described scenario, for example an internal assistant that answers staff questions from company documents. Talk through data sources, access control, how answers are checked, how you handle wrong answers, monitoring and cost. State your assumptions out loud.
+
 ## How to benchmark pay
 
 Compare current postings for similar titles in your market. For the United States, see the [Bureau of Labor Statistics Occupational Outlook Handbook](https://www.bls.gov/ooh/) for computer network architects and software developers.

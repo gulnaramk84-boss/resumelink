@@ -38,3 +38,38 @@ Be careful if asked to pay a fee, buy equipment from a given seller, receive and
 ## Stay connected
 
 Schedule contact with people. Working alone all week wears many people down.
+
+<!-- deep-dive -->
+## Show employers that you can work alone
+
+Remote employers worry about communication, reliability and focus. You can answer all three on your resume and in interviews with concrete evidence.
+
+## Evidence to include
+
+- **Remote or distributed experience.** If you worked with people in other time zones, say how many and which tools you used: "Coordinated with a team across [N] time zones using [Slack, Jira, Notion]".
+- **Written communication.** Link to documentation, reports or articles you wrote. Remote teams run on writing.
+- **Self-management.** Describe a project where you set your own milestones, tracked progress and delivered without close supervision.
+- **Reliable setup.** A stable internet connection, a quiet workspace and backup options are basics, but they are worth mentioning if asked.
+
+## A resume line that helps
+
+"Delivered [project] fully remotely with a team of [N], with daily written updates and weekly video calls; shipped on schedule."
+
+## Questions to ask about the role
+
+- How does the team communicate, and what hours of overlap are expected?
+- Is it fully remote, hybrid or "remote in one country"? Are there location restrictions for tax or legal reasons?
+- How are performance and priorities set, and how are new people onboarded?
+- Which equipment or internet costs does the company cover?
+
+## Check the practical details before you accept
+
+Working for a company in another country can involve taxes, contracts and rules about who can legally employ you. Ask whether you will be an employee or a contractor, and what that means for insurance, paid leave and invoices. If it is unclear, ask for advice from a local accountant or lawyer.
+
+## Protect your well-being
+
+Set start and finish times, take breaks, and build a routine that includes time away from the screen. Remote work can blur the line between work and home, so agree your availability in advance.
+
+## Be careful with remote job offers
+
+Be wary of postings that promise high pay for little work, ask you to pay for equipment, or move the conversation to a private messenger straight away. A real employer does not ask you to pay to get a job.

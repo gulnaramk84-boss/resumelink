@@ -86,6 +86,43 @@ You prepare text, train or prompt models, evaluate, deploy and monitor.
 
 Read a hundred mistakes and group them before changing the model.
 
+<!-- deep-dive -->
+## A resume bullet, before and after
+
+- **Before:** "Worked on natural language processing projects."
+- **After:** "Built a text classifier that routes [N] support tickets a month to the right team; evaluated on [N] hand-labelled examples and improved accuracy from [X]% to [Y]% by fixing label errors and adding [method]."
+
+Say what the text was, what the model decided, how you measured it and what changed for users.
+
+## A portfolio project you can finish in two to three weeks
+
+1. Choose a real, small problem: classify support messages, extract dates and amounts from invoices, or group survey comments by topic.
+2. Collect or label at least a few hundred examples and keep a held-out test set that you never train on.
+3. Build a simple baseline first (for example keyword rules or a linear model on text features).
+4. Compare it to a pretrained language model, either fine-tuned or used through prompts.
+5. Report the numbers with errors you looked at by hand: which examples fail, and why?
+6. Note the cost and speed of each approach.
+
+A baseline and an honest comparison is more convincing than a leaderboard-style result on a famous dataset.
+
+## Where NLP projects go wrong
+
+- Labels that disagree with each other, so the model is judged against noise.
+- Training and test data that overlap, which inflates results.
+- Ignoring languages, dialects or spelling variants of your real users.
+- Using a large model for a task a rule or a small model would do cheaper and faster.
+
+## Questions interviewers may ask
+
+- How would you evaluate a model whose answers are free text?
+- When would you choose retrieval over fine-tuning?
+- How do you handle personal information in text data?
+- What would you do if the model works well on English but badly on another language your users write in?
+
+## Link it to the job
+
+Look at the text the company actually handles (emails, reviews, documents, chats) and describe a small project on a similar sample. It shows you can connect the technique to their problem.
+
 ## How to benchmark pay
 
 Compare current postings for similar titles in your market. For the United States, see the [Bureau of Labor Statistics Occupational Outlook Handbook](https://www.bls.gov/ooh/) for software developers and data scientists.

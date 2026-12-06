@@ -86,6 +86,43 @@ You spend your time with users, engineers, designers and data people, turning a 
 
 Outcomes first, tools second. A good bullet names the user problem, the decision you made, the measure you used and the result. If you worked on AI features, include how you evaluated quality and how you handled risk.
 
+<!-- deep-dive -->
+## A resume bullet, before and after
+
+- **Before:** "Managed an AI-powered product."
+- **After:** "Led the launch of [feature] using a language model to [task]; defined the success metric (task completed without edits), ran a test with [N] users and decided not to ship the first version because of [issue]; the second version reached [X]% completion."
+
+Notice the last part. Showing that you stopped or changed something because of evidence is a strong signal for this role.
+
+## What is different about AI products
+
+- **Output varies.** The same input can give different answers, so you test with sets of examples, not single cases.
+- **Quality has levels.** "Works" is a range. Decide what is good enough and what happens when it is wrong.
+- **Costs scale with use.** Each request may cost money, so pricing and limits matter.
+- **Trust and safety are product work.** Think about wrong answers, harmful output, private data and how users can report problems.
+
+## A short product document you can show
+
+Write a one-page product brief for an AI feature:
+
+1. The user and their problem.
+2. Why a model is a good fit, and when a simpler solution is better.
+3. The success metric and the failure cases that matter most.
+4. An evaluation plan: a set of realistic examples, who reviews them, and the pass mark.
+5. What the user sees when the model is unsure or wrong.
+6. Costs and the privacy approach.
+
+## Interview questions to prepare for
+
+- How would you decide whether to build this feature with a model at all?
+- How would you measure the quality of answers that are not simply right or wrong?
+- Describe a time you changed your plan because of data.
+- How do you work with engineers and data scientists when results are uncertain?
+
+## Get your hands dirty
+
+You do not need to build models, but you should try the tools your product uses, write real prompts, read failure examples and speak the language of the team.
+
 ## How to benchmark pay
 
 Pay for product roles varies widely by country, company stage and seniority, so published averages mislead. Collect five current postings for similar titles in your market and compare the stated ranges. For the United States, see the [Bureau of Labor Statistics Occupational Outlook Handbook](https://www.bls.gov/ooh/) for related management and analyst occupations.

@@ -86,6 +86,43 @@ You build pipelines, deploy, monitor, debug and help data scientists ship safely
 
 Service health, input data, prediction quality and cost.
 
+<!-- deep-dive -->
+## A resume bullet, before and after
+
+- **Before:** "Responsible for deploying machine learning models."
+- **After:** "Moved [N] models from notebooks to a repeatable pipeline (build, test, deploy, monitor); cut release time from [X] days to [Y] hours and added alerts for data drift."
+
+The second version names the problem (manual releases), the method (a pipeline with tests and monitoring) and a result you can check. Replace the brackets with your real figures, or describe the change in plain words.
+
+## A portfolio project you can finish in two to three weeks
+
+1. Take a small public dataset and train a simple model. The model does not need to be impressive.
+2. Put the training code in a repository with a pinned environment (a lockfile or container image).
+3. Write tests for the data checks and for the prediction function.
+4. Automate the steps with a CI workflow: test, train, package, deploy to a small service.
+5. Track experiments and model versions with an open-source tool of your choice.
+6. Add a basic monitor: log inputs and predictions, and flag when the input distribution shifts.
+7. Write a short README that explains what breaks, how you would roll back, and what it costs to run.
+
+Hiring managers learn more from a small system with rollback and monitoring than from a high-accuracy model that cannot be reproduced.
+
+## How MLOps differs from neighbouring roles
+
+- **Data scientist:** focuses on building and evaluating models. MLOps focuses on making that work repeatable and reliable in production.
+- **Data engineer:** builds the data pipelines. MLOps often depends on them and adds model-specific concerns such as versioning and drift.
+- **DevOps or platform engineer:** runs infrastructure for software in general. MLOps adds data, experiments and model behaviour that changes over time.
+
+## What interviewers tend to probe
+
+- How would you know that a deployed model has become worse?
+- How do you reproduce a result from six months ago?
+- What would you automate first in a team that deploys by hand?
+- How do you decide between batch and real-time prediction?
+
+## Keywords worth using honestly
+
+Use only tools you have touched: container tools, workflow orchestrators, experiment tracking, model registries, CI/CD systems and cloud platforms. Name the one or two you know well rather than listing twenty.
+
 ## How to benchmark pay
 
 Compare current postings for similar titles in your market. For the United States, see the [Bureau of Labor Statistics Occupational Outlook Handbook](https://www.bls.gov/ooh/) for software developers and data scientists.

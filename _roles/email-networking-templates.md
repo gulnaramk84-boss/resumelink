@@ -49,3 +49,54 @@ Thank them, and later tell them what came of their advice.
 - Long life stories.
 - Attachments nobody asked for.
 - Writing to private addresses found without permission.
+
+<!-- deep-dive -->
+## Principles
+
+A good networking message is short, specific and easy to answer. Say who you are, why you are writing to this person, and one small request. Do not ask a stranger for a job.
+
+## Template 1: asking for a short conversation
+
+```
+Subject: Question about your work in [field]
+
+Hello [name],
+
+I am a [role] interested in moving into [field]. I read your [article / post / talk] on [topic], especially [specific point], and it changed how I think about [detail].
+Would you have 15 minutes in the next few weeks for a short call? I would like to ask two questions about how you started in this area.
+Thank you either way.
+
+[Your name]
+```
+
+## Template 2: following up after a meeting
+
+```
+Subject: Thank you, and one idea
+
+Hello [name], thank you for talking with me about [topic] on [day]. Your advice about [detail] was helpful, and I have already [what you did]. I will let you know how it goes.
+```
+
+## Template 3: reconnecting with an old colleague
+
+```
+Hello [name], it has been a while since [project / team]. I hope you are well. I am looking at roles in [field] and remembered that you moved to [company]. If you have a few minutes sometime, I would love to hear what the work is like.
+```
+
+## Template 4: replying to a recruiter
+
+```
+Hello [name], thank you for reaching out. The [role] sounds interesting. Could you tell me about the salary range, the location or remote policy, and the interview steps? I am available for a call on [days].
+```
+
+## Tips that raise your reply rate
+
+- Personalise the first line. A generic message is easy to ignore.
+- Keep it under about 120 words.
+- Offer something where you can: a relevant article, an introduction, a short answer to a question they posted.
+- Give them an easy way to decline.
+- Follow up once after about a week. Do not send three reminders.
+
+## Keep a simple tracker
+
+Write the name, date, what you asked, the reply and the next step. This avoids contacting the same person twice and helps you thank people when you get a result.

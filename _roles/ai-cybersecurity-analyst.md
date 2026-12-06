@@ -86,6 +86,41 @@ You will spend time reading alerts and logs, deciding what is real, writing up w
 
 **AI for defence:** triage, summarisation, detection ideas and automation, always with human review. **Defence of AI:** securing prompts, data sources, plugins, access and outputs. Employers increasingly want people who can do both.
 
+<!-- deep-dive -->
+## A resume bullet, before and after
+
+- **Before:** "Monitored security alerts using AI tools."
+- **After:** "Triaged [N] alerts a week using a model-assisted queue; wrote detection rules for [threat type] and cut false positives by [X]% while keeping every confirmed incident from the previous quarter detected."
+
+Security employers care about two numbers together: what you catch and how much noise you create.
+
+## Where AI helps an analyst, and where to be careful
+
+- **Helps:** summarising logs, grouping similar alerts, drafting incident notes, suggesting queries, spotting unusual patterns.
+- **Risks:** confident but wrong explanations, leaking sensitive data into outside tools, and attackers who deliberately try to mislead automated systems.
+- **Habit to build:** treat model output as a lead to verify, never as a finding.
+
+## A practice project
+
+1. Use a public, anonymised log dataset or a lab you built yourself.
+2. Write three detection ideas, for example repeated failed logins followed by a success, unusual outbound traffic, or a new process spawned by an office application.
+3. Test each idea and count true and false alerts.
+4. Try a language model to summarise the alerts, and note where it was wrong.
+5. Write an incident note: timeline, evidence, impact, recommended action.
+
+Never run tests on systems you do not own or have written permission to test.
+
+## Learning path
+
+- Networking, operating-system and web basics.
+- Common attack stages and how defenders see them.
+- A query language used by security tools in your target employers.
+- Free labs and capture-the-flag exercises for practice.
+
+## Interview preparation
+
+Expect scenario questions: you see a spike of logins at 3 a.m., what do you check first? Practise structured answers: confirm the signal, scope the impact, contain, collect evidence, communicate, learn. Mention how you would handle sensitive data if you used an AI tool in the process, and why you would verify its answer.
+
 ## How to benchmark pay
 
 Security pay varies widely by country, sector and seniority. Compare five current postings for titles like SOC analyst, security analyst or AI security engineer in your market. For the United States, see the [Bureau of Labor Statistics Occupational Outlook Handbook](https://www.bls.gov/ooh/) entry for information security analysts.

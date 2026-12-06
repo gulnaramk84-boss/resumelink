@@ -89,3 +89,41 @@ Legacy code is code that matters and is hard to change safely. LLMs are good at 
 ## How to show it on a resume
 
 Describe the system, the migration goal, how you protected behaviour (tests), how AI was used and the measured result: fewer defects, faster migration, better coverage, easier onboarding. Mention reviews and security checks. For pay research, see the [Bureau of Labor Statistics Occupational Outlook Handbook](https://www.bls.gov/ooh/) for software developers, and compare current postings in your market.
+
+<!-- deep-dive -->
+## A resume bullet, before and after
+
+- **Before:** "Wrote prompts for an AI feature."
+- **After:** "Built and tested the prompt and output schema for [feature]; created a set of [N] test cases, raised valid-output rate from [X]% to [Y]%, and added retries and validation so bad responses never reached users."
+
+Developer-focused prompting is engineering work: tests, structure and failure handling.
+
+## A small project you can finish in a week
+
+1. Choose a task, such as extracting fields from emails into JSON.
+2. Write a prompt with clear instructions, the output schema and two or three examples.
+3. Create 30 or more test inputs, including awkward ones: empty text, mixed languages, long text.
+4. Write a script that runs all tests, validates the output against the schema and prints a score.
+5. Change one thing at a time (instructions, examples, model, temperature) and record the effect.
+6. Add handling for invalid output: retry with the error message, then fall back.
+
+Publish the tests and the results, including cases that still fail.
+
+## Habits that separate good from average
+
+- Version prompts like code and keep a changelog.
+- Test on realistic data, not on three examples you picked.
+- Use structured output and validate it.
+- Keep secrets and personal data out of prompts unless your policy allows it.
+- Treat any text from users or web pages as untrusted: it may contain instructions meant to hijack the model.
+
+## Questions interviewers may ask
+
+- How do you know a prompt change made things better?
+- How would you reduce cost or response time?
+- What do you do when the model returns malformed output?
+- How would you defend against prompt injection in an app that reads external documents?
+
+## What to put in a portfolio
+
+A repository with the prompt, test set, results table and a README that tells the story: what failed first, what you changed and what is still weak.

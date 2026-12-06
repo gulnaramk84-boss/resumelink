@@ -44,6 +44,39 @@ Check the time and place or link, print or open your resume, prepare clothes and
 Hello [name], thank you for your time. I especially enjoyed discussing [topic]. I am happy to send anything else you need.
 ```
 
+<!-- deep-dive -->
+## Build a one-page sheet for each interview
+
+Keep the sheet on one page so you can scan it in a minute before the call. It should have these blocks:
+
+1. **The role in my own words.** Two sentences on what the job is for and who it helps.
+2. **Three stories.** One about a result you delivered, one about a mistake and what you changed, one about working with a difficult person or constraint. Write each as: situation, what I did, outcome, what I learned.
+3. **Keywords from the posting.** Five skills or tools they stress, and one proof point for each.
+4. **Facts about the company.** Product, customers, a recent news item, their main competitor. One or two facts that show real interest.
+5. **My questions.** Three to five questions for them. See the guide on questions to ask interviewers.
+6. **Logistics.** Time zone, link or address, names of interviewers, who to call if something goes wrong.
+
+## A story template
+
+"At [company] we had [problem]. My task was [responsibility]. I [specific action, with the tool or method]. As a result [measurable or observable change]. What I would do differently is [lesson]."
+
+If you cannot give numbers, describe the before and the after in plain words.
+
+## Practise aloud
+
+Reading answers in your head is not practice. Say them aloud, ideally to a friend or recorded on your phone, and listen for rambling. Each answer should usually fit within about two minutes.
+
+## The night before and the hour before
+
+- Test the video link, microphone and camera or plan your route and arrival time.
+- Have a printed or open copy of your resume and the job post.
+- Prepare a glass of water and a notepad.
+- Do not cram new facts. Review your stories and your questions.
+
+## After the interview
+
+Write down the questions you were asked and how you felt about your answers while you still remember. Send a brief thank-you note the same day, mentioning one specific topic you discussed. This also builds your bank of answers for the next interview.
+
 ## Useful resources
 
 - [O*NET](https://www.onetonline.org): task lists to match your examples
