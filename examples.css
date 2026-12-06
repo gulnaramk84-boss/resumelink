@@ -127,3 +127,63 @@ html body[data-rl-skin="tech"] .card-contacts { background: #0d1b33; border-colo
 html body[data-rl-skin="tech"] a[href*="linkedin.com/jobs"] { color: #070b17 !important; }
 html body[data-rl-skin="punk"] .card-contacts { background: #fff6a8; }
 html body[data-rl-skin="kawaii"] .card-contacts { background: #fff0f8; }
+
+/* BENTO: light, big type, pastel tiles */
+html body[data-rl-skin="bento"], html body[data-rl-skin="bento"] .result-wrap {
+  --green: #3b5bdb !important; --green-dk: #2b44a8 !important; --forest: #1a1a2e !important; --bg: #f1efe9 !important;
+  --surface: #ffffff !important; --mint: #eef1ff !important; --border: #e4e0d6 !important; --text: #1a1a2e !important; --muted: #55556a !important; --faint: #77778a !important;
+}
+html body[data-rl-skin="bento"] { background: #f1efe9 !important; }
+html body[data-rl-skin="bento"] .card { border: 0; border-radius: 28px; box-shadow: 0 2px 0 #00000008, 0 10px 30px #1a1a2e12; }
+html body[data-rl-skin="bento"] .card-hero.rl-holo { background: #dfe7ff !important; }
+html body[data-rl-skin="bento"] .card-hero.rl-holo .resume-title { color: #2b44a8; }
+html body[data-rl-skin="bento"] .card-summary { background: #fff3d6; }
+html body[data-rl-skin="bento"] .card-contacts { background: #e1f5ea; }
+html body[data-rl-skin="bento"] .card-edu { background: #fde4ef; }
+html body[data-rl-skin="bento"] .card-additional { background: #ece4ff; }
+html body[data-rl-skin="bento"] .card-misc, html body[data-rl-skin="bento"] .card-links { background: #e6f1f5; }
+html body[data-rl-skin="bento"] .resume-name, html body[data-rl-skin="bento"] .card-hero.rl-holo .resume-name, html body[data-rl-skin="bento"] .card-hero.rl-holo strong { font-weight: 700; letter-spacing: -.045em; color: #1a1a2e; }
+html body[data-rl-skin="bento"] nav { background: rgba(241,239,233,.92); border-bottom-color: #e4e0d6; }
+
+/* MONO: black and white, huge name */
+html body[data-rl-skin="mono"], html body[data-rl-skin="mono"] .result-wrap {
+  --green: #000000 !important; --green-dk: #000000 !important; --forest: #000000 !important; --bg: #ffffff !important;
+  --surface: #ffffff !important; --mint: #f1f1f1 !important; --border: #000000 !important; --text: #000000 !important; --muted: #2e2e2e !important; --faint: #555555 !important;
+}
+html body[data-rl-skin="mono"] { background: #fff !important; }
+html body[data-rl-skin="mono"] .card { border: 1.5px solid #000; border-radius: 0; box-shadow: none; }
+html body[data-rl-skin="mono"] .card-hero.rl-holo { background: #fff !important; }
+html body[data-rl-skin="mono"] .card-hero.rl-holo .resume-title { color: #000; letter-spacing: .22em; }
+html body[data-rl-skin="mono"] .resume-name, html body[data-rl-skin="mono"] .card-hero.rl-holo .resume-name, html body[data-rl-skin="mono"] .card-hero.rl-holo strong { font-size: clamp(2.4rem, 7vw, 4.6rem); font-weight: 800; letter-spacing: -.055em; line-height: .95; color: #000; text-transform: uppercase; }
+html body[data-rl-skin="mono"] .card-contacts { background: #fff; }
+html body[data-rl-skin="mono"] nav { background: #fff; border-bottom: 1.5px solid #000; }
+
+/* Y2K: acid colours, chrome, stars */
+html body[data-rl-skin="y2k"], html body[data-rl-skin="y2k"] .result-wrap {
+  --green: #e0189e !important; --green-dk: #9a0070 !important; --forest: #1a0b3b !important; --bg: #f6e9ff !important;
+  --surface: #ffffff !important; --mint: #ffe6fa !important; --border: #1a0b3b !important; --text: #1a0b3b !important; --muted: #4b2a7a !important; --faint: #6a4a98 !important;
+}
+html body[data-rl-skin="y2k"] { background: linear-gradient(135deg, #ff7ad9, #c774e8 30%, #ad8cff 55%, #8fa0ee 75%, #8fd8ff) !important; background-attachment: fixed !important; }
+html body[data-rl-skin="y2k"] .card { border: 2px solid #1a0b3b; border-radius: 18px; box-shadow: 5px 5px 0 #00e5ff, 5px 5px 0 2px #1a0b3b; }
+html body[data-rl-skin="y2k"] .card-hero.rl-holo { background: linear-gradient(115deg, #ffd1f4, #c9f3ff 38%, #ffffff 50%, #ffd6fb 68%, #d6c7ff) !important; position: relative; }
+html body[data-rl-skin="y2k"] .card-hero.rl-holo .resume-title { color: #9a0070; }
+html body[data-rl-skin="y2k"] .card-hero::after { content: "\2605"; position: absolute; top: 8px; right: 18px; font-size: 26px; color: #e0189e; text-shadow: 2px 2px 0 #00e5ff; }
+html body[data-rl-skin="y2k"] .resume-name, html body[data-rl-skin="y2k"] .card-hero.rl-holo .resume-name, html body[data-rl-skin="y2k"] .card-hero.rl-holo strong { font-family: "Arial Black", Impact, sans-serif; font-weight: 900; letter-spacing: -.02em; color: #1a0b3b; text-shadow: 2px 2px 0 #00e5ff; }
+html body[data-rl-skin="y2k"] .card-contacts { background: #e8fbff; }
+html body[data-rl-skin="y2k"] nav { background: rgba(255,230,250,.9); border-bottom: 2px solid #1a0b3b; }
+
+/* SCRAPBOOK: paper, tape, slightly crooked cards */
+html body[data-rl-skin="scrapbook"], html body[data-rl-skin="scrapbook"] .result-wrap {
+  --green: #c0452d !important; --green-dk: #8e2f1d !important; --forest: #3b2f26 !important; --bg: #efe6d2 !important;
+  --surface: #fffdf6 !important; --mint: #f6ecd0 !important; --border: #cdbf9e !important; --text: #3b2f26 !important; --muted: #6b5b4b !important; --faint: #86765f !important;
+}
+html body[data-rl-skin="scrapbook"] { background: linear-gradient(#0000 27px, #c9bc9f66 28px) 0 0/100% 28px, #efe6d2 !important; }
+html body[data-rl-skin="scrapbook"] .card { border: 1px solid #cdbf9e; border-radius: 3px; box-shadow: 2px 4px 10px #3b2f2633; }
+html body[data-rl-skin="scrapbook"] .card:nth-child(odd) { transform: rotate(-.4deg); }
+html body[data-rl-skin="scrapbook"] .card:nth-child(even) { transform: rotate(.4deg); }
+html body[data-rl-skin="scrapbook"] .card-hero.rl-holo { background: #fffdf6 !important; transform: none; position: relative; }
+html body[data-rl-skin="scrapbook"] .card-hero::before { content: ""; position: absolute; top: -11px; left: 50%; width: 96px; height: 24px; margin-left: -48px; background: #f2d36bcc; transform: rotate(-3deg); box-shadow: 0 1px 3px #0002; }
+html body[data-rl-skin="scrapbook"] .card-hero.rl-holo .resume-title { color: #c0452d; }
+html body[data-rl-skin="scrapbook"] .resume-name, html body[data-rl-skin="scrapbook"] .card-hero.rl-holo .resume-name, html body[data-rl-skin="scrapbook"] .card-hero.rl-holo strong { font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive; font-weight: 400; color: #3b2f26; }
+html body[data-rl-skin="scrapbook"] .card-contacts { background: #fdf0c8; }
+html body[data-rl-skin="scrapbook"] nav { background: rgba(239,230,210,.94); border-bottom-color: #cdbf9e; }
