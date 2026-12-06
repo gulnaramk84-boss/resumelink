@@ -30,7 +30,7 @@
       education: d.edu.map(function (e) { return { s: e[0] + ' ' + t.ex, d: e[1], y: e[2] }; }),
       languages: d.langs, hobbies: d.hobbies,
       additional: [{ title: t.skills, content: d.skills }, { title: t.courses, content: d.courses }, { title: t.results, content: d.results }, { title: t.want, content: d.want }],
-      _theme: p.theme, _example: true
+      _theme: p.theme, _skin: SKIN_OF[p.mail], _example: true
     };
   }
 
@@ -46,9 +46,11 @@
       education: d.education.map(function (e) { return { s: e[0], d: e[1], y: e[2] }; }),
       languages: d.languages, hobbies: [],
       additional: d.additional.map(function (a) { return { title: a[0], content: a[1] }; }),
-      _theme: f.theme, _example: true
+      _theme: f.theme, _skin: SKIN_OF[f.mail], _example: true
     };
   }
+  // each sample opens (and is shown on the home page) in its own page style
+  var SKIN_OF = { gulnara: 'classic', azat: 'tech', gulmira: 'mono', marina: 'scrapbook', aigerim: 'kawaii', artem: 'punk', ruslan: 'bento', sofia: 'y2k' };
   function find(key) { return PEOPLE.concat(FOUNDERS).filter(function (x) { return x.mail === key; })[0]; }
 
   function card(theme, name, role, meta, line, tagList, open) {
@@ -135,6 +137,7 @@
         ? card(p.theme, d.n, d.role, d.meta, d.line, d.tags, d.open)
         : card(p.theme, d.n, d.r, d.exp + ' · ' + d.city, d.jobs[0][3].split('. ')[0].replace(/\.$/, '') + '.', d.tags, t.open);
       c.dataset.g = p.group;
+      if (SKIN_OF[p.mail] && SKIN_OF[p.mail] !== 'classic') c.classList.add('rl-ex-sk-' + SKIN_OF[p.mail]);
       c.onclick = function () { openExample(p, lang, true); };
       grid.appendChild(c);
     });
