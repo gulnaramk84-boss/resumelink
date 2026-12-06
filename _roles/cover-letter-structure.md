@@ -1,9 +1,9 @@
 ---
 layout: article
 category: "Checklists"
-title: "Cover Letter Structure"
-h1: "Cover Letter Structure: A Short Template That Works"
-description: "A short cover letter with a clear opening, proof, reason and next step, plus templates you can copy."
+title: "Cover Letter Format and Outline: Template You Can Copy"
+h1: "Cover Letter Format and Outline: Template You Can Copy"
+description: "Cover letter format and outline in four parts: role, proof, reason and next step. A copy-ready template and 120 to 200 words."
 action_plan: true
 ---
 ## When to send one
