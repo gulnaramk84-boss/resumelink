@@ -262,4 +262,48 @@
     var own = document.getElementById('rl-consent');
     if (own && window.__RL_RESUME_DATA__ && (!own.firstChild || own.dataset.done !== own.getAttribute('data-lang'))) { own.dataset.done = own.getAttribute('data-lang'); consent(own); }
   }).observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-lang'] });
+
+  // "What you get" card on the home page: it tries on the page styles by itself (stops when touched or chosen)
+  function initMockCycle() {
+    var sec = document.getElementById('result-preview');
+    if (!sec) return false;
+    if (sec.dataset.cycle) return true;
+    var mock = sec.querySelector('.rl-mock'), box = sec.querySelector('.rl-mskins');
+    if (!mock || !box) return false;
+    sec.dataset.cycle = '1';
+    var idx = 0, rounds = 0, timer = null, chosen = false, hovering = false, visible = false;
+    var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var btns = SKINS.map(function (s) {
+      var b = el('button', '');
+      b.type = 'button'; b.dataset.s = s[0];
+      b.onclick = function () { chosen = true; stop(); idx = SKINS.indexOf(s); apply(); };
+      box.appendChild(b);
+      return b;
+    });
+    function apply() {
+      var en = localStorage.getItem('rl_lang') === 'en', s = SKINS[idx];
+      if (s[0] === 'classic') sec.removeAttribute('data-mskin'); else sec.setAttribute('data-mskin', s[0]);
+      mock.classList.remove('rl-mfx'); void mock.offsetWidth; mock.classList.add('rl-mfx');
+      btns.forEach(function (b, i) { b.textContent = en ? SKINS[i][1] : SKINS[i][2]; b.setAttribute('aria-pressed', i === idx); });
+    }
+    function stop() { clearInterval(timer); timer = null; }
+    function start() {
+      if (timer || chosen || reduce || hovering || !visible || rounds >= 2) return;
+      timer = setInterval(function () {
+        idx = (idx + 1) % SKINS.length;
+        if (idx === 0) rounds++;
+        apply();
+        if (rounds >= 2) stop();
+      }, 3200);
+    }
+    ['mouseenter', 'touchstart', 'focusin'].forEach(function (ev) { sec.addEventListener(ev, function () { hovering = true; stop(); }, { passive: true }); });
+    ['mouseleave', 'focusout'].forEach(function (ev) { sec.addEventListener(ev, function () { hovering = false; start(); }); });
+    sec.addEventListener('touchend', function () { setTimeout(function () { hovering = false; start(); }, 4000); }, { passive: true });
+    apply();
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (e) { visible = e[0].isIntersecting; if (visible) start(); else stop(); }, { threshold: 0.4 }).observe(sec);
+    } else { visible = true; start(); }
+    return true;
+  }
+  var mockTries = 0, mockWait = setInterval(function () { if (initMockCycle() || ++mockTries > 100) clearInterval(mockWait); }, 300);
 })();
