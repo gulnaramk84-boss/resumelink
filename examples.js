@@ -151,12 +151,20 @@
     document.body.setAttribute('data-rl-theme', theme);
     [].forEach.call(document.querySelectorAll('.rl-colors button'), function (b) { b.setAttribute('aria-pressed', b.dataset.c === theme); });
   }
+  // page style (tech, punk, kawaii): web page only, never the PDF
+  function paintSkin(skin) {
+    if (skin && skin !== 'classic') document.body.setAttribute('data-rl-skin', skin); else document.body.removeAttribute('data-rl-skin');
+    [].forEach.call(document.querySelectorAll('.rl-skins button'), function (b) { b.setAttribute('aria-pressed', b.dataset.s === (skin || 'classic')); });
+  }
   // called whenever a profile is shown
   window.rlOnData = function (data) {
     var own = window.__RL_IS_OWNER__;
     var theme = data._theme || (own && localStorage.getItem('rl_theme')) || 'green';
+    var skin = data._skin || 'classic';
     if (own) localStorage.setItem('rl_theme', theme);
     paint(theme);
+    paintSkin(skin);
+    setTimeout(function () { paintSkin(skin); }, 120);
     setTimeout(function () { paint(theme); var box = document.getElementById('rl-consent'); if (box) consent(box); }, 120);
   };
   // called when the owner picks a colour: the choice travels with the profile, so visitors see it too
@@ -169,6 +177,16 @@
     if (!id) return;
     clearTimeout(timer);
     timer = setTimeout(function () { save(data, id).catch(function () {}); }, 700);
+  };
+  var skinTimer;
+  window.rlPickSkin = function (skin) {
+    paintSkin(skin);
+    var data = window.__RL_RESUME_DATA__, id = window.__RL_ID;
+    if (!data || data._example || !window.__RL_IS_OWNER__) return;
+    data._skin = skin;
+    if (!id) return;
+    clearTimeout(skinTimer);
+    skinTimer = setTimeout(function () { save(data, id).catch(function () {}); }, 700);
   };
   function save(data, id) {
     if (data._slug) data._id = id;

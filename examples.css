@@ -63,3 +63,67 @@ html:not([data-theme="dark"]) body[data-rl-theme="charcoal"] .result-wrap { --gr
 @media (max-width: 560px) { .rl-ex-grid { grid-template-columns: 1fr; gap: 20px; } .rl-ex .rl-ex-role { min-height: 0; } }
 @media (prefers-reduced-motion: reduce) { .rl-ex { animation: none; } }
 @media print { #examples, #rl-consent, .rl-colors { display: none !important; } }
+
+/* ===== Page styles (skins): only the web page changes, PDF/Word stay as they are ===== */
+.rl-skins { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; font-size: 12px; color: var(--muted); }
+.rl-skins button { font: 500 12.5px 'DM Sans', sans-serif; color: var(--text); background: var(--surface); border: 1px solid var(--border); border-radius: 999px; padding: 7px 14px; cursor: pointer; }
+.rl-skins button[aria-pressed="true"] { background: var(--forest); border-color: var(--forest); color: var(--bg); }
+
+/* TECH */
+html body[data-rl-skin="tech"], html body[data-rl-skin="tech"] .result-wrap {
+  --green: #00e5c0 !important; --green-dk: #38d4ff !important; --forest: #e8f4ff !important; --bg: #070b17 !important;
+  --surface: #0d1426 !important; --mint: #12203a !important; --border: #1f4a5c !important; --text: #d7e6ff !important; --muted: #a8bde0 !important; --faint: #8aa0c8 !important;
+}
+html body[data-rl-skin="tech"] {
+  background: linear-gradient(#00ffc814 1px, transparent 1px) 0 0/40px 40px, linear-gradient(90deg, #00ffc814 1px, transparent 1px) 0 0/40px 40px,
+    radial-gradient(circle at 15% 8%, #1b3a8a 0, transparent 42%), radial-gradient(circle at 88% 85%, #5b1d8f 0, transparent 42%), #070b17 !important;
+  background-attachment: fixed !important;
+}
+html body[data-rl-skin="tech"] .card { border-radius: 8px; border-color: #00e5c055; box-shadow: 0 0 22px #00e5c01f, inset 0 0 0 1px #00e5c022; }
+html body[data-rl-skin="tech"] .card-hero.rl-holo { background: linear-gradient(115deg, #0d1a3a, #12304f 55%, #2a1250) !important; }
+html body[data-rl-skin="tech"] .card-hero.rl-holo .resume-title { color: #00e5c0; }
+html body[data-rl-skin="tech"] .resume-name, html body[data-rl-skin="tech"] .resume-title, html body[data-rl-skin="tech"] .card-label, html body[data-rl-skin="tech"] .exp-pos { font-family: "Cascadia Mono", Consolas, "Courier New", monospace; }
+html body[data-rl-skin="tech"] .resume-name, html body[data-rl-skin="tech"] .card-hero.rl-holo .resume-name, html body[data-rl-skin="tech"] .card-hero.rl-holo strong { color: #00ffd0; text-shadow: 0 0 14px #00ffd055; font-weight: 400; }
+html body[data-rl-skin="tech"] .resume-name::before { content: "> "; opacity: .55; }
+
+/* PUNK */
+html body[data-rl-skin="punk"], html body[data-rl-skin="punk"] .result-wrap {
+  --green: #e0107a !important; --green-dk: #a8085c !important; --forest: #111111 !important; --bg: #ffe600 !important;
+  --surface: #fffdf0 !important; --mint: #ffe94d !important; --border: #111111 !important; --text: #111111 !important; --muted: #2b2b2b !important; --faint: #444444 !important;
+}
+html body[data-rl-skin="punk"] { background: radial-gradient(#11111122 2px, transparent 2.5px) 0 0/18px 18px, repeating-linear-gradient(135deg, #ffe600 0 40px, #ffd900 40px 80px) !important; background-attachment: fixed !important; }
+html body[data-rl-skin="punk"] .card { border: 3px solid #111; border-radius: 3px; box-shadow: 6px 6px 0 #ff1f8f; }
+html body[data-rl-skin="punk"] .card-hero.rl-holo { background: #fffdf0 !important; transform: rotate(-.5deg); }
+html body[data-rl-skin="punk"] .card-hero.rl-holo .resume-title { color: #e0107a; }
+html body[data-rl-skin="punk"] .resume-name, html body[data-rl-skin="punk"] .card-hero.rl-holo .resume-name, html body[data-rl-skin="punk"] .card-hero.rl-holo strong { font-family: Impact, "Arial Black", sans-serif; font-weight: 400; text-transform: uppercase; letter-spacing: .03em; color: #111; }
+html body[data-rl-skin="punk"] .resume-title, html body[data-rl-skin="punk"] .card-label, html body[data-rl-skin="punk"] .exp-pos { font-family: "Courier New", monospace; font-weight: 700; }
+html body[data-rl-skin="punk"] .result-logo { background: #111; color: #ffe600; padding: 2px 10px; }
+
+/* KAWAII */
+html body[data-rl-skin="kawaii"], html body[data-rl-skin="kawaii"] .result-wrap {
+  --green: #d6489b !important; --green-dk: #a8317a !important; --forest: #6b3a7d !important; --bg: #fff0f8 !important;
+  --surface: #fffafc !important; --mint: #ffe3f1 !important; --border: #ffb3da !important; --text: #5a3a6b !important; --muted: #7d5a8f !important; --faint: #9a7ab0 !important;
+}
+html body[data-rl-skin="kawaii"] {
+  background: radial-gradient(#ffffffcc 3px, transparent 4px) 0 0/46px 46px, radial-gradient(#ffd1e8 5px, transparent 6px) 23px 23px/46px 46px,
+    linear-gradient(135deg, #ffc2e2, #d9c2ff 55%, #bfe9ff) !important;
+  background-attachment: fixed !important;
+}
+html body[data-rl-skin="kawaii"] .card { border: 2px dashed #ffb3da; border-radius: 28px; box-shadow: 0 6px 0 #f7a9d3; }
+html body[data-rl-skin="kawaii"] .card-hero.rl-holo { background: linear-gradient(115deg, #ffd6ec, #e6d4ff 55%, #cdeeff) !important; position: relative; }
+html body[data-rl-skin="kawaii"] .card-hero.rl-holo .resume-title { color: #a8317a; }
+html body[data-rl-skin="kawaii"] .card-hero::before { content: "\1F431"; position: absolute; top: -26px; left: 24px; font-size: 40px; line-height: 1; }
+html body[data-rl-skin="kawaii"] .card-hero::after { content: "\2728"; position: absolute; top: 10px; right: 16px; font-size: 22px; animation: rl-twinkle 2.2s ease-in-out infinite; }
+html body[data-rl-skin="kawaii"] .resume-name, html body[data-rl-skin="kawaii"] .card-hero.rl-holo .resume-name, html body[data-rl-skin="kawaii"] .card-hero.rl-holo strong { font-family: "Comic Sans MS", "Segoe Print", cursive; font-weight: 400; color: #c24b97; }
+html body[data-rl-skin="kawaii"] .resume-name::after { content: " \2661"; }
+@keyframes rl-twinkle { 50% { transform: scale(1.35) rotate(18deg); } }
+@media (prefers-reduced-motion: reduce) { html body[data-rl-skin="kawaii"] .card-hero::after { animation: none; } }
+@media print { html body[data-rl-skin] { background: #fff !important; } .rl-skins { display: none !important; } }
+html body[data-rl-skin="tech"] nav { background: rgba(7,11,23,.88); border-bottom-color: #1f4a5c; }
+html body[data-rl-skin="punk"] nav { background: #ffe600; border-bottom: 3px solid #111; }
+html body[data-rl-skin="kawaii"] nav { background: rgba(255,240,248,.9); border-bottom-color: #ffb3da; }
+html body[data-rl-skin="punk"] .nav-cta { background: #111; color: #ffe600 !important; border-radius: 2px; }
+html body[data-rl-skin="tech"] .card-contacts { background: #0d1b33; border-color: #00e5c055; }
+html body[data-rl-skin="tech"] a[href*="linkedin.com/jobs"] { color: #070b17 !important; }
+html body[data-rl-skin="punk"] .card-contacts { background: #fff6a8; }
+html body[data-rl-skin="kawaii"] .card-contacts { background: #fff0f8; }
