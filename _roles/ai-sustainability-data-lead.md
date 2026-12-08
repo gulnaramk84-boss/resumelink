@@ -50,7 +50,7 @@ related_roles:
   - data-provenance-and-ethics
 description: "How to become an AI Sustainability Data Lead: skills, ATS keywords, resume bullet templates, traceable data and quality, interview questions, a plan and official sources."
 partners: [fundan]
-partner_note: "Looking for green finance or grants for sustainability projects in Central Asia? Fundan, one of our other projects, searches open programmes (in Russian)."
+partner_note: "Looking for green finance or grants for sustainability projects in Central Asia? Fundan, one of our other projects, searches open programmes."
 insights:
   - "**Lineage before dashboards.**"
   - "**Automate checks, not judgment.**"

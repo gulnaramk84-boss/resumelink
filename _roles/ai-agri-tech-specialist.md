@@ -50,7 +50,7 @@ related_roles:
   - computer-vision-specialist
 description: "How to become an AgriTech AI Specialist: skills, ATS keywords, resume bullet templates, field validation, interview questions, a step-by-step plan, open data sources and funding resources."
 partners: [fundan, connect4pro]
-partner_note: "Running an agritech project in Kyrgyzstan or Central Asia? Our other projects list open grants, accelerators and investment calls for the region (in Russian)."
+partner_note: "Running an agritech project in Kyrgyzstan or Central Asia? Our other projects list open grants, accelerators and investment calls for the region."
 insights:
   - "**Ground truth matters.** Validate model outputs in the field before advising anyone."
   - "**Connectivity limits design.** Offline use and SMS may matter more than a fancy app."

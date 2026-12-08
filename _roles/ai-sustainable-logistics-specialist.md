@@ -50,7 +50,7 @@ related_roles:
   - ai-environmental-impact-auditor
 description: "How to become an AI Sustainable Logistics Specialist: skills, ATS keywords, resume bullet templates, interview questions, a 30-day plan and trusted sources."
 partners: [fundan]
-partner_note: "Planning a green logistics project in Central Asia? Fundan, one of our other projects, searches grants and green finance (in Russian)."
+partner_note: "Planning a green logistics project in Central Asia? Fundan, one of our other projects, searches grants and green finance."
 insights:
   - "**Empty running is hidden waste.**"
   - "**Urgent orders drive emissions.**"

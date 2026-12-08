@@ -50,7 +50,7 @@ related_roles:
   - ai-public-sector-innovator
 description: "How to become an AI Smart City Coordinator: skills, ATS keywords, resume bullet templates, interview questions, a 30-day plan and trusted sources."
 partners: [fundan, connect4pro]
-partner_note: "Preparing a city project in Central Asia? Our other projects help find grants and follow funding deadlines (in Russian)."
+partner_note: "Preparing a city project in Central Asia? Our other projects help find grants and follow funding deadlines."
 insights:
   - "**Maintenance costs outlive pilots.**"
   - "**Open standards avoid lock-in.**"

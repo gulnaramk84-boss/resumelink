@@ -50,7 +50,7 @@ related_roles:
   - ai-agricultural-yield-specialist
 description: "How to become an AI Environmental Analyst: skills, ATS keywords, resume bullet templates, accuracy checks, interview questions, a plan and open data sources."
 partners: [fundan]
-partner_note: "Running an environmental project in Central Asia? Fundan, one of our other projects, searches open grants and green funding programmes (in Russian)."
+partner_note: "Running an environmental project in Central Asia? Fundan, one of our other projects, searches open grants and green funding programmes."
 insights:
   - "**Report accuracy with every map.**"
   - "**Clouds and seasons mislead.**"

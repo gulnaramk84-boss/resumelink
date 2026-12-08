@@ -50,7 +50,7 @@ related_roles:
   - ai-procurement-specialist
 description: "How to become an AI Education Tech Strategist: skills, ATS keywords, resume bullet templates, tool evaluation and policy, interview questions, a plan and sources."
 partners: [fundan, connect4pro]
-partner_note: "Planning an education project in Central Asia? Our other projects help you find grants and follow funding deadlines (in Russian)."
+partner_note: "Planning an education project in Central Asia? Our other projects help you find grants and follow funding deadlines."
 insights:
   - "**Teacher time is the real budget.**"
   - "**Check whether data can be taken out.**"

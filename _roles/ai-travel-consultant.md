@@ -49,8 +49,6 @@ related_roles:
   - ai-customer-success
   - ai-voice-interaction-designer
 description: "How to become an AI Travel Consultant: skills, ATS keywords, resume bullet templates, interview questions, a 30-day plan and trusted sources."
-partners: [ratekit]
-partner_note: "Setting planning fees? RateKit, one of our other projects, helps you work out a minimum rate."
 insights:
   - "**Verify visa and entry rules at source.**"
   - "**Connection times matter.**"
@@ -78,6 +76,8 @@ resources:
   - { title: "ASTA", url: "https://www.asta.org", note: "travel advisors" }
   - { title: "IATA Travel Centre", url: "https://www.iatatravelcentre.com", note: "entry requirements" }
   - { title: "US Federal Trade Commission: business guidance", url: "https://www.ftc.gov/business-guidance", note: "advertising and consumer rules" }
+partners: [ratekit, academy]
+partner_note: "Setting planning fees, or working with Kyrgyzstan as a destination? Two of our other projects can help."
 ---
 
 ## What the work actually looks like

@@ -49,8 +49,6 @@ related_roles:
   - ai-translation-quality-lead
   - ai-procurement-specialist
 description: "How to become an AI Cross-Cultural Negotiation Specialist: skills, ATS keywords, resume bullet templates, interview questions, a 30-day plan and trusted sources."
-partners: [connect4pro]
-partner_note: "Working on partnerships in Central Asia? Connect4Pro, one of our other projects, tracks funding news and deadlines (in Russian)."
 insights:
   - "**Yes may mean different things.**"
   - "**Decision makers may be absent.**"
@@ -78,6 +76,8 @@ resources:
   - { title: "ICC", url: "https://iccwbo.org", note: "international business rules" }
   - { title: "International Trade Centre", url: "https://www.intracen.org", note: "trade support" }
   - { title: "UNCITRAL", url: "https://uncitral.un.org", note: "trade law" }
+partners: [academy, connect4pro]
+partner_note: "Working with partners in Kyrgyzstan? Our other projects teach Russian and Kyrgyz and track funding news."
 ---
 
 ## What the work actually looks like

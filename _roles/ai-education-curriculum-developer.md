@@ -75,6 +75,8 @@ resources:
   - { title: "UNESCO: AI and education", url: "https://www.unesco.org/en/digital-education/ai-future-learning", note: "guidance" }
   - { title: "W3C Web Accessibility Initiative", url: "https://www.w3.org/WAI/", note: "accessibility" }
   - { title: "CAST: Universal Design for Learning", url: "https://www.cast.org", note: "inclusive design" }
+partners: [academy]
+partner_note: "Do you teach Russian or Kyrgyz? Magnit Academy, one of our other projects, welcomes teachers."
 ---
 
 ## What the work actually looks like

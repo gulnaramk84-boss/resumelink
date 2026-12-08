@@ -76,6 +76,8 @@ resources:
   - { title: "GALA", url: "https://www.gala-global.org", note: "localisation association" }
   - { title: "TAUS", url: "https://www.taus.net", note: "quality resources" }
   - { title: "American Translators Association", url: "https://www.atanet.org", note: "profession" }
+partners: [academy]
+partner_note: "Want Russian or Kyrgyz among your working languages? Magnit Academy is one of our other projects."
 ---
 
 ## What the work actually looks like

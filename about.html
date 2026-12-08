@@ -129,6 +129,8 @@
         <div id="contact-title" style="font-weight: 500; color: var(--forest); margin-bottom: 10px; font-size: 15px;"></div>
         <p id="contact-body" style="font-size: 14px; line-height: 1.8; color: var(--muted);"></p>
     </div>
+
+    <div class="intro-card" id="projects-card" style="margin-top: 20px;"></div>
 </div>
 
 <footer>
@@ -200,6 +202,19 @@ document.getElementById('cards-grid').innerHTML = C.cards.map(card => `
 `).join('');
 document.getElementById('contact-title').textContent = C.contactTitle;
 document.getElementById('contact-body').innerHTML = C.contactBody;
+(function(){
+  var q = '?utm_source=resumelink&utm_medium=about';
+  var items = [
+    ['https://fundan.cc/' + (isEn ? 'en' : ''), 'Fundan.cc', 'Grants, investors and soft loans for Central Asia, with deadlines and official sources.', 'Гранты, инвесторы и льготные кредиты для Центральной Азии: сроки и первоисточники.'],
+    ['https://ratekit.org/', 'RateKit.org', 'Free calculators for freelancers and small businesses.', 'Бесплатные калькуляторы для фрилансеров и малого бизнеса.'],
+    ['https://learn.xpat4.org/', 'Magnit Academy', 'Russian and Kyrgyz courses for foreigners in Kyrgyzstan.', 'Курсы русского и кыргызского для иностранцев в Кыргызстане.']
+  ];
+  document.getElementById('projects-card').innerHTML =
+    '<div style="font-weight:500;color:var(--forest);margin-bottom:10px;font-size:15px">' + (isEn ? 'Our other projects' : 'Другие наши проекты') + '</div>' +
+    items.map(function(i){
+      return '<p style="font-size:14px;line-height:1.8;color:var(--muted);margin-bottom:6px"><a href="' + i[0] + q + '" target="_blank" rel="noopener" style="color:var(--forest);font-weight:500">' + i[1] + '</a>: ' + (isEn ? i[2] : i[3]) + '</p>';
+    }).join('');
+})();
 </script>
 
 

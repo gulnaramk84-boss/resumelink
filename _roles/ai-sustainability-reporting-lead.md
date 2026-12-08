@@ -50,7 +50,7 @@ related_roles:
   - ai-data-curator
 description: "How to become an AI Sustainability Reporting Lead: skills, ATS keywords, resume bullet templates, standards (GRI, ISSB, GHG Protocol), traceable data, interview questions, a plan and official sources."
 partners: [fundan, connect4pro]
-partner_note: "Working on green projects in Kyrgyzstan or Central Asia? Our other projects list grants, green finance and investor programs for the region (in Russian)."
+partner_note: "Working on green projects in Kyrgyzstan or Central Asia? Our other projects list grants, green finance and investor programs for the region."
 insights:
   - "**Traceability is everything.** Each published number should link to a source, a method and an owner."
   - "**Materiality decides focus.** Report what matters to the business and stakeholders, not every possible metric."

@@ -50,7 +50,7 @@ related_roles:
   - ai-augmented-ux-research
 description: "How to become an AI Public Sector Innovation Lead: skills, ATS keywords, resume bullet templates, interview questions, a 30-day plan and trusted sources."
 partners: [fundan, connect4pro]
-partner_note: "Planning a civic or digital government project in Central Asia? Our other projects help find grants and follow funding deadlines (in Russian)."
+partner_note: "Planning a civic or digital government project in Central Asia? Our other projects help find grants and follow funding deadlines."
 insights:
   - "**Fix the process before automating.**"
   - "**Public trust is slow to regain.**"

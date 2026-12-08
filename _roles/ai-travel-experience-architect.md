@@ -49,8 +49,6 @@ related_roles:
   - ai-customer-journey-designer
   - ai-event-planner
 description: "How to become an AI Travel Experience Architect: skills, ATS keywords, resume bullet templates, interview questions, a 30-day plan and trusted sources."
-partners: [fundan, connect4pro]
-partner_note: "Building a tourism project in Central Asia? Our other projects help find grants and follow funding deadlines (in Russian)."
 insights:
   - "**Recommendations can crowd one spot.**"
   - "**Quiet moments matter.**"
@@ -78,6 +76,8 @@ resources:
   - { title: "Global Sustainable Tourism Council", url: "https://www.gstc.org", note: "criteria" }
   - { title: "W3C Web Accessibility Initiative", url: "https://www.w3.org/WAI/", note: "accessibility" }
   - { title: "GDPR (official text, EUR-Lex)", url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj", note: "data protection" }
+partners: [fundan, connect4pro, academy]
+partner_note: "Building a tourism project in Central Asia? Our other projects help find grants and follow funding deadlines, and teach Russian and Kyrgyz."
 ---
 
 ## What the work actually looks like

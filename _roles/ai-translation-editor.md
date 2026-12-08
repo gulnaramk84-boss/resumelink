@@ -49,8 +49,6 @@ related_roles:
   - ai-brand-voice-architect
   - ai-copywriter
 description: "How to become an AI Translation Editor: skills, ATS keywords, resume bullet templates, interview questions, a 30-day plan and trusted sources."
-partners: [ratekit]
-partner_note: "Setting per-word or hourly rates? RateKit, one of our other projects, helps you work out the minimum you need."
 insights:
   - "**Fluency hides omissions.**"
   - "**Numbers and names need checking.**"
@@ -78,6 +76,8 @@ resources:
   - { title: "American Translators Association", url: "https://www.atanet.org", note: "certification" }
   - { title: "ISO 18587: post-editing", url: "https://www.iso.org/standard/62970.html", note: "standard overview" }
   - { title: "TAUS", url: "https://www.taus.net", note: "translation quality" }
+partners: [ratekit, academy]
+partner_note: "Setting per-word or hourly rates, or adding Russian or Kyrgyz to your languages? Two of our other projects can help."
 ---
 
 ## What the work actually looks like

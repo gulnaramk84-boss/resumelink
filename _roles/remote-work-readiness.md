@@ -5,6 +5,8 @@ title: "Remote Work Readiness"
 h1: "Are You Ready for Remote Work?"
 description: "A checklist for equipment, habits, communication and avoiding scams."
 action_plan: true
+partners: [academy]
+partner_note: "Working remotely from Kyrgyzstan? Magnit Academy, one of our other projects, teaches Russian and Kyrgyz."
 ---
 ## Checklist
 
