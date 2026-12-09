@@ -50,7 +50,7 @@ related_roles:
   - ai-digital-wellness-advocate
 description: "How to become an AI Personalized Nutrition Specialist: skills, ATS keywords, resume bullet templates, interview questions, a 30-day plan and trusted sources."
 partners: [ratekit]
-partner_note: "Running a private practice? RateKit, one of our other projects, helps you work out a minimum consultation rate."
+partner_note: "Running a private practice? RateKit helps you work out a minimum consultation rate."
 insights:
   - "**Logs are often incomplete.**"
   - "**Watch for disordered eating.**"

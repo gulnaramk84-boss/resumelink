@@ -50,7 +50,7 @@ related_roles:
   - ai-hallucination-mitigation-framework
 description: "How to become an AI Hallucination Manager (Creative): skills, ATS keywords, resume bullet templates, interview questions, a 30-day plan and trusted sources."
 partners: [ratekit]
-partner_note: "Editing or writing for clients? RateKit, one of our other projects, helps you work out a minimum rate."
+partner_note: "Editing or writing for clients? RateKit helps you work out a minimum rate."
 insights:
   - "**Models forget character details.**"
   - "**Real names create legal risk.**"

@@ -50,7 +50,7 @@ related_roles:
   - freelance-to-fulltime
 description: "How to become an AI Copywriter: skills, ATS keywords, resume bullet templates, how to write with AI without sounding generic, interview questions, a step-by-step plan and trusted resources."
 partners: [ratekit]
-partner_note: "Writing freelance? RateKit, one of our other projects, offers free calculators for your minimum rate, project pricing and payment-fee costs."
+partner_note: "Writing freelance? RateKit offers free calculators for your minimum rate, project pricing and payment-fee costs."
 insights:
   - "**Research is the edge.** Customer interviews, reviews and support tickets give you words and objections no tool has."
   - "**Use AI for options, not final answers.** Generate many angles quickly, then choose and rewrite with a clear idea."

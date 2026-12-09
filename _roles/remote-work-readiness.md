@@ -6,7 +6,7 @@ h1: "Are You Ready for Remote Work?"
 description: "A checklist for equipment, habits, communication and avoiding scams."
 action_plan: true
 partners: [academy]
-partner_note: "Working remotely from Kyrgyzstan? Magnit Academy, one of our other projects, teaches Russian and Kyrgyz."
+partner_note: "Working remotely from Kyrgyzstan? Magnit Academy teaches Russian and Kyrgyz."
 ---
 ## Checklist
 
@@ -31,7 +31,7 @@ Blocked by: ...
 
 ## Check the conditions
 
-Ask about time zones, equipment, contract type, taxes and how you will be paid. If you are a contractor, compare real take-home pay; [RateKit](https://ratekit.org/?utm_source=resumelink&utm_medium=guide&utm_campaign=job-search), one of our other projects, can help.
+Ask about time zones, equipment, contract type, taxes and how you will be paid. If you are a contractor, compare real take-home pay; [RateKit](https://ratekit.org/?utm_source=resumelink&utm_medium=guide&utm_campaign=job-search) can help.
 
 ## Avoid scams
 

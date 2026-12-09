@@ -77,7 +77,7 @@ resources:
   - { title: "International Trade Centre", url: "https://www.intracen.org", note: "trade support" }
   - { title: "UNCITRAL", url: "https://uncitral.un.org", note: "trade law" }
 partners: [academy, connect4pro]
-partner_note: "Working with partners in Kyrgyzstan? Our other projects teach Russian and Kyrgyz and track funding news."
+partner_note: "Working with partners in Kyrgyzstan? These services teach Russian and Kyrgyz and track funding news."
 ---
 
 ## What the work actually looks like

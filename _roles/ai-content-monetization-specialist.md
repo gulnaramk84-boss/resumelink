@@ -50,7 +50,7 @@ related_roles:
   - semantic-seo-mastery
 description: "How to become an AI Content Monetization Specialist: skills, ATS keywords, resume bullet templates, revenue models and disclosure, interview questions and a plan."
 partners: [ratekit]
-partner_note: "Selling content services yourself? RateKit, one of our other projects, helps you work out the minimum rate that makes the work worth it."
+partner_note: "Selling content services yourself? RateKit helps you work out the minimum rate that makes the work worth it."
 insights:
   - "**Trust is the asset.**"
   - "**Revenue per reader matters more than raw views.**"

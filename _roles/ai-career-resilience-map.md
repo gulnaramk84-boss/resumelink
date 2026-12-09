@@ -48,7 +48,7 @@ related_roles:
   - ai-talent-strategy-analyst
 description: "A practical guide to career resilience in the AI era: analyse tasks, choose skills that last, run small experiments, plan money and networks, with ATS keywords, interview questions and trusted sources."
 partners: [ratekit]
-partner_note: "A money buffer is part of resilience. RateKit, one of our other projects, offers free calculators to work out rates and compare income options."
+partner_note: "A money buffer is part of resilience. RateKit offers free calculators to work out rates and compare income options."
 insights:
   - "**Audit tasks, not titles.** Jobs are bundles of tasks, and AI affects them unevenly."
   - "**Use AI on your own work.** Hands-on experiments show limits faster than articles."

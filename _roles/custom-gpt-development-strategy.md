@@ -50,7 +50,7 @@ related_roles:
   - ai-solutions-architect
 description: "How to become a Custom GPT Developer: skills, ATS keywords, resume bullet templates, interview questions, a 30-day plan and trusted sources."
 partners: [ratekit]
-partner_note: "Building assistants for clients? RateKit, one of our other projects, helps you work out a minimum rate."
+partner_note: "Building assistants for clients? RateKit helps you work out a minimum rate."
 insights:
   - "**Clean documents matter more than clever prompts.**"
   - "**Keep a test set.**"

@@ -50,7 +50,7 @@ related_roles:
   - ai-digital-twin-operator
 description: "How to become an AI Digital Twin Specialist: skills, ATS keywords, resume bullet templates, interview questions, a 30-day plan and trusted sources."
 partners: [ratekit]
-partner_note: "Building assistants for clients? RateKit, one of our other projects, helps you work out a minimum rate."
+partner_note: "Building assistants for clients? RateKit helps you work out a minimum rate."
 insights:
   - "**It will say things the person never said.**"
   - "**Old views linger.**"

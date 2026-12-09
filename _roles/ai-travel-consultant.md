@@ -77,7 +77,7 @@ resources:
   - { title: "IATA Travel Centre", url: "https://www.iatatravelcentre.com", note: "entry requirements" }
   - { title: "US Federal Trade Commission: business guidance", url: "https://www.ftc.gov/business-guidance", note: "advertising and consumer rules" }
 partners: [ratekit, academy]
-partner_note: "Setting planning fees, or working with Kyrgyzstan as a destination? Two of our other projects can help."
+partner_note: "Setting planning fees, or working with Kyrgyzstan as a destination? These services can help."
 ---
 
 ## What the work actually looks like

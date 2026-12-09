@@ -50,7 +50,7 @@ related_roles:
   - ai-creative-director
 description: "How to become an AI Storytelling Specialist: skills, ATS keywords, resume bullet templates, interview questions, a 30-day plan and trusted sources."
 partners: [fundan, connect4pro]
-partner_note: "Telling the story of a social or startup project in Central Asia? Our other projects help find grants and follow funding deadlines."
+partner_note: "Telling the story of a social or startup project in Central Asia? These services help find grants and follow funding deadlines."
 insights:
   - "**Conflict gives a story shape.**"
   - "**One person beats a crowd.**"

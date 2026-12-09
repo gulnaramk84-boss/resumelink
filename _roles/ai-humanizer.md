@@ -50,7 +50,7 @@ related_roles:
   - ai-editorial-director
 description: "How to become an AI Content Humanizer: skills, ATS keywords, resume bullet templates, interview questions, a 30-day plan and trusted sources."
 partners: [ratekit]
-partner_note: "Editing as a freelancer? RateKit, one of our other projects, helps you work out a minimum rate before quoting per word or hour."
+partner_note: "Editing as a freelancer? RateKit helps you work out a minimum rate before quoting per word or hour."
 insights:
   - "**Cut the first paragraph and see.**"
   - "**Check every number and name.**"

@@ -50,7 +50,7 @@ related_roles:
   - ai-sales-enablement
 description: "How to become an AI Content Strategist: skills, ATS keywords, resume bullet templates, how to combine AI drafting with human editing, interview questions, a step-by-step plan and trusted resources."
 partners: [ratekit]
-partner_note: "Freelancing as a content strategist? RateKit, one of our other projects, has free calculators to work out your minimum rate and compare freelance income with a salary."
+partner_note: "Freelancing as a content strategist? RateKit has free calculators to work out your minimum rate and compare freelance income with a salary."
 insights:
   - "**Strategy is choosing what not to publish.** Fewer, better pieces tied to real audience questions beat a high volume of generic posts."
   - "**Add something AI cannot.** Original data, interviews, tests and expert comments make content worth reading and citing."

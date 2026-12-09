@@ -36,7 +36,7 @@ Pay, bonus rules, probation, hours and review date.
 
 ## If you freelance
 
-Include taxes, holidays and unpaid hours in your rate. [RateKit](https://ratekit.org/?utm_source=resumelink&utm_medium=guide&utm_campaign=job-search), one of our other projects, has free calculators.
+Include taxes, holidays and unpaid hours in your rate. [RateKit](https://ratekit.org/?utm_source=resumelink&utm_medium=guide&utm_campaign=job-search) has free calculators.
 
 <!-- deep-dive -->
 ## Prepare a range, not a single number

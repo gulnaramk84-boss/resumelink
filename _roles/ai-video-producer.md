@@ -50,7 +50,7 @@ related_roles:
   - ai-creative-workflow-optimizer
 description: "How to become an AI Video Producer: skills, ATS keywords, resume bullet templates, interview questions, a 30-day plan and trusted sources."
 partners: [ratekit]
-partner_note: "Quoting video projects? RateKit, one of our other projects, helps you work out a minimum rate."
+partner_note: "Quoting video projects? RateKit helps you work out a minimum rate."
 insights:
   - "**Agree revision rounds up front.**"
   - "**Back up twice.**"

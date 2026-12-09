@@ -50,7 +50,7 @@ related_roles:
   - ai-social-media-manager
 description: "How to become an AI Event Planner: skills, ATS keywords, resume bullet templates, interview questions, a 30-day plan and trusted sources."
 partners: [ratekit]
-partner_note: "Planning events as a freelancer? RateKit, one of our other projects, helps you work out a minimum rate that covers preparation days."
+partner_note: "Planning events as a freelancer? RateKit helps you work out a minimum rate that covers preparation days."
 insights:
   - "**Confirm suppliers in writing.**"
   - "**Accessibility is part of planning.**"

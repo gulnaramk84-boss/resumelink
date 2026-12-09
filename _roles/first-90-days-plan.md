@@ -50,7 +50,7 @@ related_roles:
   - freelance-to-fulltime
 description: "How to become an Onboarding Strategist and how to plan your own first 90 days: skills, ATS keywords, resume bullet templates, a practical 30-60-90 plan, interview questions and trusted resources."
 partners: [ratekit]
-partner_note: "Starting a new job? Check your take-home pay first. RateKit, one of our other projects, offers free calculators to convert salary to hourly pay and compare offers."
+partner_note: "Starting a new job? Check your take-home pay first. RateKit offers free calculators to convert salary to hourly pay and compare offers."
 insights:
   - "**Day one starts before day one.** Send equipment, access and a simple plan in advance so people can focus on learning, not waiting."
   - "**Early wins build confidence.** Give new people one small, real task in the first week."

@@ -50,7 +50,7 @@ related_roles:
   - ai-augmented-scientific-literacy
 description: "How to become an AI-Assisted Independent Journalist: skills, ATS keywords, resume bullet templates, interview questions, a 30-day plan and trusted sources."
 partners: [fundan, connect4pro, ratekit]
-partner_note: "Looking for media grants in Central Asia or pricing freelance work? Our other projects help with funding searches and rate calculations."
+partner_note: "Looking for media grants in Central Asia or pricing freelance work? These services help with funding searches and rate calculations."
 insights:
   - "**Check quotes against audio.**"
   - "**One strong beat beats many topics.**"

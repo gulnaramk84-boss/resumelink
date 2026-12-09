@@ -50,7 +50,7 @@ related_roles:
   - data-provenance-and-ethics
 description: "How to become an AI Real Estate Investment Analyst: skills, ATS keywords, resume bullet templates, underwriting and due diligence, interview questions, a plan and resources."
 partners: [connect4pro]
-partner_note: "Looking at property or business opportunities in Kyrgyzstan? Connect4Pro, one of our other projects, lists business sales, land plots and investment calls (in Russian)."
+partner_note: "Looking at property or business opportunities in Kyrgyzstan? Connect4Pro lists business sales, land plots and investment calls (in Russian)."
 insights:
   - "**Stress the assumptions.** Test vacancy, rates and costs."
   - "**Check title and legal status** before the spreadsheet."

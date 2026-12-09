@@ -50,7 +50,7 @@ related_roles:
   - ai-supply-chain-specialist
 description: "How to become an AI Agricultural Yield Specialist: skills, ATS keywords, resume bullet templates, field validation, interview questions, a plan and open data sources."
 partners: [fundan, connect4pro]
-partner_note: "Working on an agriculture project in Central Asia? Our other projects help you find grants and follow funding deadlines."
+partner_note: "Working on an agriculture project in Central Asia? These services help you find grants and follow funding deadlines."
 insights:
   - "**Ground truth beats a nice map.**"
   - "**One season proves little.**"

@@ -50,7 +50,7 @@ related_roles:
   - ai-wellness-coach
 description: "How to become a Digital Minimalism Consultant: skills, ATS keywords, resume bullet templates, interview questions, a 30-day plan and trusted sources."
 partners: [ratekit]
-partner_note: "Offering workshops? RateKit, one of our other projects, helps you work out a minimum rate."
+partner_note: "Offering workshops? RateKit helps you work out a minimum rate."
 insights:
   - "**Removing needs a replacement habit.**"
   - "**Team norms beat personal willpower.**"

@@ -50,7 +50,7 @@ related_roles:
   - the-economics-of-meaningful-work
 description: "How makers present craft and AI skills: ATS keywords, resume bullet templates, honest labelling, pricing, interview questions, a plan and resources."
 partners: [ratekit]
-partner_note: "Pricing handmade or custom work? RateKit, one of our other projects, helps you work out a minimum rate per hour."
+partner_note: "Pricing handmade or custom work? RateKit helps you work out a minimum rate per hour."
 insights:
   - "**Process is part of the value.**"
   - "**A generated image may be impossible to build.**"

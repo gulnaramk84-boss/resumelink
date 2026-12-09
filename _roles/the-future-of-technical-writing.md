@@ -50,7 +50,7 @@ related_roles:
   - the-future-of-personal-knowledge-management
 description: "How to become an AI Technical Writer: skills, ATS keywords, resume bullet templates, interview questions, a 30-day plan and trusted sources."
 partners: [ratekit]
-partner_note: "Writing documentation freelance? RateKit, one of our other projects, helps you work out a minimum rate."
+partner_note: "Writing documentation freelance? RateKit helps you work out a minimum rate."
 insights:
   - "**Examples are read first.**"
   - "**One task per page.**"

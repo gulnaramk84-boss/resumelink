@@ -50,7 +50,7 @@ related_roles:
   - ai-and-the-future-of-loneliness
 description: "How to become a Future-Proof Education: skills, ATS keywords, resume bullet templates, interview questions, a 30-day plan and trusted sources."
 partners: [fundan, connect4pro]
-partner_note: "Planning an education or family programme in Central Asia? Our other projects help you find grants and follow funding deadlines."
+partner_note: "Planning an education or family programme in Central Asia? These services help you find grants and follow funding deadlines."
 insights:
   - "**Talk before you block.**"
   - "**Voice and image fakes target children too.**"

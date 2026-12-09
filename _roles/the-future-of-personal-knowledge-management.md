@@ -50,7 +50,7 @@ related_roles:
   - ai-data-curator
 description: "How to become a Personal Knowledge Management Specialist: skills, ATS keywords, resume bullet templates, interview questions, a 30-day plan and trusted sources."
 partners: [ratekit]
-partner_note: "Offering setup or coaching services? RateKit, one of our other projects, helps you work out a minimum rate."
+partner_note: "Offering setup or coaching services? RateKit helps you work out a minimum rate."
 insights:
   - "**Retrieval matters more than capture.**"
   - "**Own your files.**"

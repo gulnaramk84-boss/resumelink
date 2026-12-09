@@ -50,7 +50,7 @@ related_roles:
   - ai-copywriter
 description: "How to become an AI Search Optimization Specialist: skills, ATS keywords, resume bullet templates, interview questions, a 30-day plan and trusted sources."
 partners: [ratekit]
-partner_note: "Doing SEO for clients? RateKit, one of our other projects, helps you work out a minimum rate."
+partner_note: "Doing SEO for clients? RateKit helps you work out a minimum rate."
 insights:
   - "**Original information gets cited.**"
   - "**Clear headings help readers and machines.**"

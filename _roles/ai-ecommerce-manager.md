@@ -50,7 +50,7 @@ related_roles:
   - ai-content-strategist
 description: "How to become an AI E-Commerce Manager: skills, ATS keywords, resume bullet templates, conversion and content quality, interview questions, a step-by-step plan and trusted resources."
 partners: [ratekit]
-partner_note: "Selling online? RateKit, one of our other projects, has free calculators for payment-processing fees and VAT, which affect your real margin."
+partner_note: "Selling online? RateKit has free calculators for payment-processing fees and VAT, which affect your real margin."
 insights:
   - "**Margin beats revenue.** Discounts and ads can raise sales while losing money."
   - "**Returns are information.** They show where pages or sizing mislead."

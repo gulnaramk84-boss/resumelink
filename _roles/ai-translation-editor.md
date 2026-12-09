@@ -77,7 +77,7 @@ resources:
   - { title: "ISO 18587: post-editing", url: "https://www.iso.org/standard/62970.html", note: "standard overview" }
   - { title: "TAUS", url: "https://www.taus.net", note: "translation quality" }
 partners: [ratekit, academy]
-partner_note: "Setting per-word or hourly rates, or adding Russian or Kyrgyz to your languages? Two of our other projects can help."
+partner_note: "Setting per-word or hourly rates, or adding Russian or Kyrgyz to your languages? These services can help."
 ---
 
 ## What the work actually looks like

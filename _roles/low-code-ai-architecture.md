@@ -50,7 +50,7 @@ related_roles:
   - ai-remote-ops-specialist
 description: "How to become a Low-Code AI Architect: skills, ATS keywords, resume bullet templates, interview questions, a 30-day plan and trusted sources."
 partners: [ratekit]
-partner_note: "Building automations for clients? RateKit, one of our other projects, helps you work out a minimum rate."
+partner_note: "Building automations for clients? RateKit helps you work out a minimum rate."
 insights:
   - "**Hidden costs rise per run.**"
   - "**Personal accounts break automations.**"

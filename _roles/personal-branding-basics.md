@@ -37,7 +37,7 @@ Do not invent clients, numbers or titles. Respect confidentiality.
 
 ## If you freelance
 
-Set your price from your costs, not from fear. [RateKit](https://ratekit.org/?utm_source=resumelink&utm_medium=guide&utm_campaign=job-search), one of our other projects, has free calculators for a minimum rate.
+Set your price from your costs, not from fear. [RateKit](https://ratekit.org/?utm_source=resumelink&utm_medium=guide&utm_campaign=job-search) has free calculators for a minimum rate.
 
 <!-- deep-dive -->
 ## What a personal brand really is

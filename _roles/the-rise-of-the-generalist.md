@@ -50,7 +50,7 @@ related_roles:
   - career-change-roadmap
 description: "How to become an AI Generalist Strategist: skills, ATS keywords, resume bullet templates, interview questions, a 30-day plan and trusted sources."
 partners: [ratekit]
-partner_note: "Freelancing across several services? RateKit, one of our other projects, helps you work out a minimum rate."
+partner_note: "Freelancing across several services? RateKit helps you work out a minimum rate."
 insights:
   - "**Translation between teams is valuable.**"
   - "**Depth gives credibility.**"

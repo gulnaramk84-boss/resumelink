@@ -50,7 +50,7 @@ related_roles:
   - ai-augmented-public-speaking
 description: "How to become an AI-Assisted Wellness Coach: skills, ATS keywords, resume bullet templates, interview questions, a 30-day plan and trusted sources."
 partners: [ratekit]
-partner_note: "Running your own coaching practice? RateKit, one of our other projects, helps you work out a minimum session rate."
+partner_note: "Running your own coaching practice? RateKit helps you work out a minimum session rate."
 insights:
   - "**Small goals last.**"
   - "**Wearable numbers can cause worry.**"

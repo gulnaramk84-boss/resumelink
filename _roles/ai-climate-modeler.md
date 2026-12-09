@@ -50,7 +50,7 @@ related_roles:
   - sustainable-ai-compute
 description: "How to become an AI Climate Modeler: skills, ATS keywords, resume bullet templates, testing extremes and uncertainty, interview questions, a plan and public data."
 partners: [fundan]
-partner_note: "Planning a climate project in Central Asia? Fundan, one of our other projects, searches open grants and investor programmes."
+partner_note: "Planning a climate project in Central Asia? Fundan searches open grants and investor programmes."
 insights:
   - "**Physics is a test your model must pass.**"
   - "**Random splits leak information in time series.**"

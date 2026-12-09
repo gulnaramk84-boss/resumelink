@@ -50,7 +50,7 @@ related_roles:
   - ai-talent-strategy-analyst
 description: "How to become an AI Business Lead: skills, ATS keywords, resume bullet templates, how to build an honest AI business case, interview questions, a step-by-step plan and trusted sources."
 partners: [connect4pro]
-partner_note: "Growing a business in Kyrgyzstan or Central Asia? Connect4Pro, one of our other projects, lists open grants, investment calls and business guides for the region with deadlines (in Russian)."
+partner_note: "Growing a business in Kyrgyzstan or Central Asia? Connect4Pro lists open grants, investment calls and business guides for the region with deadlines (in Russian)."
 insights:
   - "**Start with the process, not the tool.** A clearly broken workflow with a measurable cost is a better first project than an exciting demo."
   - "**Adoption is the real project.** A tool nobody uses saves nothing. Plan training, champions and feedback from day one."

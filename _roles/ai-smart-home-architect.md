@@ -50,7 +50,7 @@ related_roles:
   - securing-your-digital-likeness
 description: "How to become an AI Smart Home Architect: skills, ATS keywords, resume bullet templates, interview questions, a 30-day plan and trusted sources."
 partners: [ratekit]
-partner_note: "Quoting installation jobs? RateKit, one of our other projects, helps you work out a minimum hourly rate."
+partner_note: "Quoting installation jobs? RateKit helps you work out a minimum hourly rate."
 insights:
   - "**Network quality causes most complaints.**"
   - "**Local control improves privacy.**"

@@ -50,7 +50,7 @@ related_roles:
   - remote-work-readiness
 description: "How to become an AI Remote Operations Specialist: skills, ATS keywords, resume bullet templates, interview questions, a 30-day plan and trusted sources."
 partners: [ratekit]
-partner_note: "Working as a remote contractor? RateKit, one of our other projects, helps compare contractor and employee take-home pay."
+partner_note: "Working as a remote contractor? RateKit helps compare contractor and employee take-home pay."
 insights:
   - "**Decisions need a written home.**"
   - "**Automations fail silently.**"

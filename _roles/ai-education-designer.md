@@ -76,7 +76,7 @@ resources:
   - { title: "W3C Web Accessibility Initiative", url: "https://www.w3.org/WAI/", note: "accessibility standards" }
   - { title: "CAST: Universal Design for Learning", url: "https://www.cast.org", note: "inclusive design framework" }
 partners: [academy]
-partner_note: "Do you teach Russian or Kyrgyz? Magnit Academy, one of our other projects, welcomes teachers."
+partner_note: "Do you teach Russian or Kyrgyz? Magnit Academy welcomes teachers."
 ---
 
 ## What the work actually looks like

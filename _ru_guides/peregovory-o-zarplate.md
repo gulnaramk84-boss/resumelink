@@ -43,4 +43,4 @@ description: "Как узнать рынок, назвать диапазон и
 
 ## Если работаете на себя
 
-Посчитайте минимальную ставку с учётом налогов, отпуска и неоплачиваемых часов. Для этого есть наш проект [RateKit](https://ratekit.org/?utm_source=resumelink&utm_medium=guide&utm_campaign=ru-salary) с бесплатными калькуляторами.
+Посчитайте минимальную ставку с учётом налогов, отпуска и неоплачиваемых часов. Для этого есть полезный сервис [RateKit](https://ratekit.org/?utm_source=resumelink&utm_medium=guide&utm_campaign=ru-salary) с бесплатными калькуляторами.

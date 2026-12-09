@@ -50,7 +50,7 @@ related_roles:
   - ai-supply-chain-risk-manager
 description: "How to become an AI Procurement Specialist: skills, ATS keywords, resume bullet templates, interview questions, a 30-day plan and trusted sources."
 partners: [connect4pro]
-partner_note: "Looking for tenders and funding news in Central Asia? Connect4Pro, one of our other projects, tracks deadlines and official sources (in Russian)."
+partner_note: "Looking for tenders and funding news in Central Asia? Connect4Pro tracks deadlines and official sources (in Russian)."
 insights:
   - "**Clean spend data comes first.**"
   - "**Auto-renewals hide cost.**"

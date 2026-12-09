@@ -50,7 +50,7 @@ related_roles:
   - semantic-seo-mastery
 description: "How to become an AI E-Commerce Merchandiser: skills, ATS keywords, resume bullet templates, search and accurate listings, interview questions, a plan and resources."
 partners: [ratekit]
-partner_note: "Selling or freelancing in e-commerce? RateKit, one of our other projects, offers free business calculators."
+partner_note: "Selling or freelancing in e-commerce? RateKit offers free business calculators."
 insights:
   - "**Zero-result searches are a shopping list.**"
   - "**Do not promote what you cannot ship.**"

@@ -50,7 +50,7 @@ related_roles:
   - ai-augmented-creativity-framework
 description: "How to become an AI-Assisted Music Composer: skills, ATS keywords, resume bullet templates, interview questions, a 30-day plan and trusted sources."
 partners: [ratekit]
-partner_note: "Composing for clients? RateKit, one of our other projects, helps you work out a minimum rate before agreeing a fee."
+partner_note: "Composing for clients? RateKit helps you work out a minimum rate before agreeing a fee."
 insights:
   - "**Read tool licences before release.**"
   - "**Keep project files as proof of work.**"

@@ -210,7 +210,7 @@ document.getElementById('contact-body').innerHTML = C.contactBody;
     ['https://learn.xpat4.org/', 'Magnit Academy', 'Russian and Kyrgyz courses for foreigners in Kyrgyzstan.', 'Курсы русского и кыргызского для иностранцев в Кыргызстане.']
   ];
   document.getElementById('projects-card').innerHTML =
-    '<div style="font-weight:500;color:var(--forest);margin-bottom:10px;font-size:15px">' + (isEn ? 'Our other projects' : 'Другие наши проекты') + '</div>' +
+    '<div style="font-weight:500;color:var(--forest);margin-bottom:10px;font-size:15px">' + (isEn ? 'Useful services' : 'Полезные сервисы') + '</div>' +
     items.map(function(i){
       return '<p style="font-size:14px;line-height:1.8;color:var(--muted);margin-bottom:6px"><a href="' + i[0] + q + '" target="_blank" rel="noopener" style="color:var(--forest);font-weight:500">' + i[1] + '</a>: ' + (isEn ? i[2] : i[3]) + '</p>';
     }).join('');

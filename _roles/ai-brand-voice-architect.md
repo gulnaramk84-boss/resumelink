@@ -50,7 +50,7 @@ related_roles:
   - ai-voice-persona-designer
 description: "How to become an AI Brand Voice Architect: skills, ATS keywords, resume bullet templates, voice guides and review rubrics, interview questions, a plan and style resources."
 partners: [ratekit]
-partner_note: "Offering brand voice work as a freelancer? RateKit, one of our other projects, helps you work out a minimum rate before you quote."
+partner_note: "Offering brand voice work as a freelancer? RateKit helps you work out a minimum rate before you quote."
 insights:
   - "**Examples teach better than adjectives.**"
   - "**Tone changes with the situation, voice stays.**"

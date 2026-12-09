@@ -50,7 +50,7 @@ related_roles:
   - ai-smart-home-architect
 description: "How to become an AI Real Estate Advisor: skills, ATS keywords, resume bullet templates, interview questions, a 30-day plan and trusted sources."
 partners: [ratekit]
-partner_note: "Working on commission or fees? RateKit, one of our other projects, offers free business calculators."
+partner_note: "Working on commission or fees? RateKit offers free business calculators."
 insights:
   - "**Visit before advising.**"
   - "**Fair housing rules apply to ads and algorithms.**"

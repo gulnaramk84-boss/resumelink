@@ -50,7 +50,7 @@ related_roles:
   - the-art-of-ai-storytelling
 description: "How to become an AI-augmented public speaking coach: skills, ATS keywords, resume bullet templates, consent and feedback, pricing, interview questions and a plan."
 partners: [ratekit]
-partner_note: "Coaching as a freelancer? RateKit, one of our other projects, helps you work out a minimum hourly rate that covers preparation time."
+partner_note: "Coaching as a freelancer? RateKit helps you work out a minimum hourly rate that covers preparation time."
 insights:
   - "**One message per talk.**"
   - "**Rehearse questions, not only slides.**"
