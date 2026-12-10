@@ -4,13 +4,25 @@ sitemap_exclude: true
 ---
 # ResumeLink (resumelink.cc)
 
-> ResumeLink is an AI resume builder that turns a PDF resume into an interactive online career profile with an ATS score, a shareable link and a QR code in about 10 seconds. It works in 50+ languages, free to start with no signup. It also publishes resume guides for 190+ emerging AI-era roles and honest comparisons with other resume builders.
+> ResumeLink turns a resume (PDF, DOCX, TXT, pasted text or a link) into a personal online profile with an ATS score, a shareable link, a QR code and a PDF, in about 10 seconds. It is free and needs no signup or password. The owner can pick one of eight page styles (Classic, Bento, Mono, Tech, Y2K, Scrapbook, Punk, Kawaii) and export a picture for social stories. The site also publishes 239 career guides in English, 10 job-search guides in Russian, and comparisons with other resume builders.
+
+## What it is good for
+- Making a resume link to send instead of an attachment (see https://resumelink.cc/resume-link/)
+- Checking how a resume matches a job description, all in the browser: https://resumelink.cc/match-check.html
+- Sample profiles (invented people) that show the page styles: https://resumelink.cc/#examples
 
 ## Product
-- [Home](https://resumelink.cc/): AI resume builder — upload a PDF, get an interactive profile, ATS score, link and QR code
-- [Pricing](https://resumelink.cc/pricing): everything is free while the service grows
-- [For business](https://resumelink.cc/business): white-label AI resume profiles for agencies, universities and platforms
-- [About](https://resumelink.cc/about)
+- [Home](https://resumelink.cc/): upload a resume, get a profile, ATS score, link and QR code
+- [Resume link: what it is and how to make one](https://resumelink.cc/resume-link/)
+- [Compare your resume with a job](https://resumelink.cc/match-check.html): runs in the browser, nothing is uploaded
+- [Pricing](https://resumelink.cc/pricing): free
+- [For business](https://resumelink.cc/business)
+- [About](https://resumelink.cc/about.html)
+
+## Russian guides (Гайды на русском)
+- [All Russian guides](https://resumelink.cc/guides-ru/)
+{%- for g in site.ru_guides %}
+- [{{ g.h1 | default: g.title }}]({{ g.url | absolute_url }}){% endfor %}
 
 ## Comparisons
 {%- for p in site.pages %}{% if p.url contains "/vs/" and p.url != "/vs/" %}
