@@ -5,6 +5,12 @@ title: "Interview Preparation Sheet"
 h1: "One-Evening Interview Preparation Sheet"
 description: "Study the role, prepare five stories and bring your own questions."
 action_plan: true
+faq_q1: "How do I prepare for an interview?"
+faq_a1: "Write down the three main tasks in the advert and match each with an example, prepare five stories, a one-minute introduction and questions to ask them."
+faq_q2: "Which five stories should I prepare?"
+faq_a2: "A success, a mistake, a disagreement, an urgent task and learning something new, each told as situation, task, action and result."
+faq_q3: "What should I do after the interview?"
+faq_a3: "Send a short thank-you note the same day, mentioning one specific topic you discussed."
 ---
 ## Study the advert
 

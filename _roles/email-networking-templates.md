@@ -5,6 +5,12 @@ title: "Networking Email Templates"
 h1: "Networking Emails That Get Replies"
 description: "Short, polite messages for reaching someone new, following up and reconnecting."
 action_plan: true
+faq_q1: "What makes a good networking email?"
+faq_a1: "It is short, specific, easy to answer and respectful of a no. Say how you found the person and ask for one small thing."
+faq_q2: "How often should I follow up?"
+faq_a2: "Once, after about a week. One follow-up is usually enough; do not send three reminders."
+faq_q3: "What should I avoid in a first message?"
+faq_a3: "Asking for a job in the first line, long life stories, attachments nobody asked for, and writing to private addresses found without permission."
 ---
 ## What makes a good message
 

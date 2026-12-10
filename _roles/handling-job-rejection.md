@@ -5,6 +5,12 @@ title: "Handling Job Rejection"
 h1: "What to Do After a Job Rejection"
 description: "Ask for feedback, find the weak stage and protect your energy."
 action_plan: true
+faq_q1: "Why do I get rejected after an interview?"
+faq_a1: "Budgets change, internal candidates appear and priorities shift. You rarely see the full reason, and it is usually not a judgment on you as a person."
+faq_q2: "Is it okay to ask for feedback after a rejection?"
+faq_a2: "Yes, once, with a short polite message. Not everyone replies, and some companies will not because of policy."
+faq_q3: "How do I find where my job search is going wrong?"
+faq_a3: "Keep a simple log with company, role, date, stage and next action. After several applications, patterns show whether the problem is your resume, your interviews or the task stage."
 ---
 ## It is often not about you
 

@@ -5,6 +5,12 @@ title: "Personal Branding Basics"
 h1: "Personal Branding Without the Hype"
 description: "Be known for something specific by showing real work consistently."
 action_plan: true
+faq_q1: "What is a personal brand?"
+faq_a1: "It is what people say about you when you are not in the room. You need a clear answer to three questions: what you are good at, who you help and what proof you have."
+faq_q2: "How do I write a positioning statement?"
+faq_a2: "Use one sentence: I help [who] with [problem] by [how]. If you cannot fill it in, start by listing problems people already ask you to solve."
+faq_q3: "Where should I be visible online?"
+faq_a3: "Pick one or two places where your audience already is and keep them current. Regular and small beats rare and grand."
 ---
 ## One sentence
 

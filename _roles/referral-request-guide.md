@@ -5,6 +5,12 @@ title: "Asking for a Referral"
 h1: "How to Ask for a Referral Politely"
 description: "Make it easy to say yes and comfortable to say no."
 action_plan: true
+faq_q1: "Who should I ask for a referral?"
+faq_a1: "Someone who knows your work, or a contact you have had a real exchange with."
+faq_q2: "What if I do not know the person well?"
+faq_a2: "Ask for information first, not a referral."
+faq_q3: "How do I make a referral easy for them?"
+faq_a3: "Send a short summary they can paste: who you are, your strength with a result, and how you know each other. Add your resume and link, and give them an easy way to say no."
 ---
 ## Who to ask
 

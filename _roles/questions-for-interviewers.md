@@ -5,6 +5,12 @@ title: "Questions to Ask Interviewers"
 h1: "Good Questions to Ask at the End of an Interview"
 description: "Questions that reveal how the job really works and show you are thinking ahead."
 action_plan: true
+faq_q1: "What questions should I ask at the end of an interview?"
+faq_a1: "Ask about the work (what is wanted in the first three months), the team (who you report to), growth, conditions and next steps."
+faq_q2: "How many questions should I prepare?"
+faq_a2: "Prepare six and ask two or three. Skip anything that was already answered."
+faq_q3: "What are warning signs in interviewer answers?"
+faq_a3: "Vague answers about duties, constant urgency, pressure to accept at once, or requests to pay for anything."
 ---
 ## About the work
 

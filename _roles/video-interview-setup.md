@@ -5,6 +5,12 @@ title: "Video Interview Setup"
 h1: "Video Interview Setup Without Surprises"
 description: "Camera, light, sound and what to say if the connection drops."
 action_plan: true
+faq_q1: "How should I set up for a video interview?"
+faq_a1: "Camera at eye level, light in front of you rather than behind, and a calm background. Test the link, camera, microphone and internet the day before."
+faq_q2: "What if my connection drops during the call?"
+faq_a2: "Say you are sorry the connection dropped and offer to rejoin on the same link or continue by phone."
+faq_q3: "What should I know about recorded interviews?"
+faq_a3: "Check the time limit and number of attempts, start with your answer and then give an example. You may ask how the recording will be used and stored."
 ---
 ## The day before
 

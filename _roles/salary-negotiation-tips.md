@@ -5,6 +5,12 @@ title: "Salary Negotiation Tips"
 h1: "Salary Negotiation: What to Say"
 description: "Research the market, name a range and answer pushback calmly."
 action_plan: true
+faq_q1: "How do I research what salary to ask for?"
+faq_a1: "Look at current adverts with similar duties, talk to people in the field and check official statistics for your country. Do not rely on one number from the internet."
+faq_q2: "Which three figures should I know before negotiating?"
+faq_a2: "Your minimum, a realistic target and a top figure you can justify."
+faq_q3: "Is it okay to ask for time before accepting an offer?"
+faq_a3: "Yes. Asking for a day is normal. Get pay, bonus rules, probation, hours and review date in writing."
 ---
 ## Research first
 

@@ -5,6 +5,12 @@ title: "Soft Skills List"
 h1: "Soft Skills and How to Prove Them"
 description: "A list of useful soft skills, each with a way to show evidence instead of adjectives."
 action_plan: true
+faq_q1: "How do I show soft skills on a resume?"
+faq_a1: "Show, do not claim: write the situation, what you did and the result, instead of a list of adjectives."
+faq_q2: "How do I choose which soft skills to highlight?"
+faq_a2: "Read the advert, pick three skills it asks for and prepare one story for each."
+faq_q3: "How can I improve a soft skill?"
+faq_a3: "Choose one situation each week to practise, then ask a colleague what you did well and what to change."
 ---
 ## Show, do not claim
 

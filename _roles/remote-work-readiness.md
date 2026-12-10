@@ -7,6 +7,12 @@ description: "A checklist for equipment, habits, communication and avoiding scam
 action_plan: true
 partners: [academy]
 partner_note: "Working remotely from Kyrgyzstan? Magnit Academy teaches Russian and Kyrgyz."
+faq_q1: "What do I need to be ready for remote work?"
+faq_a1: "Reliable internet and a backup such as a phone hotspot, a quiet place for calls, an updated device with screen lock and multi-factor sign-in, and a daily plan with a clear end of day."
+faq_q2: "How do I show remote experience on my resume?"
+faq_a2: "Describe working with a team across time zones, with handoffs in written notes, and the result you delivered."
+faq_q3: "How do I avoid remote job scams?"
+faq_a3: "Be careful if asked to pay a fee, buy equipment from a given seller, receive and forward money, or if there is no real interview."
 ---
 ## Checklist
 

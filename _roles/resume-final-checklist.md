@@ -5,6 +5,12 @@ title: "Resume Final Checklist"
 h1: "Resume Checklist Before You Send"
 description: "Twenty minutes of checks that remove common reasons for a quick rejection."
 action_plan: true
+faq_q1: "What should I check before sending my resume?"
+faq_a1: "Read it aloud, ask someone else to read it, name the file Surname_Role.pdf, remove personal data the employer does not need and open the file on a phone."
+faq_q2: "How do I write a strong resume point?"
+faq_a2: "Use: what you did + how + what changed (number, time or scale). Use numbers only if they are true."
+faq_q3: "How do I make a resume work with screening software?"
+faq_a3: "Use standard headings (Experience, Education, Skills), a simple layout with no important text inside images, and words from the advert that honestly apply."
 ---
 ## Top of the page
 

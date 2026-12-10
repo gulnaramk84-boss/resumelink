@@ -5,6 +5,12 @@ title: "Cover Letter Format: Copy-Ready Template in 4 Parts"
 h1: "Cover Letter Format: Copy-Ready Template in 4 Parts"
 description: "Cover letter format in four parts: role, proof, reason and next step. Copy the template, keep it to 120 to 200 words."
 action_plan: true
+faq_q1: "What should a cover letter include?"
+faq_a1: "Four parts: the role and where you saw it, one or two results that match the job tasks, why this employer (a specific fact, not praise), and the next step with how to reach you."
+faq_q2: "How long should a cover letter be?"
+faq_a2: "Around 120 to 200 words is usually enough, or about half a page to one page."
+faq_q3: "What if I have no experience yet?"
+faq_a3: "Use a course project, internship, volunteering or family business work: say what the task was, what you did and what you learned."
 ---
 ## When to send one
 

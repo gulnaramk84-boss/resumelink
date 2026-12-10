@@ -5,6 +5,12 @@ title: "LinkedIn Profile Optimization"
 h1: "A LinkedIn Profile People Can Find"
 description: "What to fill in first so recruiters understand who you are and what you can do."
 action_plan: true
+faq_q1: "What should my LinkedIn headline say?"
+faq_a1: "More than your job title: your role, two or three key skills and the industry or who you help."
+faq_q2: "How long should the LinkedIn About section be?"
+faq_a2: "Three to five short paragraphs: what you do, two results, what you are looking for and how to contact you, written in the first person."
+faq_q3: "How do I stay safe on LinkedIn?"
+faq_a3: "Be wary of offers that ask for money, bank details or moving to another app at once."
 ---
 ## Headline
 

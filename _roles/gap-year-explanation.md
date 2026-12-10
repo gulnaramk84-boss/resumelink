@@ -5,6 +5,12 @@ title: "Explaining a Career Gap"
 h1: "How to Explain a Career Gap"
 description: "One honest sentence about the gap, then back to what you can do now."
 action_plan: true
+faq_q1: "How do I explain a gap on my resume?"
+faq_a1: "Say one or two sentences about the gap, then move to the work. You do not owe personal or medical details."
+faq_q2: "Where should the gap appear on the resume?"
+faq_a2: "As a short line in your work history rather than a blank, with what you did during that time (a course, a project, part-time or volunteer work)."
+faq_q3: "Should I change old job dates to hide a gap?"
+faq_a3: "No. It is easy to check. A short, honest explanation reads as confidence; over-explaining reads as worry."
 ---
 ## The rule
 

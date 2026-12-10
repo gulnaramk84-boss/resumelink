@@ -1,0 +1,22 @@
+{% comment %}FAQ for guides: visible list and matching FAQPage JSON-LD from faq_q1..q5 / faq_a1..a5 front matter.{% endcomment %}
+{% if page.faq_q1 %}
+{% if page.lang == 'ru' %}{% assign l_faq = "Частые вопросы" %}{% else %}{% assign l_faq = "Frequently asked questions" %}{% endif %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":{{ page.faq_q1 | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ page.faq_a1 | jsonify }}}}
+{% if page.faq_q2 %},{"@type":"Question","name":{{ page.faq_q2 | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ page.faq_a2 | jsonify }}}}{% endif %}
+{% if page.faq_q3 %},{"@type":"Question","name":{{ page.faq_q3 | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ page.faq_a3 | jsonify }}}}{% endif %}
+]}
+</script>
+<style>
+.r-faqb{margin:2rem 0}.r-faqb h2{font-size:1.15rem;margin:0 0 .75rem}
+.r-faqb details{background:var(--surface);border:0.5px solid var(--border);border-radius:12px;margin-bottom:8px}
+.r-faqb summary{cursor:pointer;font-size:14px;font-weight:600;color:var(--forest);padding:13px 16px}
+.r-faqb p{font-size:13.5px;color:var(--muted);line-height:1.7;margin:0;padding:0 16px 14px}
+</style>
+<section class="r-faqb"><h2>{{ l_faq }}</h2>
+<details><summary>{{ page.faq_q1 }}</summary><p>{{ page.faq_a1 }}</p></details>
+{% if page.faq_q2 %}<details><summary>{{ page.faq_q2 }}</summary><p>{{ page.faq_a2 }}</p></details>{% endif %}
+{% if page.faq_q3 %}<details><summary>{{ page.faq_q3 }}</summary><p>{{ page.faq_a3 }}</p></details>{% endif %}
+</section>
+{% endif %}
