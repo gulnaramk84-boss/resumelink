@@ -256,9 +256,118 @@
     if (d && d._example && e.target.closest && e.target.closest('.rl-guest-cta a')) localStorage.setItem('rl_theme', d._theme);
   }, true);
 
+  // Story picture (1080x1920): the owner's card in the chosen colours, with a QR code. Made in the browser, nothing is uploaded.
+  var PAL = {
+    green: ['#E8F7EE', '#CFEFD9', '#0F3D2A', '#1F8F5F'], charcoal: ['#2A2A2E', '#111114', '#FFFFFF', '#FFD66B'],
+    navy: ['#16286B', '#0A1128', '#FFFFFF', '#6AA8FF'], amber: ['#FFE9B8', '#FFD08A', '#4A2A00', '#B25E00'],
+    bento: ['#F3F3F0', '#E4E4DE', '#17151F', '#7A4FD0'], mono: ['#FFFFFF', '#EDEDED', '#000000', '#000000'],
+    tech: ['#0B1220', '#06090F', '#E6FFF8', '#00E5B0'], y2k: ['#C9B6FF', '#FFB6E1', '#1B1040', '#FF2D95'],
+    scrapbook: ['#F6EBD3', '#EBD9B4', '#3A2A1A', '#C2410C'], punk: ['#FFE600', '#FFD000', '#000000', '#FF1F5A'],
+    kawaii: ['#FFE0F0', '#E0F0FF', '#5B2A6B', '#FF6FAE']
+  };
+  function storyLink(data) { return location.origin + (data._slug ? '/' + data._slug : '/?id=' + window.__RL_ID); }
+  function storySkills(data) {
+    var out = [];
+    (data.additional || []).forEach(function (a) {
+      if (out.length || !a || !/навык|skill/i.test(a.title || '')) return;
+      out = String(a.content || '').split(/[,;•\n]/).map(function (x) { return x.trim(); }).filter(function (x) { return x && x.length <= 28; }).slice(0, 4);
+    });
+    return out;
+  }
+  function loadQr(url) {
+    return fetch('https://api.qrserver.com/v1/create-qr-code/?size=520x520&margin=0&data=' + encodeURIComponent(url))
+      .then(function (r) { if (!r.ok) throw 0; return r.blob(); })
+      .then(function (b) { return createImageBitmap(b); })
+      .catch(function () { return null; });
+  }
+  function wrap(ctx, text, maxW, maxLines) {
+    var words = String(text).split(/\s+/), lines = [], line = '';
+    words.forEach(function (w) {
+      var t = line ? line + ' ' + w : w;
+      if (ctx.measureText(t).width > maxW && line) { lines.push(line); line = w; } else line = t;
+    });
+    if (line) lines.push(line);
+    return lines.slice(0, maxLines);
+  }
+  function rr(ctx, x, y, w, h, r) { ctx.beginPath(); ctx.roundRect ? ctx.roundRect(x, y, w, h, r) : ctx.rect(x, y, w, h); }
+  function makeStory(data) {
+    var url = storyLink(data), skin = data._skin && data._skin !== 'classic' ? data._skin : (data._theme || 'green'), p = PAL[skin] || PAL.green;
+    var en = localStorage.getItem('rl_lang') === 'en';
+    var fonts = document.fonts ? Promise.all(["500 60px 'DM Sans'", "400 40px 'DM Sans'"].map(function (f) { return document.fonts.load(f).catch(function () {}); })) : Promise.resolve();
+    return Promise.all([loadQr(url), fonts]).then(function (r) {
+      var qr = r[0], cv = document.createElement('canvas'), ctx = cv.getContext('2d'), F = "'DM Sans', Arial, sans-serif";
+      cv.width = 1080; cv.height = 1920;
+      var g = ctx.createLinearGradient(0, 0, 1080, 1920); g.addColorStop(0, p[0]); g.addColorStop(1, p[1]);
+      ctx.fillStyle = g; ctx.fillRect(0, 0, 1080, 1920);
+      // soft shapes
+      ctx.globalAlpha = .12; ctx.fillStyle = p[3];
+      ctx.beginPath(); ctx.arc(980, 160, 260, 0, 7); ctx.fill(); ctx.beginPath(); ctx.arc(60, 1700, 320, 0, 7); ctx.fill();
+      ctx.globalAlpha = 1;
+      // card
+      var dark = /^#(0|1|2)/.test(p[0]) && p[2] === '#FFFFFF' || p[2] === '#E6FFF8';
+      ctx.save(); ctx.shadowColor = 'rgba(0,0,0,.18)'; ctx.shadowBlur = 60; ctx.shadowOffsetY = 24;
+      ctx.fillStyle = dark ? 'rgba(255,255,255,.08)' : 'rgba(255,255,255,.82)';
+      rr(ctx, 80, 300, 920, 830, 56); ctx.fill(); ctx.restore();
+      ctx.lineWidth = 3; ctx.strokeStyle = p[3]; ctx.globalAlpha = .5; rr(ctx, 80, 300, 920, 830, 56); ctx.stroke(); ctx.globalAlpha = 1;
+      // avatar
+      ctx.fillStyle = p[3]; ctx.beginPath(); ctx.arc(200, 440, 70, 0, 7); ctx.fill();
+      ctx.fillStyle = (p[3] === '#000000' || p[3] === '#7A4FD0' || p[3] === '#1F8F5F' || p[3] === '#C2410C') ? '#fff' : '#111'; ctx.font = '500 56px ' + F; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.fillText(initials(data.name || '?'), 200, 444);
+      // name + title
+      ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic'; ctx.fillStyle = p[2];
+      var size = 84; ctx.font = '500 ' + size + 'px ' + F;
+      var lines = wrap(ctx, data.name || '', 840, 2);
+      while (lines.length > 1 && size > 60) { size -= 6; ctx.font = '500 ' + size + 'px ' + F; lines = wrap(ctx, data.name || '', 840, 2); }
+      var y = 620; lines.forEach(function (l) { ctx.fillText(l, 130, y); y += size + 8; });
+      ctx.globalAlpha = .8; ctx.font = '400 46px ' + F;
+      wrap(ctx, data.title || '', 840, 2).forEach(function (l) { y += 18; ctx.fillText(l, 130, y); y += 46; });
+      ctx.globalAlpha = 1;
+      // skills
+      var sx = 130, sy = Math.max(y + 70, 860); ctx.font = '500 36px ' + F;
+      storySkills(data).forEach(function (s) {
+        var w = ctx.measureText(s).width + 56;
+        if (sx + w > 950) { sx = 130; sy += 84; }
+        ctx.fillStyle = p[3]; ctx.globalAlpha = .18; rr(ctx, sx, sy - 48, w, 68, 34); ctx.fill(); ctx.globalAlpha = 1;
+        ctx.fillStyle = p[2]; ctx.fillText(s, sx + 28, sy); sx += w + 16;
+      });
+      // qr + link
+      var qy = 1220;
+      if (qr) {
+        ctx.fillStyle = '#fff'; rr(ctx, 380, qy, 320, 320, 36); ctx.fill();
+        ctx.drawImage(qr, 410, qy + 30, 260, 260);
+      }
+      ctx.fillStyle = p[2]; ctx.textAlign = 'center'; ctx.font = '500 42px ' + F;
+      ctx.fillText(en ? 'Scan or tap the link' : 'Наведи камеру или открой ссылку', 540, qy + (qr ? 400 : 60));
+      ctx.fillStyle = p[3] === '#FFD66B' || p[3] === '#6AA8FF' || p[3] === '#00E5B0' ? p[3] : p[2]; ctx.font = '500 38px ' + F;
+      ctx.fillText(url.replace(/^https?:\/\//, ''), 540, qy + (qr ? 466 : 130));
+      ctx.globalAlpha = .6; ctx.fillStyle = p[2]; ctx.font = '400 32px ' + F;
+      ctx.fillText(en ? 'Made with ResumeLink' : 'Сделано в ResumeLink', 540, 1820);
+      return new Promise(function (res) { cv.toBlob(res, 'image/png'); });
+    });
+  }
+  function storyBtn() {
+    var main = document.querySelector('.rl-share-main');
+    if (!main || document.getElementById('rl-story-btn') || !window.__RL_RESUME_DATA__) return;
+    var en = localStorage.getItem('rl_lang') === 'en', b = el('button', 'rl-story-btn', en ? 'Picture for stories' : 'Картинка для сторис');
+    b.id = 'rl-story-btn'; b.type = 'button';
+    b.onclick = function () {
+      var old = b.textContent; b.disabled = true; b.textContent = en ? 'Making it…' : 'Делаю…';
+      makeStory(window.__RL_RESUME_DATA__).then(function (blob) {
+        if (window.rlTrack) window.rlTrack('story_image', {});
+        var file = new File([blob], 'resumelink-story.png', { type: 'image/png' });
+        if (navigator.canShare && navigator.canShare({ files: [file] })) return navigator.share({ files: [file] }).catch(function () {});
+        var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'resumelink-story.png';
+        document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 4000);
+      }).catch(function () { b.textContent = en ? 'Could not make it' : 'Не получилось'; setTimeout(function () { b.textContent = old; }, 2500); })
+        .then(function () { if (b.textContent !== (en ? 'Could not make it' : 'Не получилось')) b.textContent = old; b.disabled = false; });
+    };
+    main.insertAdjacentElement('afterend', b);
+  }
+
   new MutationObserver(function () {
     var box = document.getElementById('rl-examples');
     if (box && (!box.firstChild || box.dataset.done !== box.getAttribute('data-lang'))) { box.dataset.done = box.getAttribute('data-lang'); render(box); }
+    storyBtn();
     var own = document.getElementById('rl-consent');
     if (own && window.__RL_RESUME_DATA__ && (!own.firstChild || own.dataset.done !== own.getAttribute('data-lang'))) { own.dataset.done = own.getAttribute('data-lang'); consent(own); }
   }).observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-lang'] });
