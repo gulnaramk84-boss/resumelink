@@ -352,6 +352,91 @@
 </section>
 
 <!-- HOW IT WORKS -->
+<section class="bp" id="brand-preview">
+<style>
+.bp{max-width:1000px;margin:0 auto;padding:clamp(3rem,6vw,5rem) clamp(1.25rem,5vw,2rem)}
+.bp-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px;align-items:start}
+@media(max-width:760px){.bp-grid{grid-template-columns:1fr}}
+.bp-form{background:var(--surface);border:0.5px solid var(--border);border-radius:16px;padding:20px}
+.bp-form label{display:block;font-size:12px;font-weight:500;color:var(--muted);margin:0 0 6px}
+.bp-form input[type=text]{width:100%;font:400 15px 'DM Sans',sans-serif;padding:11px 12px;border:0.5px solid var(--border);border-radius:10px;background:var(--bg);color:var(--text);margin-bottom:16px}
+.bp-sw{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:16px}
+.bp-sw button{width:30px;height:30px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px var(--border);cursor:pointer;padding:0}
+.bp-sw button[aria-pressed=true]{box-shadow:0 0 0 2px var(--forest)}
+.bp-sw input[type=color]{width:38px;height:30px;border:0;background:none;padding:0;cursor:pointer}
+.bp-note{font-size:12px;color:var(--faint);line-height:1.6;margin-top:14px}
+.bp-card{background:var(--surface);border:0.5px solid var(--border);border-radius:18px;overflow:hidden;box-shadow:0 10px 30px rgba(23,21,31,.08)}
+.bp-top{padding:16px 20px;display:flex;align-items:center;gap:10px;font-weight:600;font-size:14px}
+.bp-dot{width:26px;height:26px;border-radius:8px;background:rgba(255,255,255,.28);display:flex;align-items:center;justify-content:center;font-size:12px}
+.bp-body{padding:20px}
+.bp-who{display:flex;gap:14px;align-items:center;margin-bottom:14px}
+.bp-av{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:17px}
+.bp-name{font-size:17px;font-weight:600;color:var(--forest)}.bp-role{font-size:13px;color:var(--muted)}
+.bp-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.bp-chips span{font-size:12px;padding:5px 10px;border-radius:20px}
+.bp-line{font-size:13px;color:var(--muted);line-height:1.6;margin-bottom:16px}
+.bp-btn{display:inline-block;font:600 13px 'DM Sans',sans-serif;padding:10px 16px;border-radius:10px;text-decoration:none}
+.bp-url{font-size:11px;color:var(--faint);padding:10px 20px;border-top:0.5px solid var(--border);word-break:break-all}
+.bp-cta{margin-top:18px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+</style>
+<div class="section-label fade-in">Try it with your brand</div>
+<h2 class="section-title fade-in">See your candidates<br><b>in your colours.</b></h2>
+<p class="section-sub fade-in" style="margin-bottom:2rem">Type your company name and pick a colour. The sample candidate is invented.</p>
+<div class="bp-grid">
+ <div class="bp-form">
+  <label for="bp-name">Company name</label>
+  <input type="text" id="bp-name" maxlength="30" value="Your Agency" autocomplete="off">
+  <label>Brand colour</label>
+  <div class="bp-sw" id="bp-sw">
+   <button type="button" data-c="#7A4FD0" aria-label="Violet" style="background:#7A4FD0"></button>
+   <button type="button" data-c="#0F766E" aria-label="Teal" style="background:#0F766E"></button>
+   <button type="button" data-c="#1D4ED8" aria-label="Blue" style="background:#1D4ED8"></button>
+   <button type="button" data-c="#B42318" aria-label="Red" style="background:#B42318"></button>
+   <button type="button" data-c="#C2410C" aria-label="Orange" style="background:#C2410C"></button>
+   <button type="button" data-c="#17151F" aria-label="Black" style="background:#17151F"></button>
+   <input type="color" id="bp-color" value="#7A4FD0" aria-label="Any colour">
+  </div>
+  <div class="bp-cta"><a class="btn-primary" href="#contact" id="bp-go">Make this live: join the waitlist</a></div>
+  <p class="bp-note">This is a mock-up. Connecting it to your site or domain is part of early access, and we confirm the scope with you before any payment.</p>
+ </div>
+ <div>
+  <div class="bp-card" id="bp-card">
+   <div class="bp-top" id="bp-top"><span class="bp-dot" id="bp-dot">Y</span><span id="bp-co">Your Agency</span></div>
+   <div class="bp-body">
+    <div class="bp-who"><div class="bp-av" id="bp-av">SC</div><div><div class="bp-name">Sample Candidate</div><div class="bp-role">Senior Product Manager · Remote</div></div></div>
+    <div class="bp-chips" id="bp-chips"><span>Roadmaps</span><span>SQL</span><span>Stakeholders</span><span>Agile</span></div>
+    <p class="bp-line">Eight years shipping B2B products. Looking for a product lead role in a small team.</p>
+    <a class="bp-btn" id="bp-btn" href="#contact">Contact <span id="bp-co2">Your Agency</span></a>
+   </div>
+   <div class="bp-url" id="bp-url">careers.your-agency.com/sample-candidate</div>
+  </div>
+ </div>
+</div>
+<script>
+(function(){
+ var $=function(i){return document.getElementById(i)};
+ var name=$('bp-name'),col=$('bp-color'),sent=false;
+ function lum(h){var r=parseInt(h.substr(1,2),16),g=parseInt(h.substr(3,2),16),b=parseInt(h.substr(5,2),16);return (0.299*r+0.587*g+0.114*b)/255}
+ function slug(t){return (t||'your-agency').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'')||'your-agency'}
+ function render(){
+  var c=col.value,n=(name.value||'').trim()||'Your Agency',fg=lum(c)>0.62?'#17151F':'#fff';
+  $('bp-top').style.background=c;$('bp-top').style.color=fg;
+  $('bp-co').textContent=n;$('bp-co2').textContent=n;$('bp-dot').textContent=n.charAt(0).toUpperCase();
+  $('bp-av').style.background=c;$('bp-av').style.color=fg;
+  $('bp-btn').style.background=c;$('bp-btn').style.color=fg;
+  Array.prototype.forEach.call($('bp-chips').children,function(s){s.style.background=c+'1F';s.style.color=lum(c)>0.62?'#17151F':c});
+  $('bp-url').textContent='careers.'+slug(n)+'.com/sample-candidate';
+  Array.prototype.forEach.call($('bp-sw').querySelectorAll('button'),function(b){b.setAttribute('aria-pressed',b.getAttribute('data-c').toLowerCase()===c.toLowerCase())});
+  if(!sent&&window.gtag){sent=true;gtag('event','brand_preview_used')}
+ }
+ name.addEventListener('input',render);col.addEventListener('input',render);
+ $('bp-sw').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;col.value=b.getAttribute('data-c');render()});
+ $('bp-go').addEventListener('click',function(){if(window.gtag)gtag('event','brand_preview_cta')});
+ render();
+})();
+</script>
+</section>
+
 <section class="how" id="how">
     <div class="how-inner">
         <div class="section-label fade-in">How it works</div>
