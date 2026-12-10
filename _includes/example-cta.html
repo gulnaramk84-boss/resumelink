@@ -1,0 +1,16 @@
+{% comment %}Small "see a finished page" card for guides. Example profile uses invented data.{% endcomment %}
+{% if page.lang == 'ru' %}
+  {% assign t = "Как выглядит готовая страница-резюме" %}{% assign d = "Пример с вымышленными данными. Свою можно сделать бесплатно, без регистрации." %}{% assign b1 = "Открыть пример" %}{% assign b2 = "Сделать свою" %}
+{% else %}
+  {% assign t = "See what a finished resume page looks like" %}{% assign d = "An example with invented data. Make your own for free, no signup." %}{% assign b1 = "Open the example" %}{% assign b2 = "Make yours" %}
+{% endif %}
+<style>
+.r-ex{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;background:var(--mint);border:0.5px solid var(--border);border-radius:14px;padding:14px 18px;margin:0 0 1.25rem}
+.r-ex-t{flex:1 1 220px;font-size:13px;color:var(--forest)}.r-ex-t b{display:block;font-size:14px;margin-bottom:2px}
+.r-ex a{font:600 13px 'DM Sans',sans-serif;border-radius:10px;padding:9px 14px;text-decoration:none;white-space:nowrap}
+.r-ex .r-ex-a{background:var(--forest);color:var(--surface)}.r-ex .r-ex-b{color:var(--green-dk);border:0.5px solid var(--border);background:var(--surface)}
+@media print{.r-ex{display:none!important}}
+</style>
+<div class="r-ex"><div class="r-ex-t"><b>{{ t }}</b>{{ d }}</div>
+<a class="r-ex-a" href="/?id=tygack9&amp;utm_source=guide&amp;utm_medium=example&amp;utm_campaign={{ page.title | slugify }}" onclick="window.gtag&&gtag('event','guide_example_click')">{{ b1 }}</a>
+<a class="r-ex-b" href="/?utm_source=guide&amp;utm_medium=make&amp;utm_campaign={{ page.title | slugify }}" onclick="window.gtag&&gtag('event','guide_make_click')">{{ b2 }}</a></div>

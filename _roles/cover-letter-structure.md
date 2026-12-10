@@ -1,9 +1,9 @@
 ---
 layout: article
 category: "Checklists"
-title: "Cover Letter Format and Outline: Template You Can Copy"
-h1: "Cover Letter Format and Outline: Template You Can Copy"
-description: "Cover letter format and outline in four parts: role, proof, reason and next step. A copy-ready template and 120 to 200 words."
+title: "Cover Letter Format: Copy-Ready Template in 4 Parts"
+h1: "Cover Letter Format: Copy-Ready Template in 4 Parts"
+description: "Cover letter format in four parts: role, proof, reason and next step. Copy the template, keep it to 120 to 200 words."
 action_plan: true
 ---
 ## When to send one
