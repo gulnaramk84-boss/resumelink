@@ -3,7 +3,7 @@ layout: article
 category: "Checklists"
 title: "Cover Letter Format: Copy-Ready Template in 4 Parts"
 h1: "Cover Letter Format: Copy-Ready Template in 4 Parts"
-description: "Cover letter format in four parts: role, proof, reason and next step. Copy the template, keep it to 120 to 200 words."
+description: "Cover letter format in four parts: role, proof, reason and next step. Copy the template and layout, keep it to 120 to 200 words."
 action_plan: true
 faq_q1: "What should a cover letter include?"
 faq_a1: "Four parts: the role and where you saw it, one or two results that match the job tasks, why this employer (a specific fact, not praise), and the next step with how to reach you."
@@ -39,6 +39,37 @@ I would welcome a short conversation. You can reach me at [phone] or [email].
 Kind regards,
 [full name]
 ```
+
+## Cover letter layout and outline
+
+If you are searching for a cover letter layout or outline, this is the plain version. One page, one column, nothing decorative.
+
+```
+[Your name]
+[Phone] | [Email] | [City]
+
+[Date]
+
+[Hiring manager name, or "Hiring Team"]
+[Company]
+
+Dear [name],
+
+Paragraph 1: the role and where you saw it
+Paragraph 2: your best match, with a result
+Paragraph 3: why this employer
+Paragraph 4: next step
+
+Kind regards,
+[Full name]
+```
+
+- **Header:** your contact details match the top of your resume, so the two documents look like one set.
+- **Font and size:** a plain font such as Arial, Calibri or Georgia at 10.5 to 12 pt is easy to read.
+- **Margins and spacing:** about 2 cm (1 inch) margins, a blank line between paragraphs, no indents.
+- **Paragraphs:** three to five short paragraphs. Short blocks are easier to skim than one long one.
+- **Email version:** skip the address block. Put the role in the subject line, write the same paragraphs in the message body and attach the resume as a PDF.
+- **Same page, same link:** you can add a link to your [online resume page](/) under your contact line, so the reader can open your profile in one tap.
 
 ## If you have no experience yet
 
