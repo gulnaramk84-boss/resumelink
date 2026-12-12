@@ -1,0 +1,22 @@
+{% comment %}Up to 4 other Russian guides: the ones after this page first, then wrap around, so every guide gets inbound links.{% endcomment %}
+{% assign ru_all = site.ru_guides | sort: "order" %}
+{% assign shown = 0 %}
+{% assign seen_self = false %}
+<div class="r-section" style="margin-top:2.5rem;border-top:0.5px solid var(--border);padding-top:1.5rem;">
+  <div style="font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--faint);margin-bottom:14px">Читайте также</div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;">
+    {% for g in ru_all %}
+      {% if g.url == page.url %}{% assign seen_self = true %}{% elsif seen_self and shown < 4 %}
+        {% assign shown = shown | plus: 1 %}
+        <a href="{{ g.url }}" style="background:var(--surface);border:0.5px solid var(--border);border-radius:10px;padding:14px;text-decoration:none;display:block"><div style="font-size:13px;font-weight:500;color:var(--forest);margin-bottom:4px">{{ g.h1 }}</div><div style="font-size:11px;color:var(--muted);line-height:1.5">{{ g.description | truncatewords: 14 }}</div></a>
+      {% endif %}
+    {% endfor %}
+    {% for g in ru_all %}
+      {% if g.url == page.url %}{% break %}{% endif %}
+      {% if shown < 4 %}
+        {% assign shown = shown | plus: 1 %}
+        <a href="{{ g.url }}" style="background:var(--surface);border:0.5px solid var(--border);border-radius:10px;padding:14px;text-decoration:none;display:block"><div style="font-size:13px;font-weight:500;color:var(--forest);margin-bottom:4px">{{ g.h1 }}</div><div style="font-size:11px;color:var(--muted);line-height:1.5">{{ g.description | truncatewords: 14 }}</div></a>
+      {% endif %}
+    {% endfor %}
+  </div>
+</div>
