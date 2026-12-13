@@ -4,7 +4,7 @@ sitemap_exclude: true
 ---
 # ResumeLink (resumelink.cc)
 
-> ResumeLink turns a resume (PDF, DOCX, TXT, pasted text or a link) into a personal online profile with an ATS score, a shareable link, a QR code and a PDF, in about 10 seconds. It is free and needs no signup or password. The owner can pick one of eight page styles (Classic, Bento, Mono, Tech, Y2K, Scrapbook, Punk, Kawaii) and export a picture for social stories. The site also publishes 239 career guides in English, 10 job-search guides in Russian, and comparisons with other resume builders.
+> ResumeLink turns a resume (PDF, DOCX, TXT, pasted text or a link) into a personal online profile with an ATS score, a shareable link, a QR code and a PDF, in about 10 seconds. It is free and needs no signup or password. The owner can pick one of eight page styles (Classic, Bento, Mono, Tech, Y2K, Scrapbook, Punk, Kawaii) and export a picture for social stories. The site also publishes 250 career guides in English, 20 job-search guides in Russian, and comparisons with other resume builders.
 
 ## What it is good for
 - Making a resume link to send instead of an attachment (see https://resumelink.cc/resume-link/)
