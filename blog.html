@@ -33,18 +33,18 @@ description: "Practical career advice from ResumeLink: articles in English on AT
 
 <div class="blog-wrap">
     <div class="blog-hero">
-        <div class="blog-eyebrow">ResumeLink Blog</div>
-        <h1 class="blog-h1">Career tips &<br><b>AI insights.</b></h1>
-        <p class="blog-sub">Practical articles in English and step-by-step guides in Russian to help you land your next job faster.<br><span lang="ru">Статьи на английском и пошаговые гайды на русском.</span></p>
+        <div class="blog-eyebrow" id="bEy">ResumeLink Blog</div>
+        <h1 class="blog-h1" id="bH">Career tips &<br><b>AI insights.</b></h1>
+        <p class="blog-sub" id="bSub">Practical articles to help you land your next job faster.</p>
+        <p class="blog-sub" style="margin-top:10px"><a href="#" id="bSw" style="color:var(--green-dk);font-size:13px">Русские гайды →</a></p>
     </div>
 
-    <div class="filter-tags">
+    <div class="filter-tags" id="bTags">
         <span class="filter-tag active" data-tag="all" onclick="filterPosts('all')">All</span>
         <span class="filter-tag" data-tag="ATS" onclick="filterPosts('ATS')">ATS Tips</span>
         <span class="filter-tag" data-tag="Career" onclick="filterPosts('Career')">Career</span>
         <span class="filter-tag" data-tag="Guide" onclick="filterPosts('Guide')">Guides</span>
         <span class="filter-tag" data-tag="AI" onclick="filterPosts('AI')">AI & Tech</span>
-        <span class="filter-tag" data-tag="RU" onclick="filterPosts('RU')">На русском</span>
     </div>
 
     <div class="posts-grid" id="postsGrid">
@@ -76,14 +76,30 @@ description: "Practical career advice from ResumeLink: articles in English on AT
 </div>
 
 <script>
+var BL=(function(){try{var v=localStorage.getItem('rl_lang');if(v==='en'||v==='ru')return v}catch(e){}
+ var l=(navigator.languages&&navigator.languages.length)?navigator.languages:[navigator.language||'en'];for(var i=0;i<l.length;i++){if(/^ru/i.test(l[i]))return'ru'}return'en'})();
 function filterPosts(tag) {
     document.querySelectorAll('.filter-tag').forEach(t => t.classList.toggle('active', t.dataset.tag === tag));
     let visible = 0;
     document.querySelectorAll('.post-card').forEach(card => {
-        const show = tag === 'all' || card.dataset.tag === tag;
+        const show = (card.dataset.tag === 'RU') === (BL === 'ru') && (tag === 'all' || card.dataset.tag === tag);
         card.style.display = show ? 'block' : 'none';
         if (show) visible++;
     });
     document.getElementById('noPosts').classList.toggle('visible', visible === 0);
 }
+(function(){
+ var ru=BL==='ru';
+ document.documentElement.lang=ru?'ru':'en';
+ if(ru){
+  document.getElementById('bEy').textContent='Блог ResumeLink';
+  document.getElementById('bH').innerHTML='Советы по карьере и<br><b>поиску работы.</b>';
+  document.getElementById('bSub').textContent='Пошаговые гайды: резюме, собеседование, работа за рубежом.';
+  document.getElementById('bSw').textContent='English articles →';
+  document.getElementById('bTags').style.display='none';
+  document.getElementById('noPosts').textContent='Пока ничего нет.';
+ }
+ document.getElementById('bSw').addEventListener('click',function(e){e.preventDefault();try{localStorage.setItem('rl_lang',ru?'en':'ru')}catch(x){}location.reload()});
+ filterPosts('all');
+})();
 </script>
