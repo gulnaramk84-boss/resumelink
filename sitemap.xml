@@ -6,7 +6,7 @@ sitemap_exclude: true
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 {%- comment -%} Standalone pages without front matter are static files, not in site.pages {%- endcomment -%}
 {%- assign today = site.time | date: "%Y-%m-%d" -%}
-{%- assign static_pages = "/,/about,/pricing,/business,/business/ai-community,/business/manga-publisher,/policy" | split: "," -%}
+{%- assign static_pages = "/,/about,/pricing,/business,/business/ai-community,/business/ai-lab,/business/marketplace,/business/enterprise-network,/business/manga-publisher,/policy" | split: "," -%}
 {%- for u in static_pages %}
   <url><loc>{{ u | absolute_url }}</loc><lastmod>{{ today }}</lastmod></url>
 {%- endfor %}
