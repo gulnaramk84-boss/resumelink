@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-X82JCJSD7S"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-X82JCJSD7S');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Integration example: manga publisher artist portfolios | ResumeLink for Business</title>
+<meta name="description" content="Concept: how a manga publisher could give new artists branded portfolio pages in Japanese and English with ResumeLink. Invented names and data.">
+<link rel="canonical" href="https://resumelink.cc/business/manga-publisher">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Integration example: manga publisher artist portfolios">
+<meta property="og:description" content="Concept: how a manga publisher could give new artists branded portfolio pages in Japanese and English with ResumeLink. Invented names and data.">
+<meta property="og:url" content="https://resumelink.cc/business/manga-publisher">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ResumeLink">
+<meta property="og:image" content="https://resumelink.cc/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600&display=swap" rel="stylesheet">
+<style>
+:root{--green:#7A4FD0;--green-dk:#5F38B5;--forest:#17151F;--bg:#FAF8F5;--surface:#FFFFFF;--mint:#F3EFF9;--border:#E7E2DA;--text:#17151F;--muted:#5F5A6B;--faint:#77718A;--c:#E60012;--cf:#FFFFFF}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);font-family:'DM Sans',sans-serif;color:var(--text);overflow-x:hidden}
+nav{position:sticky;top:0;z-index:100;background:rgba(250,248,245,.95);backdrop-filter:blur(12px);border-bottom:.5px solid var(--border);padding:0 clamp(1.5rem,5vw,4rem);height:62px;display:flex;align-items:center;justify-content:space-between}
+.nav-logo{font-size:20px;font-weight:500;color:var(--forest);letter-spacing:-.03em;text-decoration:none}.nav-logo span{color:var(--green)}
+.nav-links{display:flex;align-items:center;gap:24px}.nav-links a{font-size:13px;color:var(--muted);text-decoration:none}.nav-links a:hover{color:var(--forest)}
+.nav-cta{background:var(--forest);color:var(--bg)!important;padding:8px 18px;border-radius:8px;font-weight:500}
+@media(max-width:640px){.nav-links a:not(.nav-cta){display:none}}
+main{max-width:1000px;margin:0 auto;padding:clamp(2rem,5vw,3.5rem) clamp(1.25rem,5vw,2rem) 3rem}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:18px}.crumb a{color:var(--green-dk);text-decoration:none}
+.tag{display:inline-block;font-size:12px;background:#fff3cd;border:1px solid #f0d98a;border-radius:20px;padding:4px 12px;margin-bottom:14px}
+h1{font-size:clamp(1.7rem,4vw,2.4rem);font-weight:500;letter-spacing:-.03em;line-height:1.15;margin-bottom:12px}
+.lead{font-size:16px;color:var(--muted);line-height:1.7;max-width:720px;margin-bottom:28px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px;align-items:start;margin-bottom:36px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+.flow,.box{background:var(--surface);border:.5px solid var(--border);border-radius:16px;padding:22px}
+.flow h2,.box h2{font-size:16px;font-weight:600;margin-bottom:14px}
+.s{display:flex;gap:12px;margin-bottom:13px;font-size:14px;line-height:1.55}
+.n{flex:none;width:26px;height:26px;border-radius:50%;background:var(--c);color:var(--cf);display:flex;align-items:center;justify-content:center;font-weight:600;font-size:13px}
+.card{background:var(--surface);border:.5px solid var(--border);border-radius:18px;overflow:hidden;box-shadow:0 10px 30px rgba(23,21,31,.08)}
+.top{background:var(--c);color:var(--cf);padding:16px 20px;display:flex;align-items:center;gap:10px;font-weight:600;font-size:14px}
+.top small{margin-left:auto;font-weight:500;opacity:.8}
+.dot{width:26px;height:26px;border-radius:8px;background:rgba(255,255,255,.28);display:flex;align-items:center;justify-content:center;font-size:12px}
+.b{padding:20px}.who{display:flex;gap:14px;align-items:center;margin-bottom:14px}
+.av{width:54px;height:54px;border-radius:50%;background:var(--c);color:var(--cf);display:flex;align-items:center;justify-content:center;font-weight:600}
+.nm{font-size:17px;font-weight:600}.rl{font-size:13px;color:var(--muted)}
+.ch{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}.ch span{font-size:12px;padding:5px 10px;border-radius:20px;background:color-mix(in srgb,var(--c) 16%,#fff);color:#17151F}
+.ln{font-size:13px;color:var(--muted);line-height:1.6;margin-bottom:14px}
+.badge{font-size:12px;border:.5px solid var(--border);border-radius:10px;padding:8px 10px;margin-bottom:16px;color:var(--muted)}
+.btn{display:inline-block;background:var(--c);color:var(--cf);font-weight:600;font-size:13px;padding:10px 16px;border-radius:10px}
+.u{font-size:11px;color:var(--faint);padding:10px 20px;border-top:.5px solid var(--border);word-break:break-all}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:32px}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:12px}
+.st{background:var(--mint);border-radius:12px;padding:12px 10px;text-align:center}.st b{display:block;font-size:22px;font-weight:500;color:var(--forest)}.st span{font-size:11px;color:var(--muted)}
+.box p{font-size:13px;color:var(--muted);line-height:1.6}
+.box ul{list-style:none}.box li{font-size:14px;line-height:1.55;padding:7px 0;border-bottom:.5px solid var(--border);display:flex;gap:8px}.box li:last-child{border-bottom:none}.box li::before{content:"✓";color:var(--green);flex:none}
+.cta{background:var(--forest);color:#fff;border-radius:18px;padding:28px;text-align:center;margin-bottom:22px}
+.cta h2{font-size:22px;font-weight:500;margin-bottom:8px}.cta p{font-size:14px;color:rgba(255,255,255,.7);line-height:1.6;margin-bottom:16px}
+.cta a{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-weight:500;font-size:14px;padding:12px 22px;border-radius:10px}
+.note{font-size:12px;color:var(--faint);line-height:1.6}
+.more{font-size:13px;margin-bottom:18px}.more a{color:var(--green-dk)}
+footer{border-top:.5px solid var(--border);padding:24px clamp(1.5rem,5vw,4rem);display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;font-size:13px}
+footer a{color:var(--muted);text-decoration:none;margin-right:16px}
+</style>
+<link rel="stylesheet" href="/pearl.css">
+</head>
+<body>
+<nav>
+  <a href="/" class="nav-logo">Resume<span>Link</span></a>
+  <div class="nav-links">
+    <a href="/roles/">Explore</a>
+    <a href="/about.html">About</a>
+    <a href="/business.html" style="color:var(--forest);font-weight:500">For Business</a>
+    <a href="/business.html#contact" class="nav-cta">Talk to us →</a>
+  </div>
+</nav>
+<main>
+<p class="crumb"><a href="/business.html">For Business</a> / <a href="/business.html#integrations">Integration examples</a> / Manga publisher</p>
+<span class="tag">Concept illustration · invented names and data · not a real partnership</span>
+<h1>Manga publisher: portfolio pages for new artists</h1>
+<p class="lead">A manga publisher gives new artists a branded portfolio page for its submission portal. Text can be in Japanese and English. Editors browse by genre and style and contact an artist.</p>
+
+<div class="grid">
+  <div class="flow"><h2>How it would work</h2>
+    <div class="s"><div class="n">1</div><div>Artist clicks <b>"Create portfolio"</b> in the submission portal.</div></div>
+    <div class="s"><div class="n">2</div><div>ResumeLink AI helps write the bio and project list: genre, pages, tools.</div></div>
+    <div class="s"><div class="n">3</div><div>The portfolio is published in the publisher colours, e.g. <b>artists.publisher-name.example</b>.</div></div>
+    <div class="s"><div class="n">4</div><div>Editors browse by genre and style and contact an artist.</div></div>
+    <div class="s"><div class="n">5</div><div>The publisher sees portfolio views and contact rates.</div></div>
+  </div>
+  <div><div class="card">
+    <div class="top"><span class="dot">漫</span>Manga Publisher · Artists<small>powered by ResumeLink</small></div>
+    <div class="b">
+      <div class="who"><div class="av">新</div><div><div class="nm">Sample Artist (<span lang="ja">サンプル</span>)</div><div class="rl">Manga Artist · Tokyo / Remote</div></div></div>
+      <div class="ch"><span><span lang="ja">少年マンガ</span></span><span>Storyboard</span><span>Clip Studio</span><span>Inking</span></div>
+      <p class="ln">Two one-shots (32 and 48 pages) and a webtoon test series. Looking for an editor.</p>
+      <div class="badge">Portfolio: 2 one-shots · 1 webtoon test · 14 pages online (sample numbers)</div>
+      <span class="btn">Contact via the publisher</span>
+    </div>
+    <div class="u">artists.publisher-name.example/sample-artist</div>
+  </div></div>
+</div>
+
+<div class="two">
+  <div class="box"><h2>What the organisation sees</h2>
+    <div class="stats"><div class="st"><b>128</b><span>profiles created</span></div><div class="st"><b>940</b><span>profile opens</span></div><div class="st"><b>61</b><span>contacts made</span></div></div>
+    <p>Sample numbers for illustration. Which statistics are available is agreed with each client.</p>
+  </div>
+  <div class="box"><h2>What we agree first</h2>
+    <ul>
+      <li>Who the profiles are for and how they are created</li>
+      <li>Colours, name and web address of the profile pages</li>
+      <li>Languages of the profiles</li>
+      <li>Member consent and what data is shown</li>
+      <li>Which statistics you receive</li>
+      <li>Terms and price: individually, before any payment</li>
+    </ul>
+  </div>
+</div>
+
+<p class="more">Other scenarios: <a href="/business.html#integrations">see the short examples on the business page</a>.</p>
+
+<div class="cta">
+  <h2>Want something like this?</h2>
+  <p>Tell us about your platform and your members. We will agree the scope, the look and the terms with you individually.</p>
+  <a href="/business.html#contact" onclick="if(window.gtag)gtag('event','integration_page_cta',{example:'manga-publisher'})">Discuss your case →</a>
+</div>
+<p class="note">This page is a concept illustration. It uses invented names, numbers and links, shows no company logos and does not mean that any company has agreed to it.</p>
+</main>
+<footer>
+  <div><a href="/roles/">Explore</a><a href="/about.html">About</a><a href="/business.html">For Business</a><a href="/policy.html">Privacy &amp; Terms</a><a href="mailto:info@resumelink.cc">info@resumelink.cc</a></div>
+  <div style="color:var(--faint)">© 2026 ResumeLink</div>
+</footer>
+</body>
+</html>
