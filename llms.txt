@@ -19,6 +19,9 @@ sitemap_exclude: true
 - [For business](https://resumelink.cc/business)
 - [About](https://resumelink.cc/about.html)
 
+## Open data and agent skills
+- [Resume Career Toolkit on GitHub](https://github.com/gulnaramk84-boss/resume-career-toolkit): ATS keywords, resume bullet patterns, interview questions and common mistakes for 225 roles (JSON/CSV), plus skills for resume tailoring, cover letters and interview prep. CC BY 4.0.
+
 ## Russian guides (Гайды на русском)
 - [All Russian guides](https://resumelink.cc/guides-ru/)
 {%- for g in site.ru_guides %}
