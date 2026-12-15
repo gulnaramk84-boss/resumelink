@@ -6,6 +6,8 @@
 {"@type":"Question","name":{{ page.faq_q1 | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ page.faq_a1 | jsonify }}}}
 {% if page.faq_q2 %},{"@type":"Question","name":{{ page.faq_q2 | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ page.faq_a2 | jsonify }}}}{% endif %}
 {% if page.faq_q3 %},{"@type":"Question","name":{{ page.faq_q3 | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ page.faq_a3 | jsonify }}}}{% endif %}
+{% if page.faq_q4 %},{"@type":"Question","name":{{ page.faq_q4 | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ page.faq_a4 | jsonify }}}}{% endif %}
+{% if page.faq_q5 %},{"@type":"Question","name":{{ page.faq_q5 | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ page.faq_a5 | jsonify }}}}{% endif %}
 ]}
 </script>
 <style>
@@ -18,5 +20,7 @@
 <details><summary>{{ page.faq_q1 }}</summary><p>{{ page.faq_a1 }}</p></details>
 {% if page.faq_q2 %}<details><summary>{{ page.faq_q2 }}</summary><p>{{ page.faq_a2 }}</p></details>{% endif %}
 {% if page.faq_q3 %}<details><summary>{{ page.faq_q3 }}</summary><p>{{ page.faq_a3 }}</p></details>{% endif %}
+{% if page.faq_q4 %}<details><summary>{{ page.faq_q4 }}</summary><p>{{ page.faq_a4 }}</p></details>{% endif %}
+{% if page.faq_q5 %}<details><summary>{{ page.faq_q5 }}</summary><p>{{ page.faq_a5 }}</p></details>{% endif %}
 </section>
 {% endif %}
