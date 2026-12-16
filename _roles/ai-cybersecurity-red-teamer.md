@@ -2,7 +2,7 @@
 layout: role
 category: "Security & Privacy"
 title: "AI Cybersecurity Red Teamer"
-h1: "AI Cybersecurity Red Teamer Resume Guide 2026"
+h1: "AI Red Teamer: Skills, Resume Keywords and How to Start (2026)"
 summary_hack: "An AI Cybersecurity Red Teamer simulates attackers, with written permission, to find weaknesses in systems and AI features and helps defenders fix them."
 salary_note: "No verified salary figure here: pay depends on country, employer and seniority. See the benchmarking tips in the body."
 judgment_skills:
@@ -43,12 +43,16 @@ faq_q2: "Where can I practise?"
 faq_a2: "Legal labs, capture-the-flag events and bug bounty programmes within their rules."
 faq_q3: "What makes a good report?"
 faq_a3: "Clear impact, steps to reproduce for the owner, and a realistic fix."
+faq_q4: "What does an AI red teamer do?"
+faq_a4: "With written permission, they try to make an AI system misbehave the way a real attacker would: prompt injection, leaking data or the system prompt, misusing tools the model can call. Then they report the paths they found and help the team fix them."
+faq_q5: "Do I need to be a machine learning expert to do AI red teaming?"
+faq_a5: "Not usually to start. Most AI red teaming work tests the application around the model: inputs, connected data, tools and outputs. Security testing skills, Python and clear writing matter more at first; ML knowledge helps later."
 related_roles:
   - ai-adversarial-security-tester
   - ai-cyber-incident-responder
   - prompt-injection-defense-manual
   - securing-the-ai-supply-chain
-description: "How to become an AI Cybersecurity Red Teamer: skills, ATS keywords, resume bullet templates, authorised testing and reporting, interview questions, a plan and sources."
+description: "What an AI red teamer does, what to test in LLM apps, AI red teaming vs penetration testing, skills, resume keywords, a sample summary and a 4-week plan to start."
 insights:
   - "**Permission first, in writing.**"
   - "**The report is the deliverable.**"
@@ -78,6 +82,37 @@ resources:
   - { title: "Hack The Box", url: "https://www.hackthebox.com", note: "practice platform" }
 ---
 
+## What an AI red teamer does
+
+An AI red teamer is a security tester who, with written permission, attacks an AI system the way a real adversary would and reports what breaks. The job title also appears as AI red team engineer, AI security tester or LLM red teamer. Many roles mix classic red teaming of networks and web apps with testing AI features.
+
+## What to test in an LLM application
+
+The [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/) is the common checklist. In practice the first things to try are:
+
+- **Prompt injection:** direct, and indirect through documents, web pages or emails the model reads.
+- **Sensitive information disclosure:** can the model reveal personal data, secrets or its system prompt?
+- **Excessive agency:** can it be talked into calling tools, sending messages or changing data it should not?
+- **Improper output handling:** is model output passed to a browser, shell or database without checks?
+- **Unbounded consumption:** can one user make it burn tokens or time without limit?
+
+[MITRE ATLAS](https://atlas.mitre.org) maps these to attacker tactics, which helps when you write the report.
+
+## AI red teaming vs penetration testing
+
+| | Penetration test | Red team exercise |
+|---|---|---|
+| Goal | Find as many weaknesses as possible in a set scope | Reach an agreed objective like a real attacker |
+| Defenders know? | Usually yes | Often only a few people |
+| Also tests | Systems | Detection and response |
+| AI part | Inputs, outputs and tools of the AI feature | The same, plus how fast misuse is noticed |
+
+## Sample resume summary (fictional)
+
+*Fictional example, not a real person:* "Security tester with 4 years in web application testing. Moved into AI red teaming in 2025: tested two internal LLM assistants within written scope, found 6 prompt injection paths through uploaded files and worked with developers until each one was retested and closed. OSCP. Writes reports developers can act on."
+
+Swap in your own numbers. If you have no paid AI work yet, a write-up of a legal lab or capture-the-flag challenge counts as proof. To check your resume for these keywords, use the [free ATS check](/) or [compare it with a job description](/match-check.html).
+
 ## What the work actually looks like
 
 You agree scope, study the target, test within the rules, document, report and retest after fixes.
@@ -85,6 +120,12 @@ You agree scope, study the target, test within the rules, document, report and r
 ## Scope on one page
 
 What may be tested, what may not, when, who to call, how data is handled and when to stop.
+
+## Related guides
+
+- [Prompt injection defence manual](/roles/prompt-injection-defense-manual/)
+- [Business AI Red Team Lead](/roles/ai-red-teaming-for-business/)
+- [AI Adversarial Security Tester](/roles/ai-adversarial-security-tester/)
 
 ## How to benchmark pay
 
