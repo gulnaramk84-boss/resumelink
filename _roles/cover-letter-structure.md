@@ -1,9 +1,9 @@
 ---
 layout: article
 category: "Checklists"
-title: "Cover Letter Format: Copy-Ready Template in 4 Parts"
-h1: "Cover Letter Format: Copy-Ready Template in 4 Parts"
-description: "Cover letter format in four parts: role, proof, reason and next step. Copy the template and layout, keep it to 120 to 200 words."
+title: "Cover Letter Format: Example, Heading and Basic Template"
+h1: "Cover Letter Format: Example, Heading and Basic Template"
+description: "Cover letter format with a full example, the right heading and a basic template in four parts: role, proof, reason, next step. 120 to 200 words."
 action_plan: true
 faq_q1: "What should a cover letter include?"
 faq_a1: "Four parts: the role and where you saw it, one or two results that match the job tasks, why this employer (a specific fact, not praise), and the next step with how to reach you."
@@ -11,6 +11,10 @@ faq_q2: "How long should a cover letter be?"
 faq_a2: "Around 120 to 200 words is usually enough, or about half a page to one page."
 faq_q3: "What if I have no experience yet?"
 faq_a3: "Use a course project, internship, volunteering or family business work: say what the task was, what you did and what you learned."
+faq_q4: "What goes in a cover letter heading?"
+faq_a4: "Your name, phone, email and city (the same as on your resume), then the date, then the hiring manager's name or \"Hiring Team\" and the company name. In an email, skip the address block and put the role in the subject line."
+faq_q5: "Who do I address a cover letter to if there is no name?"
+faq_a5: "Check the job post, the company site and LinkedIn for the hiring manager. If you cannot find a name, \"Dear Hiring Team\" or \"Dear [Team name] Team\" is fine. Avoid \"To whom it may concern\"."
 ---
 ## When to send one
 
@@ -70,6 +74,55 @@ Kind regards,
 - **Paragraphs:** three to five short paragraphs. Short blocks are easier to skim than one long one.
 - **Email version:** skip the address block. Put the role in the subject line, write the same paragraphs in the message body and attach the resume as a PDF.
 - **Same page, same link:** you can add a link to your [online resume page](/) under your contact line, so the reader can open your profile in one tap.
+
+## Cover letter heading
+
+The heading is the block above "Dear ...". It tells the reader who you are and who the letter is for.
+
+- **Your details:** full name, phone, email, city. Add one link if it helps, such as your online resume page or portfolio.
+- **Date:** written out in full, for example "17 December 2026" (UK and most countries) or "December 17, 2026" (US).
+- **Recipient:** the hiring manager's name and job title if you know them, then the company name. The street address is optional today.
+- **Greeting:** "Dear Ms Chen," or "Dear Alex Chen,". With no name, "Dear Hiring Team," or "Dear Marketing Team,".
+- **Email:** no heading block at all. Subject line: "Application: [Role] – [Your name]". Your contact details go under your signature.
+
+## Cover letter format example
+
+A short, filled-in example of the format above. **The person, company and figures are fictional**, made up to show the shape; replace everything with your own facts.
+
+```
+Aida Bekova
++000 000 000 | aida.bekova@example.com | Bishkek
+[link to your online resume]
+
+17 December 2026
+
+Hiring Team
+Northfield Logistics
+
+Dear Hiring Team,
+
+I am applying for the Operations Coordinator role I saw on your
+careers page.
+
+In my current job at a regional delivery company I set up a shared
+schedule for 14 drivers and cut missed pickups from about ten a week
+to two. Your advert asks for someone to reduce supplier delays, and
+that is the kind of problem I like to solve.
+
+I am interested in Northfield because you are opening a new
+warehouse next year and will need clear routines from the start.
+
+I would welcome a short call. I am available from 15 January.
+
+Kind regards,
+Aida Bekova
+```
+
+Why it works: it is under 150 words, every claim has a number or a fact, and the reader knows the next step.
+
+## Basic cover letter template (fill in the brackets)
+
+The "Template" section above is the basic version: one opening line, one paragraph of proof, one reason for this employer, one closing line. For a first job or an internship, use the same four parts and take proof from a course project or volunteering (see below). For more examples by situation, see [cover letter with no experience](/roles/cover-letter-no-experience/).
 
 ## If you have no experience yet
 
