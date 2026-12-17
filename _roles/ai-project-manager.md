@@ -2,7 +2,7 @@
 layout: role
 category: "AI Roles"
 title: "AI Project Manager"
-h1: "AI Project Manager Resume Guide 2026"
+h1: "AI Project Manager Resume: Skills, Keywords and Example (2026)"
 summary_hack: "AI Project Managers deliver AI and machine learning projects from idea to production, managing data dependencies, model uncertainty, risk reviews and stakeholder expectations."
 salary_note: "No verified salary figure here: pay depends on country, industry and seniority. See the benchmarking tips in the body."
 judgment_skills:
@@ -43,12 +43,16 @@ faq_q2: "Do I need to understand machine learning?"
 faq_a2: "Enough to ask about data, evaluation, risks and monitoring, and to work with specialists."
 faq_q3: "What should I report?"
 faq_a3: "Progress against quality targets, risks, costs and the next decision, not only tasks completed."
+faq_q4: "What should an AI project manager resume summary say?"
+faq_a4: "Name your delivery background, the kind of AI work you have run and one decision or result you can explain, in two or three lines."
+faq_q5: "Can a regular project manager move into AI projects?"
+faq_a5: "Yes. Planning, risk and stakeholder skills carry over. Add a working understanding of data, evaluation and monitoring, and show one small AI initiative."
 related_roles:
   - ai-product-manager
   - ai-business-lead
   - ai-governance-consultant
   - first-90-days-plan
-description: "How to become an AI Project Manager: skills, ATS keywords, resume bullet templates, how AI delivery differs, interview questions, a step-by-step plan and trusted resources."
+description: "AI Project Manager resume: summary example, skills grouped for ATS, bullet templates, how AI delivery differs, interview questions and a plan."
 insights:
   - "**Plan experiments, not promises.** Early phases should answer questions: is the data good enough, can quality be reached?"
   - "**Data is usually the long pole.** Access, cleaning and permission often take longer than modelling."
@@ -87,6 +91,23 @@ You keep data, engineering, product, legal and business people moving together. 
 **Discover** (problem and data), **prove** (can quality be reached), **build**, **release** (with monitoring), **improve**. Put a decision gate between stages.
 
 <!-- deep-dive -->
+## AI project manager resume summary example
+
+*Fictional example. Replace every detail with your own.*
+
+> Project manager with a software delivery background, now running AI pilots. Planned a support-ticket classification pilot in phases, agreed a quality target before building, and arranged privacy review before release.
+
+## Skills to list, by group
+
+| Group | Examples |
+|---|---|
+| Delivery | Agile, Scrum, roadmaps, phased plans |
+| AI-specific | machine learning lifecycle, evaluation targets, go/no-go gates |
+| Data and compliance | data ownership, privacy and security review, data governance |
+| People | stakeholder management, change management, user training |
+
+Keep only what you can back with an example.
+
 ## A resume bullet, before and after
 
 - **Before:** "Managed AI projects and stakeholders."
