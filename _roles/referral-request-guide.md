@@ -2,8 +2,8 @@
 layout: article
 category: "Guides & Strategy"
 title: "Asking for a Referral"
-h1: "How to Ask for a Referral: Email and Message Templates"
-description: "How to ask for a referral by email or message: who to ask, a subject line, copy-ready templates, a follow-up and a summary your contact can forward."
+h1: "How to Ask for a Referral: Email Templates to Copy"
+description: "Copy-ready referral request email and message templates: who to ask, a subject line that gets opened, a polite follow-up and a summary they can forward."
 action_plan: true
 faq_q1: "Who should I ask for a referral?"
 faq_a1: "Someone who knows your work, or a contact you have had a real exchange with."
