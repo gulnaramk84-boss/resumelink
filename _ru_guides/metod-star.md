@@ -53,3 +53,5 @@ faq_a3: "Назовите, что изменилось: меньше жалоб,
 Спросят: «Что сделали бы иначе?», «Что сказал руководитель?». Настоящую историю защитить легко, чужая рассыпается.
 
 Что ещё подготовить: [слабые стороны](/guides-ru/slabye-storony-na-sobesedovanii/), [рассказ о себе](/guides-ru/rasskaz-o-sebe-na-sobesedovanii/) и общий [план подготовки](/guides-ru/podgotovka-k-sobesedovaniyu/). Для собеседования на английском: [STAR Method](/roles/star-method-interview/) и [гид Национальной службы карьеры Великобритании](https://nationalcareers.service.gov.uk/careers-advice/interview-advice/the-star-method).
+
+Записать свои пять историй с подсказками: [заготовки STAR](/star-stories.html).

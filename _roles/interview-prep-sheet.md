@@ -88,3 +88,5 @@ Write down the questions you were asked and how you felt about your answers whil
 - [O*NET](https://www.onetonline.org): task lists to match your examples
 
 Next step: [STAR method examples](/roles/star-method-interview/) and [questions to ask the interviewer](/roles/questions-for-interviewers/).
+
+Draft the stories behind your answers in the [STAR story builder](/star-stories.html).

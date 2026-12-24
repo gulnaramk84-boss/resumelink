@@ -471,7 +471,7 @@
         function rlLang() { try { var s = localStorage.getItem('rl_lang'); if (s === 'en' || s === 'ru') return s; } catch (e) {} return rlAutoLang(); }
         function rlMine() { try { return JSON.parse(localStorage.getItem('rl_mine')) || []; } catch (e) { return []; } }
         function rlRemember(id) { try { if (id && rlMine().indexOf(id) < 0) localStorage.setItem('rl_mine', JSON.stringify(rlMine().concat(id))); } catch (e) {} }
-        var RL_RESERVED = 'about ai-career-quiz analyze blog business cdn-cgi check-pro count favicon fetch-url generate guides-ru index jobs letter-builder magic-link magic-verify resume-link match-check og policy pricing reference-request reference-verify role-compare roles salary-trends save slug stats-bar view vs webhook'.split(' ');
+        var RL_RESERVED = 'about ai-career-quiz analyze blog business cdn-cgi check-pro count favicon fetch-url generate guides-ru index jobs letter-builder magic-link magic-verify resume-link match-check og policy pricing reference-request reference-verify role-compare roles salary-trends save slug stats-bar view vs webhook star-stories'.split(' ');
         function rlReserved(n) { return RL_RESERVED.indexOf(String(n).toLowerCase()) >= 0; }
         function rlPathName() { var p = location.pathname.replace(/^[/]+|[/]+$/g, '').toLowerCase(); return /^[a-z0-9-]{3,30}$/.test(p) && !rlReserved(p) ? p : null; }
         function rlClaim() { rlRemember(window.__RL_ID); location.reload(); }

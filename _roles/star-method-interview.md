@@ -53,3 +53,5 @@ One story each about: a result you are proud of, a mistake, a conflict, a deadli
 Interviewers dig in: "What would you do differently?", "What did your manager say?". If a story is real, this is easy. If it is borrowed, it shows.
 
 Build your list on the [interview prep sheet](/roles/interview-prep-sheet/) and check [strengths and weaknesses](/roles/strengths-and-weaknesses-interview/). Take the results for your stories from your resume, so both tell the same numbers. The UK National Careers Service has a short [guide to the STAR method](https://nationalcareers.service.gov.uk/careers-advice/interview-advice/the-star-method).
+
+Write yours with prompts: [STAR story builder](/star-stories.html).
