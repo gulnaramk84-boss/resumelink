@@ -155,3 +155,5 @@ Do not take it personally. People have rules, workloads and their own reasons. O
 ## Give back
 
 Referrals work best as a two-way habit. Pass on job leads, introduce people, and offer help before you need it.
+
+Next step: [tailor your resume before you send it](/roles/tailor-resume-to-job-description/) and [networking message templates](/roles/email-networking-templates/).

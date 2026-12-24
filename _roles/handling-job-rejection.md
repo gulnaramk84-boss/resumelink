@@ -82,3 +82,5 @@ A long search is tiring. Keep a routine, set a daily limit for applications, spe
 ## Next step
 
 Choose the next three applications and one thing to improve, such as a bullet on your resume or an answer to a question that stumped you. Small repeated changes beat waiting for the perfect version.
+
+Next step: [find why you get no interviews](/roles/not-getting-interviews/) and [prepare STAR stories](/roles/star-method-interview/).

@@ -93,3 +93,5 @@ Use the same name, photo and short description across platforms. Make sure your 
 2. Week 2: collect three examples of work you can show.
 3. Week 3: post one short piece about something you learned.
 4. Week 4: contact three people in your field with a short, friendly message.
+
+Next step: [improve your LinkedIn profile](/roles/linkedin-profile-optimization/) and [networking message templates](/roles/email-networking-templates/).

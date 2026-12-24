@@ -86,3 +86,5 @@ Ask one person from your field and one from outside it. The first checks the sub
 ## Keep a master version
 
 Maintain one long master resume with everything. For each application, copy it and cut it down to what is relevant. Name each version with the company and date so you remember what you sent.
+
+Next step: [ATS friendly resume](/roles/ats-friendly-resume/) and [CV vs resume](/roles/cv-vs-resume/).

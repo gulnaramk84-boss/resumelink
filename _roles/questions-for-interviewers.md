@@ -95,3 +95,5 @@ Listen for specific answers. Vague replies about "fast-paced environment" or "we
 ## Keep a short list
 
 Prepare five questions and expect that some will be answered during the conversation. Choose the three still unanswered, and write them on your prep sheet.
+
+Next step: [prepare your own answers](/roles/interview-prep-sheet/) and [the thank you email after the interview](/roles/thank-you-email-after-interview/).

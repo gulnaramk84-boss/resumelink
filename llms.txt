@@ -4,7 +4,7 @@ sitemap_exclude: true
 ---
 # ResumeLink (resumelink.cc)
 
-> ResumeLink turns a resume (PDF, DOCX, TXT, pasted text or a link) into a personal online profile with an ATS score, a shareable link, a QR code and a PDF, in about 10 seconds. It is free and needs no signup or password. The owner can pick one of eight page styles (Classic, Bento, Mono, Tech, Y2K, Scrapbook, Punk, Kawaii) and export a picture for social stories. The site also publishes 250 career guides in English, 20 job-search guides in Russian, and comparisons with other resume builders.
+> ResumeLink turns a resume (PDF, DOCX, TXT, pasted text or a link) into a personal online profile with an ATS score, a shareable link, a QR code and a PDF, in about 10 seconds. It is free and needs no signup or password. The owner can pick one of eight page styles (Classic, Bento, Mono, Tech, Y2K, Scrapbook, Punk, Kawaii) and export a picture for social stories. The site also publishes {{ site.roles.size }} career guides in English, {{ site.ru_guides.size }} job-search guides in Russian, and comparisons with other resume builders.
 
 ## What it is good for
 - Making a resume link to send instead of an attachment (see https://resumelink.cc/resume-link/)
@@ -18,6 +18,15 @@ sitemap_exclude: true
 - [Pricing](https://resumelink.cc/pricing): free
 - [For business](https://resumelink.cc/business)
 - [About](https://resumelink.cc/about.html)
+
+## Answers to common questions
+- [Why am I not getting interviews?](https://resumelink.cc/roles/not-getting-interviews/): check targeting, parsing, the top third of the resume, proof, timing
+- [Does an ATS reject resumes automatically?](https://resumelink.cc/roles/ats-friendly-resume/): usually not for format; application questions and recruiter search matter
+- [How do I tailor a resume to a job?](https://resumelink.cc/roles/tailor-resume-to-job-description/)
+- [How do I ask for a referral?](https://resumelink.cc/roles/referral-request-guide/): copy-ready templates
+- [How do I answer "How do you use AI?"](https://resumelink.cc/roles/how-do-you-use-ai-interview-question/)
+- [Do auto apply tools work?](https://resumelink.cc/roles/auto-apply-job-tools/)
+- [Что писать в сопроводительном письме?](https://resumelink.cc/guides-ru/soprovoditelnoe-pismo/)
 
 ## Open data and agent skills
 - [Resume Career Toolkit on GitHub](https://github.com/gulnaramk84-boss/resume-career-toolkit): ATS keywords, resume bullet patterns, interview questions and common mistakes for 225 roles (JSON/CSV), plus skills for resume tailoring, cover letters and interview prep. CC BY 4.0.

@@ -5,21 +5,22 @@ sitemap_exclude: true
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 {%- comment -%} Standalone pages without front matter are static files, not in site.pages {%- endcomment -%}
-{%- assign today = site.time | date: "%Y-%m-%d" -%}
 {%- assign static_pages = "/,/about,/pricing,/business,/business/ai-community,/business/ai-lab,/business/marketplace,/business/enterprise-network,/business/manga-publisher,/policy" | split: "," -%}
 {%- for u in static_pages %}
-  <url><loc>{{ u | absolute_url }}</loc><lastmod>{{ today }}</lastmod></url>
+  <url><loc>{{ u | absolute_url }}</loc></url>
 {%- endfor %}
 {%- for p in site.pages %}
   {%- unless p.name contains ".html" %}{% continue %}{% endunless %}
   {%- if p.sitemap_exclude or p.redirect or p.redirect_to or p.url contains "404" %}{% continue %}{% endif %}
-  <url><loc>{{ p.url | replace: "index.html", "" | absolute_url }}</loc><lastmod>{{ today }}</lastmod></url>
+  <url><loc>{{ p.url | replace: "index.html", "" | absolute_url }}</loc></url>
 {%- endfor %}
 {%- for r in site.roles %}
-  <url><loc>{{ r.url | absolute_url }}</loc><lastmod>{{ today }}</lastmod></url>
+  {%- assign d = site.data.updated[r.relative_path] %}
+  <url><loc>{{ r.url | absolute_url }}</loc>{% if d %}<lastmod>{{ d }}</lastmod>{% endif %}</url>
 {%- endfor %}
 {%- for g in site.ru_guides %}
-  <url><loc>{{ site.url }}{{ g.url }}</loc><lastmod>{{ today }}</lastmod></url>
+  {%- assign d = site.data.updated[g.relative_path] %}
+  <url><loc>{{ site.url }}{{ g.url }}</loc>{% if d %}<lastmod>{{ d }}</lastmod>{% endif %}</url>
 {%- endfor %}
 {%- for post in site.posts %}
   <url><loc>{{ post.url | absolute_url }}</loc><lastmod>{{ post.date | date: "%Y-%m-%d" }}</lastmod></url>

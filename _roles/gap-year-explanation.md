@@ -75,3 +75,5 @@ Rehearse a short answer and practise it aloud until it sounds calm. Interviewers
 ## If you feel awkward
 
 Many capable people have gaps: caring responsibilities, illness, migration, layoffs. A clear, honest, brief explanation reads as confidence. Over-explaining reads as worry.
+
+Next step: [resume summary examples](/roles/resume-summary-examples/) and [how to answer "Tell me about yourself"](/roles/tell-me-about-yourself-answer/).

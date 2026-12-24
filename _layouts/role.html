@@ -112,6 +112,7 @@ layout: default
 <div class="r-badge">{{ page.category }} · 2026 Guide</div>
 <h1 class="r-h1">{{ page.h1 }}</h1>
 
+{% include schema-article.html %}
 <div class="r-intro">{{ page.summary_hack }}</div>
 
 <div class="r-topcta"><div><strong>Is your resume ready for {{ t }}?</strong><span>Get your ATS score and see keyword gaps in about 10 seconds. Free, no signup. Or <a href="/match-check.html" style="background:none;color:var(--green-dk);padding:0;text-decoration:underline">compare it with a job description</a>.</span></div><a href="/">Check my resume →</a></div>
@@ -216,6 +217,8 @@ layout: default
   </div>
 </div>
 {% endif %}
+
+{% include apply-guides.html %}
 
 <div class="r-crosslinks">
   <a href="/" class="r-crosslink">

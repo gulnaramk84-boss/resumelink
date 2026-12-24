@@ -31,6 +31,7 @@ exclude:
   - Gemfile.lock
   - node_modules
   - vendor
+  - scripts
 
 # Blog posts live under /blog/<slug>/ (the URLs already listed in sitemap and shared)
 permalink: /blog/:title/

@@ -82,3 +82,5 @@ Dress as you would for an in-person interview in that field. Choose plain colour
 ## After the call
 
 Send a short thank-you note and write down the questions you were asked while you remember them.
+
+Next step: [interview prep sheet](/roles/interview-prep-sheet/) and [STAR method examples](/roles/star-method-interview/).

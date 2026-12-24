@@ -81,3 +81,5 @@ Set start and finish times, take breaks, and build a routine that includes time 
 ## Be careful with remote job offers
 
 Be wary of postings that promise high pay for little work, ask you to pay for equipment, or move the conversation to a private messenger straight away. A real employer does not ask you to pay to get a job.
+
+Next step: [video interview setup](/roles/video-interview-setup/) and [resume skills section](/roles/resume-skills-section/).

@@ -88,3 +88,5 @@ Dates, job titles and employers should match your resume. Recruiters compare the
 ## Useful resources
 
 - [LinkedIn Help](https://www.linkedin.com/help/linkedin): official settings help
+
+Next step: [email and message templates for networking](/roles/email-networking-templates/) and [asking for a referral](/roles/referral-request-guide/).

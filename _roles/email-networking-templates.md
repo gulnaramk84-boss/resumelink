@@ -106,3 +106,5 @@ Hello [name], thank you for reaching out. The [role] sounds interesting. Could y
 ## Keep a simple tracker
 
 Write the name, date, what you asked, the reply and the next step. This avoids contacting the same person twice and helps you thank people when you get a result.
+
+Next step: [how to ask for a referral](/roles/referral-request-guide/) and [a LinkedIn profile that gets replies](/roles/linkedin-profile-optimization/).

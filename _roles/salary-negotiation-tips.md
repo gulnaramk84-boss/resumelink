@@ -74,3 +74,5 @@ Ask for the final terms in writing before you resign from your current job. Chec
 ## Useful resources
 
 - [US Bureau of Labor Statistics: Occupational Outlook Handbook](https://www.bls.gov/ooh/): official pay data for the United States
+
+Next step: [how to reply to a job offer](/roles/job-offer-email/) and [questions to ask before the offer](/roles/questions-for-interviewers/).
