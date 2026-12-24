@@ -1,0 +1,42 @@
+{% comment %}Shared header for pages that switch language in the browser (guide list, resume check). Labels follow the saved rl_lang, else the browser language.{% endcomment %}
+<style>
+body > nav.site-nav{position:sticky;top:0;z-index:100;max-width:none;margin:0;background:rgba(250,248,245,.92);backdrop-filter:blur(12px);height:62px;padding:0 clamp(1.5rem,5vw,4rem);display:flex;align-items:center;justify-content:space-between}
+nav.site-nav .nav-logo{font-size:20px;font-weight:500;color:var(--forest);letter-spacing:-.03em;text-decoration:none}
+nav.site-nav .nav-logo span{color:var(--green)}
+nav.site-nav .nav-actions{display:flex;align-items:center;gap:22px}
+nav.site-nav .nav-links{display:flex;align-items:center;gap:22px}
+nav.site-nav .nav-links a{font-size:13px;font-weight:400;color:var(--muted);text-decoration:none;white-space:nowrap}
+nav.site-nav .nav-links a:hover{color:var(--forest)}
+nav.site-nav .nav-links a.nav-cta{background:var(--forest);color:var(--bg);padding:8px 18px;font-weight:500}
+nav.site-nav button.lang-toggle,nav.site-nav button.nav-theme,nav.site-nav button.nav-hamburger{background:none;cursor:pointer;color:var(--muted);font-family:inherit}
+nav.site-nav button.lang-toggle{border:.5px solid var(--border);border-radius:8px;padding:6px 10px;font-size:12px;font-weight:600}
+nav.site-nav button.nav-theme{border:0;font-size:18px;padding:6px}
+nav.site-nav button.nav-hamburger{display:none;border:0;padding:4px;flex-direction:column;gap:4px}
+nav.site-nav .nav-hamburger span{width:20px;height:1.5px;background:var(--forest);display:block}
+.site-menu{display:none;position:fixed;top:62px;left:0;right:0;z-index:99;background:var(--bg);border-bottom:.5px solid var(--border);padding:1rem 1.5rem;flex-direction:column;gap:16px}
+.site-menu a{font-size:14px;color:var(--muted);text-decoration:none}
+.site-menu.open{display:flex}
+@media(max-width:900px){nav.site-nav .nav-links{display:none}nav.site-nav button.nav-hamburger{display:flex}nav.site-nav .nav-actions{gap:8px}}
+</style>
+{% capture links %}<a href="/roles/" data-ru="Гайды" data-en="Guides">Guides</a><a href="/match-check.html" data-ru="Проверить резюме" data-en="Resume check">Resume check</a><a href="/about.html" data-ru="О сервисе" data-en="About">About</a><a href="/blog/" data-ru="Блог" data-en="Blog">Blog</a><a href="/business.html" data-ru="Для бизнеса" data-en="For Business">For Business</a>{% endcapture %}
+<nav class="site-nav">
+  <a href="/" class="nav-logo">Resume<span>Link</span></a>
+  <div class="nav-actions">
+    <div class="nav-links">{{ links }}<a href="/" class="nav-cta" data-ru="Загрузить резюме →" data-en="Upload Resume →">Upload Resume →</a></div>
+    <button type="button" class="lang-toggle" id="lang-toggle" aria-label="Language"></button>
+    {% if include.theme %}<button type="button" class="nav-theme" id="theme-toggle" onclick="toggleTheme()" aria-label="Theme">🌙</button>{% endif %}
+    <button type="button" class="nav-hamburger" aria-label="Menu" onclick="document.getElementById('site-menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="site-menu" id="site-menu">{{ links }}<a href="/" data-ru="Загрузить резюме →" data-en="Upload Resume →">Upload Resume →</a></div>
+<script>
+(function () {
+  function current() { try { var s = localStorage.getItem('rl_lang'); if (s === 'en' || s === 'ru') return s; } catch (e) {} return (navigator.language || '').indexOf('ru') === 0 ? 'ru' : 'en'; }
+  function paint(lang) {
+    document.querySelectorAll('nav.site-nav [data-en], #site-menu [data-en]').forEach(function (el) { el.textContent = el.getAttribute('data-' + lang); });
+    document.getElementById('lang-toggle').textContent = lang === 'ru' ? 'EN' : 'RU';
+  }
+  window.siteNavPaint = paint;
+  paint(current());
+})();
+</script>

@@ -13,13 +13,9 @@ title: "Resume vs job description keyword check | ResumeLink"
 <link rel="canonical" href="https://resumelink.cc/match-check.html">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--green:#7A4FD0;--green-dk:#5F38B5;--forest:#17151F;--bg:#FAF8F5;--surface:#fff;--mint:#F3EFF9;--border:#E7E2DA;--muted:#5F5A6B}
+:root{--faint:#77718A;--green:#7A4FD0;--green-dk:#5F38B5;--forest:#17151F;--bg:#FAF8F5;--surface:#fff;--mint:#F3EFF9;--border:#E7E2DA;--muted:#5F5A6B}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--bg);color:var(--forest);font-family:'DM Sans',sans-serif;line-height:1.6}
-nav{display:flex;justify-content:space-between;align-items:center;max-width:960px;margin:0 auto;padding:18px 16px}
-nav a{color:var(--forest);text-decoration:none;font-weight:600;font-size:18px}
-nav a span{color:var(--green)}
-nav button{border:1px solid var(--border);background:var(--surface);border-radius:8px;padding:6px 12px;cursor:pointer;color:var(--forest);font:500 12px 'DM Sans',sans-serif}
 main{max-width:960px;margin:0 auto;padding:8px 16px 60px}
 h1{font-size:clamp(1.6rem,5vw,2.4rem);font-weight:500;letter-spacing:-.02em;margin-bottom:8px}
 .sub{color:var(--muted);font-size:15px;margin-bottom:22px}
@@ -35,6 +31,7 @@ textarea{width:100%;min-height:220px;border:1px solid var(--border);border-radiu
 .tag{border-radius:20px;padding:5px 12px;font-size:13px;border:1px solid var(--border);background:var(--mint)}
 .tag.miss{background:#FFF7E6;border-color:#F2D28B;color:#6B4A00}
 .note{font-size:13px;color:var(--muted)}
+.demo{margin-left:10px;background:none;border:0;color:var(--green-dk);font:600 14px 'DM Sans',sans-serif;cursor:pointer;text-decoration:underline}
 .links{margin-top:24px;display:flex;flex-wrap:wrap;gap:12px}
 .links a{color:var(--green-dk);font-weight:600;font-size:14px}
 </style>
@@ -49,7 +46,7 @@ textarea{width:100%;min-height:220px;border:1px solid var(--border);border-radiu
 </script>
 </head>
 <body>
-<nav><a href="/">Resume<span>Link</span></a><button type="button" id="lang"></button></nav>
+{% include site-nav.html %}
 <main>
   <h1 data-t="h1"></h1>
   <p class="sub" data-t="sub"></p>
@@ -57,7 +54,7 @@ textarea{width:100%;min-height:220px;border:1px solid var(--border);border-radiu
     <div><label for="cv" data-t="cv"></label><textarea id="cv"></textarea></div>
     <div><label for="job" data-t="job"></label><textarea id="job"></textarea></div>
   </div>
-  <button type="button" class="go" id="go" data-t="go"></button>
+  <button type="button" class="go" id="go" data-t="go"></button><button type="button" class="demo" id="demo" data-t="demo"></button>
   <p class="note" id="warn" hidden data-t="warn"></p>
   <div id="out" hidden aria-live="polite">
     <div class="card"><div class="score" id="score"></div><p class="note" data-t="scoreNote"></p></div>
@@ -70,17 +67,17 @@ textarea{width:100%;min-height:220px;border:1px solid var(--border);border-radiu
 <script>
 (function () {
   var T = {
-    ru: { h1: 'Сравни резюме с вакансией', sub: 'Вставь оба текста и посмотри, каких слов из вакансии нет в резюме. Бесплатно. Тексты никуда не отправляются: всё считается в твоём браузере.', cv: 'Текст твоего резюме', job: 'Текст вакансии', go: 'Сравнить', warn: 'Вставь оба текста: хотя бы по несколько предложений.', scoreNote: 'Доля важных слов вакансии, которые есть в резюме.', missing: 'Этих слов в резюме нет', found: 'Эти слова уже есть', honest: 'Это простое сравнение слов, а не оценка ИИ и не гарантия приглашения. Добавляй только то, что действительно умеешь.', build: 'Создать профиль из резюме →', guides: 'Гайды по профессиям →', none: 'Нет', other: 'EN' },
-    en: { h1: 'Compare your resume with a job', sub: 'Paste both texts and see which words from the vacancy are missing in your resume. Free. Nothing is uploaded: it all runs in your browser.', cv: 'Your resume text', job: 'Job description', go: 'Compare', warn: 'Paste both texts, at least a few sentences each.', scoreNote: 'Share of the vacancy’s key words that appear in your resume.', missing: 'Missing from your resume', found: 'Already there', honest: 'This is simple word matching, not an AI judgment and not a promise of an interview. Only add what you can really do.', build: 'Build a profile from your resume →', guides: 'Career guides →', none: 'None', other: 'RU' }
+    ru: { h1: 'Сравни резюме с вакансией', sub: 'Вставь оба текста и посмотри, каких слов из вакансии нет в резюме. Бесплатно. Тексты никуда не отправляются: всё считается в твоём браузере.', cv: 'Текст твоего резюме', job: 'Текст вакансии', go: 'Сравнить', demo: 'Показать пример', warn: 'Вставь оба текста: хотя бы по несколько предложений.', scoreNote: 'Доля важных слов вакансии, которые есть в резюме.', missing: 'Этих слов в резюме нет', found: 'Эти слова уже есть', honest: 'Это простое сравнение слов, а не оценка ИИ и не гарантия приглашения. Добавляй только то, что действительно умеешь.', build: 'Создать профиль из резюме →', guides: 'Гайды по профессиям →', none: 'Нет', exCv: 'Менеджер по продажам, 3 года. Вела базу из 80 клиентов в CRM, проводила презентации, готовила коммерческие предложения. Выполняла план продаж, обучала новых сотрудников. Английский B1, Excel.', exJob: 'Ищем менеджера по продажам B2B. Нужно вести переговоры с клиентами, работать в CRM, готовить коммерческие предложения, выполнять план продаж. Важны холодные звонки, воронка продаж, Excel и английский язык.' },
+    en: { h1: 'Compare your resume with a job', sub: 'Paste both texts and see which words from the vacancy are missing in your resume. Free. Nothing is uploaded: it all runs in your browser.', cv: 'Your resume text', job: 'Job description', go: 'Compare', demo: 'Try an example', warn: 'Paste both texts, at least a few sentences each.', scoreNote: 'Share of the vacancy’s key words that appear in your resume.', missing: 'Missing from your resume', found: 'Already there', honest: 'This is simple word matching, not an AI judgment and not a promise of an interview. Only add what you can really do.', build: 'Build a profile from your resume →', guides: 'Career guides →', none: 'None', exCv: 'Sales manager with three years of experience. Managed 80 accounts in a CRM, ran product demos, wrote proposals, met the sales quota and trained new hires. Excel, fluent English.', exJob: 'We are hiring a B2B account executive. You will run discovery calls and product demos, manage the sales pipeline in Salesforce CRM, write proposals, negotiate contracts and hit quota. Cold outreach and forecasting in Excel are a plus.' }
   };
   function getLang() { try { var s = localStorage.getItem('rl_lang'); if (s === 'en' || s === 'ru') return s; } catch (e) {} return (navigator.language || '').indexOf('ru') === 0 ? 'ru' : 'en'; }
   var lang = getLang();
   function paint() {
     document.documentElement.lang = lang;
     document.querySelectorAll('[data-t]').forEach(function (el) { el.textContent = T[lang][el.getAttribute('data-t')]; });
-    document.getElementById('lang').textContent = T[lang].other;
+    siteNavPaint(lang);
   }
-  document.getElementById('lang').addEventListener('click', function () {
+  document.getElementById('lang-toggle').addEventListener('click', function () {
     lang = lang === 'ru' ? 'en' : 'ru';
     try { localStorage.setItem('rl_lang', lang); } catch (e) {}
     paint();
@@ -88,7 +85,7 @@ textarea{width:100%;min-height:220px;border:1px solid var(--border);border-radiu
   });
 
   var STOP = ('a an and are as at be by for from has have in is it its of on or our that the their this to we will with you your who what when where which while would should can may must not all any more most other such than then them they us also into over per via about within across etc work working job role team company experience years year strong good great ability skills skill knowledge required requirements preferred responsibilities including include join looking candidate candidates apply position opportunity ' +
-    'и в во не что он на я с со как а то все она так его но да ты к у же вы за бы по только ее мне было вот от меня еще нет о из ему теперь когда даже ну ли если уже или ни быть был него до вас нибудь опять уж вам ведь там потом себя ничего ей может они тут где есть надо ней для мы тебя их чем была сам чтоб без будто чего раз тоже себе под будет ж тогда кто этот того потому этого какой совсем ним здесь этом один почти мой тем чтобы нее при об также наш наша наши ваш ваша ваши работа работы работе опыт опыта лет год года компания компании команда команды команде требования обязанности условия умение знание знания навыки навык вакансия кандидат должность будем предлагаем ищем').split(/\s+/);
+    'и в во не что он на я с со как а то все она так его но да ты к у же вы за бы по только ее мне было вот от меня еще нет о из ему теперь когда даже ну ли если уже или ни быть был него до вас нибудь опять уж вам ведь там потом себя ничего ей может они тут где есть надо ней для мы тебя их чем была сам чтоб без будто чего раз тоже себе под будет ж тогда кто этот того потому этого какой совсем ним здесь этом один почти мой тем чтобы нее при об также наш наша наши ваш ваша ваши работа работы работе опыт опыта лет год года компания компании команда команды команде требования обязанности условия умение знание знания навыки навык вакансия кандидат должность будем предлагаем ищем нужно нужен нужна нужны важно важен важны вести работать').split(/\s+/);
   var stop = {}; STOP.forEach(function (w) { stop[w] = true; });
 
   function words(text) { return (text.toLowerCase().replace(/ё/g, 'е').match(/[\p{L}\p{N}][\p{L}\p{N}+#.\-\/]*[\p{L}\p{N}+#]|[\p{L}]/gu) || []); }
@@ -140,6 +137,11 @@ textarea{width:100%;min-height:220px;border:1px solid var(--border);border-radiu
     fill('missing', missing, ' miss'); fill('found', found);
   }
   document.getElementById('go').addEventListener('click', run);
+  document.getElementById('demo').addEventListener('click', function () {
+    document.getElementById('cv').value = T[lang].exCv;
+    document.getElementById('job').value = T[lang].exJob;
+    run();
+  });
   paint();
 })();
 </script>

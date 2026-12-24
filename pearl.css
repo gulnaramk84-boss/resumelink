@@ -24,3 +24,9 @@ body .featured :is(a,button) { --green: #7A4FD0; }
 
 @media (prefers-reduced-motion: reduce) { body .r-cta, body .post-cta, body .cta-bar, body .vs-cta, body .pearl-cta { animation: none; } }
 @media print { body > nav { border-image: none; } }
+
+/* Six menu items do not fit between phone and desktop widths, so tablets get the menu button too. */
+@media (max-width: 960px) {
+  body > nav .nav-links { display: none !important; }
+  body > nav .nav-hamburger { display: flex !important; }
+}
