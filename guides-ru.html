@@ -9,3 +9,5 @@ description: "Простые пошаговые гайды: резюме, соп
 <h1 style="font-size:clamp(1.7rem,5vw,2.4rem);font-weight:500;margin-bottom:18px">Гайды по поиску работы</h1>
 {% assign items = site.ru_guides | sort: "order" %}
 {% for g in items %}<a class="g-card" href="{{ g.url }}"><strong>{{ g.h1 }}</strong><p>{{ g.description }}</p></a>{% endfor %}
+
+<p style="font-size:14px;margin-top:18px">На английском: <a href="/roles/resume-help-near-me/" style="color:var(--green-dk)">Resume help near me, где бесплатно проверить резюме</a>.</p>
