@@ -135,6 +135,8 @@ Use a course project, internship, volunteering or family business work: what the
 - Claims with no example, such as "hard-working team player".
 - Leaving another company's name from an earlier application.
 
+Need a short version for an email? Use the [job application email builder](/letter-builder.html#apply).
+
 <!-- deep-dive -->
 ## A four-paragraph structure
 

@@ -66,3 +66,5 @@ Repeat the agreed numbers in your acceptance. If the contract says something els
 Pay data for your occupation: [O*NET OnLine](https://www.onetonline.org/) links to US wage figures. Outside the US, compare several current postings with published salaries.
 
 Still in the process? [Send a thank you email](/roles/thank-you-email-after-interview/) after each interview.
+
+Write it in a minute: [email builder for offer replies](/letter-builder.html#offer).

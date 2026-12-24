@@ -15,6 +15,7 @@ sitemap_exclude: true
 - [Home](https://resumelink.cc/): upload a resume, get a profile, ATS score, link and QR code
 - [Resume link: what it is and how to make one](https://resumelink.cc/resume-link/)
 - [Compare your resume with a job](https://resumelink.cc/match-check.html): runs in the browser, nothing is uploaded
+- [Job email builder](https://resumelink.cc/letter-builder.html): application, referral request, thank you and offer reply emails in Russian or English
 - [Pricing](https://resumelink.cc/pricing): free
 - [For business](https://resumelink.cc/business)
 - [About](https://resumelink.cc/about.html)

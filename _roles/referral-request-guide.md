@@ -49,6 +49,8 @@ Ask for information first, not a referral.
 
 Thank them and tell them the outcome, whatever it is.
 
+Fill in the blanks instead: [referral request builder](/letter-builder.html#referral).
+
 <!-- deep-dive -->
 ## Who to ask
 

@@ -120,3 +120,5 @@ Only if it adds something. A personal link with your resume or portfolio is usef
 Wait for the date they gave. If none, follow up after about a week with one polite line asking about the timeline.
 
 Related: [Interview Prep Sheet](/roles/interview-prep-sheet/) and [Handling Job Rejection](/roles/handling-job-rejection/).
+
+Fill in the blanks instead: [thank you email builder](/letter-builder.html#followup).

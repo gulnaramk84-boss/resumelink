@@ -101,3 +101,5 @@ faq_a3: "Подождите срок, который назвал рекруте
 Чтобы письма не терялись, отправьте себе напоминание: в Gmail есть [отложенная отправка](https://support.google.com/mail/answer/9214606?hl=ru), и письмо уйдёт утром, даже если вы написали его ночью.
 
 Связанные гайды: [подготовка к собеседованию](/guides-ru/podgotovka-k-sobesedovaniyu/), [вопросы работодателю](/guides-ru/voprosy-rabotodatelyu-na-sobesedovanii/) и [что делать после отказа](/guides-ru/posle-otkaza/).
+
+Собрать письмо по полям можно в [конструкторе писем](/letter-builder.html#followup).
