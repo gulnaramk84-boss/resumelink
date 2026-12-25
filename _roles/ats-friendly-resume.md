@@ -59,3 +59,5 @@ If it reads cleanly, you are fine, whatever the template looks like. This is a b
 [Upload your resume to ResumeLink](/) and get an ATS score with the specific points that need fixing. To compare it with a real posting, use the [match check](/match-check.html), it shows which requirements your resume does not cover yet. If you are tailoring for each application, read [Tailor a Resume to a Job Description](/roles/tailor-resume-to-job-description/).
 
 [O*NET OnLine](https://www.onetonline.org/) lists skills, tools and tasks for every occupation. It helps you choose the standard words for your role, so recruiters find you by the words they actually search.
+
+Start from a file that is already laid out this way: [free resume templates in Word](/resume-templates.html).

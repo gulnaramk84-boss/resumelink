@@ -1,0 +1,114 @@
+---
+layout: null
+permalink: /resume-templates.html
+title: "Free ATS friendly resume templates in Word"
+---
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Шаблоны резюме в Word / ATS friendly resume templates | ResumeLink</title>
+<meta name="description" content="Free one column resume templates in Word for applicant tracking systems: with experience, no experience, career change. Шаблоны резюме для скачивания, без регистрации.">
+<link rel="canonical" href="https://resumelink.cc/resume-templates.html">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--green:#7A4FD0;--green-dk:#5F38B5;--forest:#17151F;--bg:#FAF8F5;--surface:#fff;--mint:#F3EFF9;--border:#E7E2DA;--muted:#5F5A6B}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--forest);font-family:'DM Sans',sans-serif;line-height:1.6}
+main{max-width:1040px;margin:0 auto;padding:28px 16px 60px}
+h1{font-size:clamp(1.6rem,5vw,2.4rem);font-weight:500;letter-spacing:-.02em;margin-bottom:8px}
+.sub{color:var(--muted);font-size:15px;margin-bottom:20px}
+.types{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.types button{font:500 14px 'DM Sans',sans-serif;background:var(--surface);color:var(--forest);border:1px solid var(--border);border-radius:999px;padding:9px 16px;cursor:pointer}
+.types button[aria-pressed="true"]{background:var(--mint);border-color:var(--green);color:var(--green-dk)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+label{display:block;font-size:13px;font-weight:600;margin:0 0 4px}
+.field{margin-bottom:12px}
+input,select,textarea{width:100%;border:1px solid var(--border);border-radius:10px;padding:10px 12px;font:400 14px 'DM Sans',sans-serif;color:var(--forest);background:var(--surface)}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px}
+.card textarea{min-height:340px;resize:vertical;line-height:1.7}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.btn{font:600 14px 'DM Sans',sans-serif;border-radius:10px;padding:11px 18px;cursor:pointer;border:1px solid var(--border);background:var(--mint);color:var(--green-dk)}
+.btn.main{background:var(--green-dk);border-color:var(--green-dk);color:#fff}
+.note{font-size:13px;color:var(--muted);margin-top:10px}
+.note a,.links a{color:var(--green-dk)}
+.warn{color:#6B4A00}
+.links{margin-top:28px;display:flex;flex-wrap:wrap;gap:14px;font-size:14px;font-weight:600}
+.tpls{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;align-items:start;margin-bottom:28px}
+.tpl{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:18px}
+.tpl h2{font-size:17px;margin-bottom:6px}
+.tpl .who{font-size:14px;color:var(--muted);margin-bottom:14px}
+.tpl .btn{display:inline-block;text-decoration:none}
+.tpl summary{cursor:pointer;margin-top:12px;font-size:13px;font-weight:600;color:var(--green-dk)}
+.sheet{margin-top:10px;border-top:1px solid var(--border);padding-top:10px;font-size:13px;line-height:1.6}
+.sheet h3{font-size:17px}.sheet h4{font-size:14px;margin-top:10px}.sheet h5{font-size:13px;margin-top:6px}
+.sheet ul{margin-left:18px}
+.how h2{font-size:19px;margin:8px 0}.how ul{margin-left:20px;font-size:15px}.how li{margin-bottom:6px}.how a{color:var(--green-dk)}
+[hidden]{display:none!important}
+</style>
+<link rel="stylesheet" href="/pearl.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-X82JCJSD7S"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-X82JCJSD7S');
+</script>
+</head>
+<body>
+{% include site-nav.html %}
+<main>
+  <h1 data-ru="Шаблоны резюме в Word" data-en="Resume templates in Word">Шаблоны резюме в Word</h1>
+  <p class="sub" data-ru="Одна колонка, обычные заголовки и списки: так программы отбора читают текст без потерь. Бесплатно и без регистрации." data-en="One column, plain headings and lists, so applicant tracking systems can read every line. Free, no signup.">Одна колонка, обычные заголовки и списки: так программы отбора читают текст без потерь. Бесплатно и без регистрации.</p>
+  <div class="tpls">
+{% include resume-templates-list.html %}
+  </div>
+  <section class="how" data-lang="ru">
+    <h2>Как заполнить</h2>
+    <ul>
+      <li>Замените всё в квадратных скобках и удалите строки, для которых нечего написать.</li>
+      <li>Название должности и навыки берите из объявления теми же словами, если это правда про вас.</li>
+      <li>Отправляйте в том формате, который просят. Если формат не указан, сохраните в PDF и проверьте: текст в нём должен выделяться мышью.</li>
+      <li>Перед отправкой <a href="/match-check.html">сравните резюме с вакансией</a>.</li>
+    </ul>
+    <p class="note">Подробнее: <a href="/guides-ru/kak-napisat-rezume/">как написать резюме</a> и <a href="/guides-ru/kak-adaptirovat-rezume-pod-vakansiyu/">как адаптировать его под вакансию</a>.</p>
+  </section>
+  <section class="how" data-lang="en">
+    <h2>How to fill one in</h2>
+    <ul>
+      <li>Replace everything in square brackets and delete the lines you have nothing for.</li>
+      <li>Use the job title and skills from the advert in the same words, when they are true for you.</li>
+      <li>Send the format the employer asks for. If none is named, save as PDF and check that you can select the text.</li>
+      <li>Before sending, <a href="/match-check.html">compare the resume with the job</a>.</li>
+    </ul>
+    <p class="note">More: <a href="/roles/ats-friendly-resume/">ATS friendly resume</a> and <a href="/roles/tailor-resume-to-job-description/">tailoring it to the job</a>.</p>
+  </section>
+  <div class="links"><a href="/letter-builder.html" data-ru="Конструктор писем →" data-en="Email builder →">Конструктор писем →</a><a href="/star-stories.html" data-ru="Заготовки STAR →" data-en="STAR stories →">Заготовки STAR →</a></div>
+</main>
+<script>
+(function () {
+  function current() { try { var s = localStorage.getItem('rl_lang'); if (s === 'en' || s === 'ru') return s; } catch (e) {} return (navigator.language || '').indexOf('ru') === 0 ? 'ru' : 'en'; }
+  var lang = current();
+  function paint() {
+    document.documentElement.lang = lang;
+    document.querySelectorAll('main [data-en]').forEach(function (el) { el.textContent = el.getAttribute('data-' + lang); });
+    document.querySelectorAll('main [data-lang]').forEach(function (el) { el.hidden = el.getAttribute('data-lang') !== lang; });
+    siteNavPaint(lang);
+  }
+  document.getElementById('lang-toggle').addEventListener('click', function () {
+    lang = lang === 'ru' ? 'en' : 'ru';
+    try { localStorage.setItem('rl_lang', lang); } catch (e) {}
+    paint();
+  });
+  document.querySelectorAll('.tpl .btn').forEach(function (a) {
+    a.addEventListener('click', function () { if (window.gtag) gtag('event', 'template_download', { template: a.getAttribute('data-slug'), language: lang }); });
+  });
+  paint();
+})();
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b7234bbfaa66422890d68f503dd604e3"}'></script>
+</body>
+</html>

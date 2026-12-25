@@ -94,3 +94,5 @@ Label practice work as practice. It still shows that you can finish a task.
 Related: [Skills to Put on a Resume](/roles/resume-skills-section/), [Cover Letter With No Experience](/roles/cover-letter-no-experience/) and [Soft Skills List](/roles/soft-skills-masterlist/).
 
 Not sure who can review it? See [free resume help near you](/roles/resume-help-near-me/).
+
+Start from the [no experience resume template](/resume-templates.html).

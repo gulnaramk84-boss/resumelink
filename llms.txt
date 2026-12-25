@@ -17,6 +17,7 @@ sitemap_exclude: true
 - [Compare your resume with a job](https://resumelink.cc/match-check.html): runs in the browser, nothing is uploaded
 - [Job email builder](https://resumelink.cc/letter-builder.html): application, referral request, thank you and offer reply emails in Russian or English
 - [STAR story builder](https://resumelink.cc/star-stories.html): five interview stories with prompts and checks, saved only in the browser
+- [Resume templates in Word](https://resumelink.cc/resume-templates.html): one column, with experience, no experience or career change, Russian and English
 - [Pricing](https://resumelink.cc/pricing): free
 - [For business](https://resumelink.cc/business)
 - [About](https://resumelink.cc/about.html)
