@@ -70,6 +70,6 @@ I have not worked in logistics before, but I have been the customer of small sho
 1. Find one fact using the list above.
 2. Write the answer in three sentences and read it aloud.
 3. Prepare one question about the same fact for the end of the interview. See [Questions to Ask Interviewers](/roles/questions-for-interviewers/).
-4. Make sure your resume speaks to the same requirements. Put the posting and your resume into the [match check](/match-check.html) and fix the gaps. [Tailoring a resume to a job description](/roles/tailor-resume-to-job-description/) explains the edits.
+4. Make sure your resume speaks to the same requirements. Put the posting and your resume into the [match check](/match-check) and fix the gaps. [Tailoring a resume to a job description](/roles/tailor-resume-to-job-description/) explains the edits.
 
 Read what employees say about the company on [Glassdoor](https://www.glassdoor.com/Interview/index.htm), including the interview process and typical questions. It gives you the other side of the story, so you can ask honest questions rather than repeat the job ad.

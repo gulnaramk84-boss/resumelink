@@ -90,4 +90,4 @@ You are not starting over. You carry skills, results and judgment into a new set
 
 Estimate your minimum acceptable income and the number of months you can search. A bridge role, part-time start or freelance work can make the transition safer. Compare offers by take-home pay and benefits, not only the headline figure.
 
-Start from the [career change resume template](/resume-templates.html).
+Start from the [career change resume template](/resume-templates).

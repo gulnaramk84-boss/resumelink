@@ -45,7 +45,7 @@ Numbers appear only where they are true. Replace every example with your own fac
 ## Check
 
 1. Can a stranger tell your target role in five seconds?
-2. Does it include at least one skill from the job advert? Use the [job comparison](/match-check.html) to see which words you are missing.
+2. Does it include at least one skill from the job advert? Use the [job comparison](/match-check) to see which words you are missing.
 3. Is it under 50 words?
 
 You can turn your finished resume into a shareable page with [ResumeLink](https://resumelink.cc/) and see its ATS score.

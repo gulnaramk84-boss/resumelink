@@ -121,4 +121,4 @@ Wait for the date they gave. If none, follow up after about a week with one poli
 
 Related: [Interview Prep Sheet](/roles/interview-prep-sheet/) and [Handling Job Rejection](/roles/handling-job-rejection/).
 
-Fill in the blanks instead: [thank you email builder](/letter-builder.html#followup).
+Fill in the blanks instead: [thank you email builder](/letter-builder#followup).

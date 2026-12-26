@@ -19,7 +19,7 @@ faq_a3: "Before. Many company systems credit a referral only if the employee sub
 3. Send the job link, one or two results that match the advert, and your resume.
 4. Make "no" an easy answer.
 
-Want the text filled in for you? Use the [referral request builder](/letter-builder.html#referral).
+Want the text filled in for you? Use the [referral request builder](/letter-builder#referral).
 
 ## Who to ask
 

@@ -85,7 +85,7 @@ Label practice work as practice. It still shows that you can finish a task.
 - Drop the empty "Work experience" heading. Use "Projects" and "Volunteering" instead.
 - Take out skills you could not show if asked.
 - Save as PDF and check that it reads well on a phone.
-- [Compare your resume with the job ad](/match-check.html) to see which words from the ad are missing.
+- [Compare your resume with the job ad](/match-check) to see which words from the ad are missing.
 
 ## Send it as a link
 
@@ -95,4 +95,4 @@ Related: [Skills to Put on a Resume](/roles/resume-skills-section/), [Cover Lett
 
 Not sure who can review it? See [free resume help near you](/roles/resume-help-near-me/).
 
-Start from the [no experience resume template](/resume-templates.html).
+Start from the [no experience resume template](/resume-templates).

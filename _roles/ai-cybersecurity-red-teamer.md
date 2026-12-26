@@ -111,7 +111,7 @@ The [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/) is 
 
 *Fictional example, not a real person:* "Security tester with 4 years in web application testing. Moved into AI red teaming in 2025: tested two internal LLM assistants within written scope, found 6 prompt injection paths through uploaded files and worked with developers until each one was retested and closed. OSCP. Writes reports developers can act on."
 
-Swap in your own numbers. If you have no paid AI work yet, a write-up of a legal lab or capture-the-flag challenge counts as proof. To check your resume for these keywords, use the [free ATS check](/) or [compare it with a job description](/match-check.html).
+Swap in your own numbers. If you have no paid AI work yet, a write-up of a legal lab or capture-the-flag challenge counts as proof. To check your resume for these keywords, use the [free ATS check](/) or [compare it with a job description](/match-check).
 
 ## What the work actually looks like
 

@@ -62,4 +62,4 @@ Not much in my current job, we are not allowed to paste client data into public 
 - Say you paste any document into any tool.
 - Use it secretly during a live interview. Delays and a reading voice are noticed.
 
-Prepare the rest of your answers with the [interview prep sheet](/roles/interview-prep-sheet/). If AI skills are part of the posting, check that your resume shows them with the [match check](/match-check.html). To see which tasks of your occupation are changing, [O*NET OnLine](https://www.onetonline.org/) lists the daily tasks and tools for each job.
+Prepare the rest of your answers with the [interview prep sheet](/roles/interview-prep-sheet/). If AI skills are part of the posting, check that your resume shows them with the [match check](/match-check). To see which tasks of your occupation are changing, [O*NET OnLine](https://www.onetonline.org/) lists the daily tasks and tools for each job.

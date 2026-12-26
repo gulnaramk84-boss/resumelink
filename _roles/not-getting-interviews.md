@@ -19,7 +19,7 @@ Take your last 30 applications. Write next to each: match (high, medium, low), s
 
 ## Step 1. Targeting
 
-Open five postings you applied to and mark the requirements you meet. If it is under half, the problem is the choice of jobs. Apply where you meet most of the must have points. Run one posting through the [match check](/match-check.html) to see the gaps.
+Open five postings you applied to and mark the requirements you meet. If it is under half, the problem is the choice of jobs. Apply where you meet most of the must have points. Run one posting through the [match check](/match-check) to see the gaps.
 
 ## Step 2. Can the file be read
 

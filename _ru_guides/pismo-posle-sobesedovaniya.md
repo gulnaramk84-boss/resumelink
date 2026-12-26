@@ -102,4 +102,4 @@ faq_a3: "Подождите срок, который назвал рекруте
 
 Связанные гайды: [подготовка к собеседованию](/guides-ru/podgotovka-k-sobesedovaniyu/), [вопросы работодателю](/guides-ru/voprosy-rabotodatelyu-na-sobesedovanii/) и [что делать после отказа](/guides-ru/posle-otkaza/).
 
-Собрать письмо по полям можно в [конструкторе писем](/letter-builder.html#followup).
+Собрать письмо по полям можно в [конструкторе писем](/letter-builder#followup).

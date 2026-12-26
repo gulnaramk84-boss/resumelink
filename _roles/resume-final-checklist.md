@@ -34,7 +34,7 @@ faq_a3: "Use standard headings (Experience, Education, Skills), a simple layout 
 
 - Standard headings: Experience, Education, Skills.
 - A simple layout with no important text inside images.
-- Words from the advert that honestly apply. Check with our [job comparison](/match-check.html).
+- Words from the advert that honestly apply. Check with our [job comparison](/match-check).
 
 ## Before sending
 

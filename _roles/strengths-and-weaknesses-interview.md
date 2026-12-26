@@ -68,7 +68,7 @@ Two things I do well. First, I follow a task to the end: in my last role I took 
 
 ## How to prepare in 15 minutes
 
-1. Paste the posting into the [match check](/match-check.html) with your resume. It shows which requirements your resume does not cover. One of them can be your honest weakness, but only if it is not in the top three.
+1. Paste the posting into the [match check](/match-check) with your resume. It shows which requirements your resume does not cover. One of them can be your honest weakness, but only if it is not in the top three.
 2. Write both answers in three sentences each and read them aloud once. Cut anything you would not say to a colleague.
 3. Check the answers against the next page: [Tell Me About Yourself](/roles/tell-me-about-yourself-answer/) and [Interview Prep Sheet](/roles/interview-prep-sheet/).
 

@@ -40,7 +40,7 @@ After: "Onboarded 30 new clients per month and recorded every contact in the CRM
 
 ## Check
 
-Paste the advert and your resume into the [job comparison](/match-check.html) and see which words are missing.
+Paste the advert and your resume into the [job comparison](/match-check) and see which words are missing.
 
 [ResumeLink](https://resumelink.cc/) also gives an ATS score for your resume.
 

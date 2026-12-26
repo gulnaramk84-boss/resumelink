@@ -76,7 +76,7 @@ Languages: English (B2), Spanish (A2)
 1. Open the job advert and underline the skills it names.
 2. Keep the ones you can show with an example.
 3. Use the same words as the advert when they are true. A tool called "Google Sheets" in the advert should not appear as "online tables".
-4. Check the result with the [job comparison](/match-check.html).
+4. Check the result with the [job comparison](/match-check).
 
 ## Where to place the section
 

@@ -62,7 +62,7 @@ Services and phone lines can change. Confirm on the official page before you tra
 
 You will get more from a review if the obvious problems are already fixed.
 
-- [Compare your resume with the job ad](/match-check.html). It runs in your browser and shows words from the ad that your resume does not use.
+- [Compare your resume with the job ad](/match-check). It runs in your browser and shows words from the ad that your resume does not use.
 - [Read your resume on a phone](/roles/resume-final-checklist/) and go through the final checklist.
 - Build a [shareable resume link](/resume-link/) so an adviser or a friend can open it without attachments. Anyone with the link can see the page, so leave out details you want private.
 

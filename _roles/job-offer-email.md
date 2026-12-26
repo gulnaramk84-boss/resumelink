@@ -67,4 +67,4 @@ Pay data for your occupation: [O*NET OnLine](https://www.onetonline.org/) links 
 
 Still in the process? [Send a thank you email](/roles/thank-you-email-after-interview/) after each interview.
 
-Write it in a minute: [email builder for offer replies](/letter-builder.html#offer).
+Write it in a minute: [email builder for offer replies](/letter-builder#offer).
