@@ -1,9 +1,9 @@
 ---
 layout: article
 category: "Checklists"
-title: "Cover Letter Format: Example, Heading and Basic Template"
-h1: "Cover Letter Format: Example, Heading and Basic Template"
-description: "Cover letter format with a full example, the right heading and a basic template in four parts: role, proof, reason, next step. 120 to 200 words."
+title: "Cover Letter Format: Example, Layout and Free Word Template"
+h1: "Cover Letter Format: Example, Layout and Free Word Template"
+description: "Cover letter format and layout with a filled example, the right heading and a free Word template to download. Four parts, 120 to 200 words, no signup."
 action_plan: true
 faq_q1: "What should a cover letter include?"
 faq_a1: "Four parts: the role and where you saw it, one or two results that match the job tasks, why this employer (a specific fact, not praise), and the next step with how to reach you."
@@ -16,6 +16,8 @@ faq_a4: "Your name, phone, email and city (the same as on your resume), then the
 faq_q5: "Who do I address a cover letter to if there is no name?"
 faq_a5: "Check the job post, the company site and LinkedIn for the hiring manager. If you cannot find a name, \"Dear Hiring Team\" or \"Dear [Team name] Team\" is fine. Avoid \"To whom it may concern\"."
 ---
+[Download the cover letter template (Word)](/templates/cover-letter-en.docx), or read the layout, heading and example below.
+
 ## When to send one
 
 Send it when there is a field for it, when you are changing direction, or when the advert asks questions. Around 120 to 200 words is usually enough.
@@ -48,6 +50,17 @@ Kind regards,
 
 If you are searching for a cover letter layout or outline, this is the plain version. One page, one column, nothing decorative.
 
+| Block, top to bottom | What goes there | Length |
+|---|---|---|
+| Header | Name, phone, email, city | 2 lines |
+| Date and recipient | Date, hiring manager, company | 3 lines |
+| Greeting | "Dear [name]," | 1 line |
+| Opening | Role and where you saw it | 1 sentence |
+| Proof | Your best match, with a result | 2 to 3 sentences |
+| Reason | A specific fact about the employer | 1 to 2 sentences |
+| Close | Next step and how to reach you | 2 sentences |
+| Sign off | "Kind regards," and full name | 2 lines |
+
 ```
 [Your name]
 [Phone] | [Email] | [City]
@@ -74,6 +87,8 @@ Kind regards,
 - **Paragraphs:** three to five short paragraphs. Short blocks are easier to skim than one long one.
 - **Email version:** skip the address block. Put the role in the subject line, write the same paragraphs in the message body and attach the resume as a PDF.
 - **Same page, same link:** you can add a link to your [online resume page](/) under your contact line, so the reader can open your profile in one tap.
+
+[Download this layout as a Word file](/templates/cover-letter-en.docx) and replace the text in brackets.
 
 ## Cover letter heading
 
