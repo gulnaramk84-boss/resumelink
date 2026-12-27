@@ -43,6 +43,8 @@ A recruiter sees the title, the summary and the first job. Ask: does the title m
 
 Change one thing, send 15 to 20 applications, compare. If you change everything at once you will not know what helped.
 
+Waiting on a particular job? Use this [follow-up email after an application](/roles/follow-up-email-after-application/).
+
 ## Things that are not your resume
 
 Some postings are already filled or closed to outside candidates, and some are collected for the future. Silence from one company means little. Silence from thirty similar ones means check steps 1 to 4.

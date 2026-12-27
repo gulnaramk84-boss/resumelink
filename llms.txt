@@ -30,6 +30,7 @@ sitemap_exclude: true
 - [How do I ask for a referral?](https://resumelink.cc/roles/referral-request-guide/): copy-ready templates
 - [How do I answer "How do you use AI?"](https://resumelink.cc/roles/how-do-you-use-ai-interview-question/)
 - [Do auto apply tools work?](https://resumelink.cc/roles/auto-apply-job-tools/)
+- [How do I follow up after applying?](https://resumelink.cc/roles/follow-up-email-after-application/): once, about a week later, email and chat templates
 - [Что писать в сопроводительном письме?](https://resumelink.cc/guides-ru/soprovoditelnoe-pismo/)
 
 ## Open data and agent skills
