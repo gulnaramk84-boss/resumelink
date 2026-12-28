@@ -10,7 +10,7 @@ description: "Free resume link generator: upload a PDF or DOCX and get a CV link
   "@type": "FAQPage",
   "mainEntity": [
     {"@type":"Question","name":"What is a resume link?","acceptedAnswer":{"@type":"Answer","text":"A resume link is a web address that opens your resume as a clean online page. You send one link instead of a file, and the reader sees it on any phone or computer."}},
-    {"@type":"Question","name":"How do I make a resume link?","acceptedAnswer":{"@type":"Answer","text":"Upload your PDF or DOCX resume to ResumeLink. In about 10 seconds you get a personal page with its own link, an ATS score and a QR code."}},
+    {"@type":"Question","name":"How do I get a resume link from a PDF?","acceptedAnswer":{"@type":"Answer","text":"Upload the PDF to ResumeLink. In about 10 seconds you get a personal page with its own link, an ATS score and a QR code. The PDF must contain selectable text, not a scanned picture."}},
     {"@type":"Question","name":"Is a resume link free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Creating a resume link on ResumeLink is free and needs no signup."}},
     {"@type":"Question","name":"How do I log in to my resume later?","acceptedAnswer":{"@type":"Answer","text":"There is no password and no account. Your profile opens by its link, so save that link. To edit, open it in the same browser you used to create it. Recovery by email is not working at the moment."}},
     {"@type":"Question","name":"Is a CV link the same as a resume link or a resume URL?","acceptedAnswer":{"@type":"Answer","text":"Yes. People say resume link, CV link, resume URL or online resume link for the same thing: a web address that opens your resume as a page."}},
@@ -30,6 +30,9 @@ description: "Free resume link generator: upload a PDF or DOCX and get a CV link
 .rl-btn{display:inline-block;background:var(--green-dk);color:#fff;border-radius:10px;padding:13px 24px;font-size:15px;font-weight:500;text-decoration:none;margin:6px 0 10px}
 .rl-ex{background:var(--surface);border:0.5px solid var(--border);border-radius:12px;padding:14px 18px;margin:10px 0 18px;font-size:14px}
 .rl-ex b{color:var(--green-dk)}
+.rl-table{overflow-x:auto;margin:0 0 14px}
+.rl-table table{width:100%;border-collapse:collapse;font-size:14px}
+.rl-table th,.rl-table td{border:0.5px solid var(--border);padding:8px 10px;text-align:left;vertical-align:top}
 .rl-faq details{border-bottom:0.5px solid var(--border);padding:12px 0}
 .rl-faq summary{cursor:pointer;font-weight:500}
 .rl-faq p{margin:8px 0 0}
@@ -49,13 +52,25 @@ description: "Free resume link generator: upload a PDF or DOCX and get a CV link
 <li><strong>A QR code</strong> for business cards, a printed CV or a conference badge.</li>
 </ul>
 
-<h2>How to make a resume link</h2>
+<h2 id="from-pdf">How to create a resume link from a PDF</h2>
 <ol>
-<li>Open <a href="/">resumelink.cc</a> and upload your resume as a PDF or DOCX.</li>
+<li>Open <a href="/">resumelink.cc</a> and upload your resume. PDF, DOCX (Word) and TXT files work, or you can paste the text.</li>
 <li>Wait about 10 seconds while the page is built.</li>
-<li>Check the result, edit what you want and choose your link name.</li>
+<li>Read the page from top to bottom: names, dates, job titles and contacts.</li>
+<li>If you like, choose your own link name: Latin letters, numbers and hyphens, up to 30 characters. Your name works best, for example <em>anna-lee</em>.</li>
 <li>Copy the link or download the QR code and use it in your applications.</li>
 </ol>
+<p><strong>Check your PDF first.</strong> Try to select a line of text in it with the mouse. If you cannot, the file is a scan or a photo and there is no text to read: save the resume from Word or Google Docs as a new PDF, or paste the text. Only the first 5 pages of a PDF are read.</p>
+
+<h2>Three ways to turn a resume into a link</h2>
+<div class="rl-table"><table>
+<tr><th>Way</th><th>What the reader sees</th><th>Good when</th></tr>
+<tr><td>Share the PDF from Google Drive or a similar service</td><td>Your file, exactly as you designed it</td><td>The layout matters or the employer asked for the file</td></tr>
+<tr><td>ResumeLink page</td><td>A web page that fits a phone screen, with a QR code</td><td>You send the link in a message, email or on a card</td></tr>
+<tr><td>Your own website</td><td>Anything you build</td><td>You have a portfolio and time to keep it up to date</td></tr>
+</table></div>
+<p>For Google Drive: upload the PDF, press Share, set General access to "Anyone with the link" and copy the link. Without that setting the recruiter sees a request for access instead of your resume. Steps are in <a href="https://support.google.com/drive/answer/7166529" rel="noopener" target="_blank">Google Drive Help</a>.</p>
+<p><strong>Before you share any resume link</strong>, remember that anyone who has it can open the page. Leave out your home address, date of birth and ID numbers. Open the link in a private window to see what a stranger sees.</p>
 
 <h2>Where to put your resume link</h2>
 <ul>
@@ -88,6 +103,7 @@ description: "Free resume link generator: upload a PDF or DOCX and get a CV link
 <h2>Questions</h2>
 <div class="rl-faq">
 <details><summary>What is a resume link?</summary><p>A web address that opens your resume as a clean online page, so you can send one link instead of a file.</p></details>
+<details><summary>How do I get a resume link from a PDF?</summary><p>Upload the PDF to ResumeLink and you get a page with its own link in about 10 seconds. The PDF must contain selectable text, not a scanned picture.</p></details>
 <details><summary>Is it free?</summary><p>Yes. Creating a resume link is free and needs no signup.</p></details>
 <details><summary>Do I need an account or a password?</summary><p>No. Your profile opens by its link. Save it: recovery by email is not working at the moment.</p></details>
 <details><summary>Is a CV link the same as a resume link or a resume URL?</summary><p>Yes. These are different names for one web address that opens your resume as a page.</p></details>
