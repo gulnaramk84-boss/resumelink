@@ -5,7 +5,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"Article","headline":{{ headline | jsonify }},{% if page.description %}"description":{{ page.description | jsonify }},{% endif %}{% if updated %}"dateModified":"{{ updated }}",{% endif %}"inLanguage":"{{ page.lang | default: 'en' }}","mainEntityOfPage":{{ page.url | absolute_url | jsonify }},"image":{{ '/og-image.png' | absolute_url | jsonify }},
-"author":{"@type":"Organization","name":"ResumeLink","url":{{ '/about.html' | absolute_url | jsonify }}},"publisher":{"@type":"Organization","name":"ResumeLink","url":{{ '/' | absolute_url | jsonify }}}},
+"author":{"@type":"Organization","name":"ResumeLink","url":{{ '/about' | absolute_url | jsonify }}},"publisher":{"@type":"Organization","name":"ResumeLink","url":{{ '/' | absolute_url | jsonify }}}},
 {"@type":"BreadcrumbList","itemListElement":[
 {"@type":"ListItem","position":1,"name":"ResumeLink","item":{{ '/' | absolute_url | jsonify }}},
 {"@type":"ListItem","position":2,"name":{{ hub_name | jsonify }},"item":{{ hub_url | absolute_url | jsonify }}},

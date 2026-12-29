@@ -21,7 +21,7 @@ sitemap_exclude: true
 - [For career centers](https://resumelink.cc/career-centers): free tools for students, a 45 minute class plan and a printable handout
 - [Pricing](https://resumelink.cc/pricing): free
 - [For business](https://resumelink.cc/business)
-- [About](https://resumelink.cc/about.html)
+- [About](https://resumelink.cc/about)
 
 ## Answers to common questions
 - [Why am I not getting interviews?](https://resumelink.cc/roles/not-getting-interviews/): check targeting, parsing, the top third of the resume, proof, timing

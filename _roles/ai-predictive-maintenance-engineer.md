@@ -2,7 +2,7 @@
 layout: role
 category: "AI Roles"
 title: "AI Maintenance Engineer"
-h1: "Virtual Performance: AI Twin Resume"
+h1: "AI Maintenance Engineer: Predictive Maintenance Resume"
 summary_hack: "An AI Maintenance Engineer uses sensor data and models to spot equipment problems early and plan repairs before failure."
 salary_note: "No verified salary figure here: pay depends on country, employer and seniority. See the benchmarking tips in the body."
 judgment_skills:
