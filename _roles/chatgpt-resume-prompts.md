@@ -1,6 +1,6 @@
 ---
 layout: article
-category: "AI for Job Search"
+category: "Job Search"
 title: "ChatGPT Resume Prompts"
 h1: "How to Use ChatGPT and AI to Improve Your Resume (Prompts That Work)"
 description: "Safe ways to use ChatGPT and other AI tools for resumes and cover letters: ready prompts, what to check, and mistakes that make AI text easy to spot."

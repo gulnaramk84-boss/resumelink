@@ -103,6 +103,14 @@
         .more-wrap { text-align: center; margin: 2rem 0 0; }
         .more-btn { font: 500 14px 'DM Sans', sans-serif; color: var(--forest); background: var(--surface); border: 0.5px solid var(--border); border-radius: 10px; padding: 12px 28px; cursor: pointer; transition: border-color .2s; }
         .more-btn:hover { border-color: var(--green); }
+        .all-guides { margin-top: 3rem; border-top: 0.5px solid var(--border); padding-top: 2rem; }
+        .all-guides h2 { font-size: 18px; font-weight: 500; color: var(--forest); margin-bottom: 1rem; }
+        .all-guides details { border-bottom: 0.5px solid var(--border); }
+        .all-guides summary { cursor: pointer; padding: 12px 0; font-size: 14px; font-weight: 500; }
+        .all-guides ul { list-style: none; columns: 280px; column-gap: 24px; padding: 0 0 14px; }
+        .all-guides li { break-inside: avoid; padding: 5px 0; font-size: 13px; }
+        .all-guides a { color: var(--green-dk); text-decoration: none; }
+        .all-guides a:hover { text-decoration: underline; }
         @media (max-width: 640px) {
             .roles-grid { grid-template-columns: 1fr; }
         }
@@ -132,6 +140,21 @@
         <div class="no-results-icon">🔍</div>
         <p id="t-none">No roles found. Try adjusting your search.</p>
     </div>
+    {% comment %}Plain links to every guide: the cards above are built by script and shown in portions, so crawlers and readers without script need this list.{% endcomment %}
+    <section class="all-guides">
+        <h2 id="t-all">All guides by topic</h2>
+        {% assign groups = "Resume & Cover Letters;Interviews;Job Search;Working Abroad;Guides & Strategy;AI Roles;Skills & Frameworks;Ethics & Society;Security & Privacy" | split: ";" %}
+        {% assign sorted = site.roles | sort_natural: "title" %}
+        {% for g in groups %}
+        <details>
+            <summary data-cat="{{ g | escape }}">{{ g | escape }}</summary>
+            <ul>
+            {% for r in sorted %}{% assign c = r.category %}{% case c %}{% when "Interview" %}{% assign c = "Interviews" %}{% when "Resume", "Resume Writing", "Cover Letters" %}{% assign c = "Resume & Cover Letters" %}{% when "AI for Job Search" %}{% assign c = "Job Search" %}{% when "Checklists" %}{% assign c = "Guides & Strategy" %}{% endcase %}{% if c == g %}<li><a href="{{ r.url }}">{{ r.title | escape }}</a></li>
+            {% endif %}{% endfor %}
+            </ul>
+        </details>
+        {% endfor %}
+    </section>
 </div>
 
 <footer>
@@ -165,6 +188,8 @@ function catLabel(c) { return LANG === 'ru' ? (CAT_RU[c] || c) : c; }
     document.documentElement.lang = LANG;
     var set = function (id, txt) { var e = document.getElementById(id); if (e) e.textContent = txt; };
     set('t-title', L.title); set('t-feat', L.feat); set('t-sort', L.sort); set('o-alpha', L.alpha); set('o-cat', L.bycat); set('t-sub', L.sub); set('t-none', L.none); set('t-foot', L.foot);
+    set('t-all', LANG === 'ru' ? 'Все гайды по темам' : 'All guides by topic');
+    document.querySelectorAll('.all-guides summary').forEach(function (s) { s.textContent = catLabel(s.dataset.cat); });
     siteNavPaint(LANG);
     var s = document.getElementById('search-input'); if (s) s.placeholder = L.search;
     if (L.note) { var sub = document.getElementById('t-sub'); var n = document.createElement('p'); n.className = 'lang-note'; n.textContent = L.note; sub.after(n); }
