@@ -15,6 +15,7 @@ sitemap_exclude: true
   <url><loc>{{ p.url | replace: "index.html", "" | absolute_url }}</loc></url>
 {%- endfor %}
 {%- for r in site.roles %}
+  {%- if r.noindex %}{% continue %}{% endif %}
   {%- assign d = site.data.updated[r.relative_path] %}
   <url><loc>{{ r.url | absolute_url }}</loc>{% if d %}<lastmod>{{ d }}</lastmod>{% endif %}</url>
 {%- endfor %}

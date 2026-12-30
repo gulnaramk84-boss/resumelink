@@ -1,4 +1,5 @@
 ---
+noindex: true
 layout: role
 category: "Guides & Strategy"
 title: "AI Career Resilience Strategist"

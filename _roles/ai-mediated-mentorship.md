@@ -1,4 +1,5 @@
 ---
+noindex: true
 layout: role
 category: "Skills & Frameworks"
 title: "AI-Mediated Mentorship Specialist"

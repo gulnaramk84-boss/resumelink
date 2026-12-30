@@ -1,4 +1,5 @@
 ---
+noindex: true
 layout: role
 category: "Security & Privacy"
 title: "Zero-Knowledge Privacy Engineer"

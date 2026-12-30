@@ -1,4 +1,5 @@
 ---
+noindex: true
 layout: role
 category: "Skills & Frameworks"
 title: "AI Creative Process Lead"

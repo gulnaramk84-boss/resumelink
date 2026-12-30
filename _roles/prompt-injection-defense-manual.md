@@ -1,4 +1,5 @@
 ---
+noindex: true
 layout: role
 category: "Security & Privacy"
 title: "Prompt Injection Defense Specialist"

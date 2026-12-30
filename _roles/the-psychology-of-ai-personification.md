@@ -1,4 +1,5 @@
 ---
+noindex: true
 layout: role
 category: "Ethics & Society"
 title: "AI Psychology Researcher"

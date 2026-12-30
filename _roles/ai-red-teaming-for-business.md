@@ -1,4 +1,5 @@
 ---
+noindex: true
 layout: role
 category: "Security & Privacy"
 title: "Business AI Red Team Lead"

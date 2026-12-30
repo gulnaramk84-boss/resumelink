@@ -1,4 +1,5 @@
 ---
+noindex: true
 layout: role
 category: "AI Roles"
 title: "AI Healthcare Operations Manager"

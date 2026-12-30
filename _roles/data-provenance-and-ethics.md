@@ -1,4 +1,5 @@
 ---
+noindex: true
 layout: role
 category: "Security & Privacy"
 title: "Data Provenance Strategy"
