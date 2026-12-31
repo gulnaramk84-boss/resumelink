@@ -2,55 +2,41 @@
 redirect_from:
   - /2026/04/01/why-resumes-get-rejected.html
 layout: post
-title: "Why 75% of Resumes Get Rejected Before a Human Sees Them"
+title: "Does an ATS Really Reject 75% of Resumes?"
 date: 2026-04-01
 tag: ATS
-read_time: 5
+read_time: 3
 author: ResumeLink Team
-excerpt: "ATS systems are the invisible gatekeepers of modern hiring. Here's how to optimize your resume to pass automated screening and reach real recruiters."
+excerpt: "The 75% figure has no published study behind it. What applicant tracking systems do, why applications still get no answer, and what you can change."
 ---
 
-More than 75% of resumes are rejected by Applicant Tracking Systems (ATS) before a human ever reads them. If you've been applying to jobs and hearing nothing back, this might be why.
+You may have read that 75% of resumes are rejected by software before a person sees them. We could not find any published study behind that number, and an earlier version of this article repeated it. Here is the corrected picture.
 
-## What is an ATS?
+## What recruiters say
 
-An ATS is software that companies use to manage job applications. When you submit your resume online, it usually goes straight into an ATS — not to a recruiter's inbox. The system scans your resume, extracts key information, and scores it against the job description.
+In 2025 the resume company Enhancv [interviewed 25 US recruiters](https://enhancv.com/blog/does-ats-reject-resumes/). 23 of them said their system does not automatically reject resumes because of formatting, content or design. Two had set up automatic rejection based on the content of a resume.
 
-Only resumes that score above a certain threshold get forwarded to humans.
+This is a small survey run by a company that sells resume tools, so read it as a sign, not as a rule for every employer.
 
-## Why resumes fail ATS screening
+## What an ATS does
 
-There are three main reasons resumes get filtered out:
+An applicant tracking system (ATS) is software that collects and organises job applications. Recruiters use it to search, filter and sort candidates. Some systems show a match score, which can affect who gets read first.
 
-**1. Wrong keywords**
+## Why you may hear nothing back
 
-ATS systems look for specific words that match the job description. If the job says "project management" and your resume says "managing projects" — you might be scored lower, even though they mean the same thing.
+- **Eligibility questions.** Yes or no questions about work permit, licence, location or degree can end an application at once.
+- **Volume.** A popular opening can get hundreds of applications, and not all of them are read.
+- **Weak match.** If the skills the job asks for are hard to find in your resume, a tired reader moves on.
 
-> Always mirror the exact language from the job posting in your resume.
+## What you can change
 
-**2. Complex formatting**
+- Read the requirements first and check that you meet the must-have ones
+- Use the words of the job posting for skills you really have
+- Use standard headings: Experience, Education, Skills
+- Keep the layout simple: one column, no text inside pictures
+- Send the file type the posting asks for
+- Apply early when you can
 
-Tables, text boxes, columns, headers and footers, and graphics confuse most ATS parsers. The system can't read them properly, so it skips your content — or worse, misinterprets it.
+To see which words from a job posting are missing in your resume, try the free [resume and job description comparison](/match-check). It runs in your browser.
 
-Stick to simple, clean formatting with standard section names like *Experience*, *Education*, and *Skills*.
-
-**3. Wrong file format**
-
-Some ATS systems struggle with PDFs. When in doubt, submit a `.docx` file unless the job posting specifically asks for PDF.
-
-## How to check your ATS score
-
-Before you apply, you can test how your resume performs. Tools like ResumeLink give you an instant ATS score after uploading your file — no signup needed.
-
-The score shows how well your resume is structured for automated parsing, which keywords you're missing, and what to improve before you hit "Apply."
-
-## Quick checklist
-
-- Use standard section headings (Experience, Education, Skills)
-- Mirror keywords from the job description exactly
-- Avoid tables, columns, and text boxes
-- Use a simple, clean font (Arial, Calibri, or Times New Roman)
-- Submit `.docx` unless PDF is specifically requested
-- Include your contact info in the main body, not a header
-
-The goal isn't to trick the system — it's to make sure your real qualifications actually get seen.
+No resume or tool can promise an interview. The aim is simple: a person should understand in a few seconds why you fit the job.

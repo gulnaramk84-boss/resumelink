@@ -10,7 +10,7 @@ author: ResumeLink Team
 excerpt: "Keywords, formatting, structure..."
 ---
 
-Hiring has changed. Most large companies now use AI-powered tools to pre-screen resumes before a human ever gets involved. Here's exactly how to write a resume that works with these systems, not against them.
+Hiring has changed. Many employers use software to collect, search and sort resumes, and some of it uses AI. Here's exactly how to write a resume that works with these systems, not against them.
 
 ## Understand what AI is looking for
 
@@ -24,7 +24,7 @@ Your goal is to make it as easy as possible for the AI to extract accurate infor
 
 ## Structure that works
 
-Use these exact section headings — AI systems are trained on thousands of resumes and recognize these patterns:
+Use these exact section headings — software and people both find them quickly:
 
 - **Contact Information** (at the top, in the main body)
 - **Professional Summary** or **Summary**
@@ -78,9 +78,9 @@ Example:
 
 ## Test before you apply
 
-Before sending any application, check your ATS score. Upload your resume to ResumeLink — it's free and takes 10 seconds — and see how well it's optimized. The score gives you a quick read on whether your resume is likely to make it through automated screening.
+Before sending any application, check your ATS score. Upload your resume to ResumeLink — it's free and takes 10 seconds — and see how well it's optimized. The score is ResumeLink's own estimate, not the score any employer sees. Use the tips that come with it to find what to fix.
 
-A score above 85% means you're in good shape. Below 70% means there's work to do.
+
 
 ## The bottom line
 
