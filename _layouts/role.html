@@ -109,7 +109,7 @@ layout: default
   <a href="/">ResumeLink</a> → <a href="/roles/">Career Guides</a> → {{ t }}
 </div>
 
-<div class="r-badge">{{ page.category }} · 2026 Guide</div>
+<div class="r-badge">{{ page.category }} · Career Guide</div>
 <h1 class="r-h1">{{ page.h1 }}</h1>
 
 {% include schema-article.html %}
@@ -147,7 +147,7 @@ layout: default
 {% if page.ats_keywords %}
 <div class="r-section">
   <div class="r-section-title">Top ATS Keywords for {{ t }}</div>
-  <p style="font-size:13px;color:var(--muted);margin-bottom:10px">Include these in your resume to pass automated screening:</p>
+  <p style="font-size:13px;color:var(--muted);margin-bottom:10px">Use the ones that truthfully match your experience and the job ad. No keyword list guarantees that you pass screening.</p>
   <div class="r-keywords">{% for kw in page.ats_keywords %}<span class="r-keyword">{{ kw }}</span>{% endfor %}</div>
 </div>
 {% endif %}
